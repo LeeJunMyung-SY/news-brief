@@ -1,8 +1,8 @@
 {
   "week": "2026-W48",
-  "updated_at": "2026-11-28T16:09:18.341608+09:00",
-  "run_id": "run_20261128_160918",
-  "summary_ko": "AI 자산 재평가·제재 확산 속 보안·책임 규칙이 도입 전제로 굳어진 한 주",
+  "updated_at": "2026-11-29T08:12:43.227905+09:00",
+  "run_id": "run_20261129_081243",
+  "summary_ko": "AI 자산 재평가·제재 확산 속 검증·책임 규칙이 도입 전제로 굳어진 한 주",
   "issues": [
     {
       "title": "AI 자산 재평가와 조달 압박",
@@ -47,12 +47,21 @@
           "date": "2026-11-28",
           "file": "20261128-트럼프-관세에도-수입-사상-최대-ai.md",
           "title": "트럼프 관세에도 美 수입 사상 최대…AI 설비투자가 증가세 주도"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=217898",
+          "title": ""
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-1년새-4배로-불어난-메모리-시장-올.md",
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯"
         }
       ]
     },
     {
       "title": "칩 제재와 컴퓨트 주권",
-      "body_ko": "제재가 우회 공급망을 조여 암시장 프리미엄이 치솟자 각국은 자국 컴퓨트 건설을 서두른다",
+      "body_ko": "제재가 우회 공급망을 조이자 각국·대기업은 자국·전용 컴퓨트 건설을 서두른다",
       "topics": [
         "ai_compute_energy",
         "ai_policy",
@@ -103,12 +112,22 @@
           "date": "2026-11-28",
           "file": "20261128-gs-동해-ai데이터센터-첫삽-메가프.md",
           "title": "GS 동해 AI데이터센터 첫삽...메가프로젝트 첫 GW급 착공"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-한화에어로도-ai-dc-시장-뛰어든-.md",
+          "title": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-ai-data-center-boom-.md",
+          "title": "AI data center boom strains construction labor across the U.S."
         }
       ]
     },
     {
       "title": "금융 AX와 AI 리스크 의제화",
-      "body_ko": "금융 AX가 영업 현장·에이전트 결제로 번지고, AI 위협은 거시 감독 의제가 됐다",
+      "body_ko": "금융 AX가 영업 현장·에이전트 결제로 번지며 학습 운영과 거래 검증이 과제가 됐다",
       "topics": [
         "금융회사 AI",
         "ai_policy",
@@ -159,12 +178,22 @@
           "date": "2026-11-28",
           "file": "20261128-르포-샴푸-주문해줘-ai-에이전트-피.md",
           "title": "[르포] “샴푸 주문해줘”…AI 에이전트 '피클', 카드결제 성공 뒤 주문번호 오류"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-잔소리-3만번쯤-했더니-밥값-하네요-.md",
+          "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-우길수-아톤-대표-ai-해킹-양자-위.md",
+          "title": "우길수 아톤 대표 \"AI 해킹·양자 위협 시대, 금융보안 해법은 검증\""
         }
       ]
     },
     {
       "title": "에이전트의 업무·커머스 장악",
-      "body_ko": "에이전트가 업무 데이터와 구매 동선을 쥐려 하자 접근 차단·과금·공급망 다툼이 쟁점이 됐다",
+      "body_ko": "에이전트가 업무 데이터와 구매 동선을 쥐려 하자 공급자의 채널 차단과 과금 다툼이 커졌다",
       "topics": [
         "ai_agents",
         "ai_industry"
@@ -209,16 +238,22 @@
           "date": "2026-11-28",
           "file": "20261128-오픈ai-애플에-맞소송-협력업체-압박.md",
           "title": "오픈AI, 애플에 맞소송…\"협력업체 압박해 AI 기기 생산 방해\""
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-메타-뮤즈-영국-상륙에-식당-온라인-.md",
+          "title": "메타 '뮤즈', 영국 상륙에 식당 온라인 예약 차단…아마존도"
         }
       ]
     },
     {
-      "title": "AI 보안·책임 규칙의 제도화",
-      "body_ko": "에이전트 공격이 공급사·핵심기관까지 침투하며 당국 점검과 경영 책임 규칙이 잇따랐다",
+      "title": "AI 보안·검증 책임의 제도화",
+      "body_ko": "공격이 핵심기관까지 침투하자 경영 책임 규칙과 안전성 평가 공개 요구가 잇따랐다",
       "topics": [
         "ai_policy",
         "ai_industry",
-        "ai_agents"
+        "ai_agents",
+        "llm_models"
       ],
       "articles": [
         {
@@ -255,6 +290,16 @@
           "date": "2026-11-28",
           "file": "20261128-미국-유럽-잇단-사이버-공격-ai-시.md",
           "title": "미국·유럽 잇단 사이버 공격…AI 시대 디지털 인프라 취약성 드러나"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-uk-parliament-demand.md",
+          "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence"
+        },
+        {
+          "date": "2026-11-29",
+          "file": "20261129-new-study-casts-doub.md",
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check"
         }
       ]
     }
