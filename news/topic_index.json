@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:12:54+00:00",
+  "generated_at": "2026-11-29T03:13:05+00:00",
   "topics": [
     {
       "key": "llm_models",
@@ -12,28 +12,28 @@
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1803,
+      "count": 1805,
       "latest_date": "2026-11-29"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1849,
+      "count": 1850,
       "latest_date": "2026-11-29"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4200,
+      "count": 4206,
       "latest_date": "2026-11-29"
     },
     {
       "key": "physical_ai_robotics",
       "label": "Physical Ai Robotics",
       "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 611,
+      "count": 612,
       "latest_date": "2026-11-29"
     },
     {
@@ -47,14 +47,14 @@
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1202,
+      "count": 1204,
       "latest_date": "2026-11-29"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 688,
+      "count": 691,
       "latest_date": "2026-11-29"
     },
     {
@@ -95,6 +95,21 @@
   ],
   "articles": {
     "ai_agents": [
+      {
+        "date": "2026-11-29",
+        "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+        "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#agentic-ai",
+          "#ai-adoption",
+          "#strategy",
+          "#org-change"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679956"
+      },
       {
         "date": "2026-11-29",
         "file": "20261129-잔소리-3만번쯤-했더니-밥값-하네요-.md",
@@ -151,6 +166,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261128000042"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-미-블랙프라이데이-매출-17-5조-역.md",
+        "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#retail",
+          "#ai-adoption",
+          "#consumer"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217902"
       },
       {
         "date": "2026-11-29",
@@ -45785,6 +45814,20 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=679722"
       },
       {
+        "date": "2026-11-29",
+        "file": "20261129-양자컴-상용화-전에-ai가-암호-푼다.md",
+        "title": "'양자컴 상용화 전에 AI가 암호 푼다'…암호체계 위협론 확산",
+        "importance": 6,
+        "tags": [
+          "#cryptography",
+          "#security",
+          "#finance",
+          "#ai-risk"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261129081851"
+      },
+      {
         "date": "2026-11-28",
         "file": "20261128-banned-nvidia-blackw.md",
         "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
@@ -72440,6 +72483,50 @@
     "ai_industry": [
       {
         "date": "2026-11-29",
+        "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+        "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#agentic-ai",
+          "#ai-adoption",
+          "#strategy",
+          "#org-change"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679956"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-sk-ai-기업-100개-모아-100.md",
+        "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다",
+        "importance": 7,
+        "tags": [
+          "#partnership",
+          "#ecosystem",
+          "#sk",
+          "#enterprise-ai"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261129020300003"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+        "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개",
+        "importance": 7,
+        "tags": [
+          "#humanoid",
+          "#samsung",
+          "#org-change",
+          "#physical-ai",
+          "#ces"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679951"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-샤오펑-휴머노이드-가격-전기차-수준-.md",
         "title": "샤오펑 '휴머노이드 가격 전기차 수준'...자동차 기술로 양산·수익화",
         "importance": 7,
@@ -72498,6 +72585,20 @@
       },
       {
         "date": "2026-11-29",
+        "file": "20261129-국민성장펀드-현대차-두산-대한항공-등.md",
+        "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+        "importance": 6,
+        "tags": [
+          "#policy-finance",
+          "#ai-factory",
+          "#investment",
+          "#manufacturing"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261128036900002"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-메타-뮤즈-영국-상륙에-식당-온라인-.md",
         "title": "메타 '뮤즈', 영국 상륙에 식당 온라인 예약 차단…아마존도",
         "importance": 6,
@@ -72512,6 +72613,20 @@
       },
       {
         "date": "2026-11-29",
+        "file": "20261129-미-블랙프라이데이-매출-17-5조-역.md",
+        "title": "미 블랙프라이데이 매출 17.5조 역대 최대…AI 쇼핑 영향력 확대",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#retail",
+          "#ai-adoption",
+          "#consumer"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217902"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-신입은-덜-뽑는데-sw-인력양성-예산.md",
         "title": "신입은 덜 뽑는데…SW 인력양성 예산 90%는 '신규 공급'",
         "importance": 6,
@@ -72523,6 +72638,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=679722"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-폭스바겐그룹-아우디-주도로-자율주행-.md",
+        "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전",
+        "importance": 6,
+        "tags": [
+          "#org-change",
+          "#autonomous-driving",
+          "#automotive",
+          "#physical-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261127000122"
       },
       {
         "date": "2026-11-28",
@@ -133243,6 +133372,21 @@
     "physical_ai_robotics": [
       {
         "date": "2026-11-29",
+        "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+        "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개",
+        "importance": 7,
+        "tags": [
+          "#humanoid",
+          "#samsung",
+          "#org-change",
+          "#physical-ai",
+          "#ces"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679951"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-샤오펑-휴머노이드-가격-전기차-수준-.md",
         "title": "샤오펑 '휴머노이드 가격 전기차 수준'...자동차 기술로 양산·수익화",
         "importance": 7,
@@ -162463,6 +162607,21 @@
     "금융회사 AI": [
       {
         "date": "2026-11-29",
+        "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+        "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#agentic-ai",
+          "#ai-adoption",
+          "#strategy",
+          "#org-change"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679956"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-잔소리-3만번쯤-했더니-밥값-하네요-.md",
         "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI",
         "importance": 8,
@@ -162475,6 +162634,20 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/society/12220805"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-양자컴-상용화-전에-ai가-암호-푼다.md",
+        "title": "'양자컴 상용화 전에 AI가 암호 푼다'…암호체계 위협론 확산",
+        "importance": 6,
+        "tags": [
+          "#cryptography",
+          "#security",
+          "#finance",
+          "#ai-risk"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261129081851"
       },
       {
         "date": "2026-11-29",
@@ -180087,6 +180260,21 @@
     "physical_ai": [
       {
         "date": "2026-11-29",
+        "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+        "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개",
+        "importance": 7,
+        "tags": [
+          "#humanoid",
+          "#samsung",
+          "#org-change",
+          "#physical-ai",
+          "#ces"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=679951"
+      },
+      {
+        "date": "2026-11-29",
         "file": "20261129-샤오펑-휴머노이드-가격-전기차-수준-.md",
         "title": "샤오펑 '휴머노이드 가격 전기차 수준'...자동차 기술로 양산·수익화",
         "importance": 7,
@@ -180113,6 +180301,34 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=679938"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-국민성장펀드-현대차-두산-대한항공-등.md",
+        "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원",
+        "importance": 6,
+        "tags": [
+          "#policy-finance",
+          "#ai-factory",
+          "#investment",
+          "#manufacturing"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261128036900002"
+      },
+      {
+        "date": "2026-11-29",
+        "file": "20261129-폭스바겐그룹-아우디-주도로-자율주행-.md",
+        "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전",
+        "importance": 6,
+        "tags": [
+          "#org-change",
+          "#autonomous-driving",
+          "#automotive",
+          "#physical-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261127000122"
       },
       {
         "date": "2026-11-28",
@@ -195695,6 +195911,33 @@
         ]
       },
       {
+        "date": "2026-11-29",
+        "title": "금융 AX의 에이전트 전환",
+        "summary": "금융 AI가 에이전트 상품화와 검증 체계로 동시에 진화한다",
+        "articles": [
+          {
+            "date": "2026-11-29",
+            "file": "20261129-잔소리-3만번쯤-했더니-밥값-하네요-.md",
+            "title": "“잔소리 3만번쯤 했더니 밥값 하네요”...신입 행원처럼 혼났다는 카뱅 AI"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-우길수-아톤-대표-ai-해킹-양자-위.md",
+            "title": "우길수 아톤 대표 \"AI 해킹·양자 위협 시대, 금융보안 해법은 검증\""
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+            "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-양자컴-상용화-전에-ai가-암호-푼다.md",
+            "title": "\"양자컴 상용화 전에 AI가 암호 푼다\"…암호체계 위협론 확산"
+          }
+        ]
+      },
+      {
         "date": "2026-11-28",
         "title": "AI 공격과 제재 우회의 통제 공백",
         "summary": "통제 공백이 실물 사고와 암시장 프리미엄으로 드러났다",
@@ -203156,8 +203399,8 @@
       },
       {
         "date": "2026-11-29",
-        "title": "금융 AI 비서와 거래 검증",
-        "summary": "금융 AI 경쟁력은 학습 운영과 거래 검증에서 나온다",
+        "title": "금융 AX의 에이전트 전환",
+        "summary": "금융 AI가 에이전트 상품화와 검증 체계로 동시에 진화한다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -203171,8 +203414,13 @@
           },
           {
             "date": "2026-11-29",
-            "file": "20261129-메타-뮤즈-영국-상륙에-식당-온라인-.md",
-            "title": "메타 '뮤즈', 영국 상륙에 식당 온라인 예약 차단…아마존도"
+            "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+            "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-양자컴-상용화-전에-ai가-암호-푼다.md",
+            "title": "\"양자컴 상용화 전에 AI가 암호 푼다\"…암호체계 위협론 확산"
           }
         ]
       },
@@ -210178,8 +210426,8 @@
     "금융회사 AI": [
       {
         "date": "2026-11-29",
-        "title": "금융 AI 비서와 거래 검증",
-        "summary": "금융 AI 경쟁력은 학습 운영과 거래 검증에서 나온다",
+        "title": "금융 AX의 에이전트 전환",
+        "summary": "금융 AI가 에이전트 상품화와 검증 체계로 동시에 진화한다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -210193,8 +210441,13 @@
           },
           {
             "date": "2026-11-29",
-            "file": "20261129-메타-뮤즈-영국-상륙에-식당-온라인-.md",
-            "title": "메타 '뮤즈', 영국 상륙에 식당 온라인 예약 차단…아마존도"
+            "file": "20261129-농협은행-ai-금융-구현-속도-12월.md",
+            "title": "농협은행, AI 금융 구현 속도…12월 자산관리·전세대출 에이전트 출시"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-양자컴-상용화-전에-ai가-암호-푼다.md",
+            "title": "\"양자컴 상용화 전에 AI가 암호 푼다\"…암호체계 위협론 확산"
           }
         ]
       },
@@ -216468,8 +216721,8 @@
     "physical_ai_robotics": [
       {
         "date": "2026-11-29",
-        "title": "휴머노이드 양산·가격 경쟁",
-        "summary": "로봇 경쟁이 시연에서 원가·양산 체계로 옮겨 갔다",
+        "title": "피지컬 AI 사업화 경쟁",
+        "summary": "로봇·자율주행 경쟁이 전담 조직과 양산 역량 싸움이 됐다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -216480,6 +216733,16 @@
             "date": "2026-11-29",
             "file": "20261129-현대차-삼성전자-휴머노이드-로봇-시장.md",
             "title": "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+            "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-폭스바겐그룹-아우디-주도로-자율주행-.md",
+            "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전"
           }
         ]
       },
@@ -217202,8 +217465,8 @@
     "physical_ai": [
       {
         "date": "2026-11-29",
-        "title": "휴머노이드 양산·가격 경쟁",
-        "summary": "로봇 경쟁이 시연에서 원가·양산 체계로 옮겨 갔다",
+        "title": "피지컬 AI 사업화 경쟁",
+        "summary": "로봇·자율주행 경쟁이 전담 조직과 양산 역량 싸움이 됐다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -217214,6 +217477,16 @@
             "date": "2026-11-29",
             "file": "20261129-현대차-삼성전자-휴머노이드-로봇-시장.md",
             "title": "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+            "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-폭스바겐그룹-아우디-주도로-자율주행-.md",
+            "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전"
           }
         ]
       },
@@ -218464,8 +218737,8 @@
     "ai_industry": [
       {
         "date": "2026-11-29",
-        "title": "휴머노이드 양산·가격 경쟁",
-        "summary": "로봇 경쟁이 시연에서 원가·양산 체계로 옮겨 갔다",
+        "title": "피지컬 AI 사업화 경쟁",
+        "summary": "로봇·자율주행 경쟁이 전담 조직과 양산 역량 싸움이 됐다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -218476,13 +218749,23 @@
             "date": "2026-11-29",
             "file": "20261129-현대차-삼성전자-휴머노이드-로봇-시장.md",
             "title": "현대차·삼성전자, '휴머노이드 로봇' 시장서 제조 경쟁력 맞대결"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-삼성전자-일하는-로봇-승부수-ces-.md",
+            "title": "삼성전자, ‘일하는 로봇’ 승부수…CES 2027서 첫 휴머노이드 공개"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-폭스바겐그룹-아우디-주도로-자율주행-.md",
+            "title": "폭스바겐그룹, 아우디 주도로 자율주행 조직 '원팀' 통합…개발 속도전"
           }
         ]
       },
       {
         "date": "2026-11-29",
-        "title": "AI 인프라의 새 병목",
-        "summary": "컴퓨트 확장의 제약이 메모리·인력·전용 수요로 번진다",
+        "title": "AI 생태계 결집과 인프라 병목",
+        "summary": "자본·인력이 생태계 단위로 재배치되며 병목도 넓어진다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -218498,6 +218781,20 @@
             "date": "2026-11-29",
             "file": "20261129-한화에어로도-ai-dc-시장-뛰어든-.md",
             "title": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-sk-ai-기업-100개-모아-100.md",
+            "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-국민성장펀드-현대차-두산-대한항공-등.md",
+            "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261128125236",
+            "title": ""
           }
         ]
       },
@@ -228533,8 +228830,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-11-29",
-        "title": "AI 인프라의 새 병목",
-        "summary": "컴퓨트 확장의 제약이 메모리·인력·전용 수요로 번진다",
+        "title": "AI 생태계 결집과 인프라 병목",
+        "summary": "자본·인력이 생태계 단위로 재배치되며 병목도 넓어진다",
         "articles": [
           {
             "date": "2026-11-29",
@@ -228550,6 +228847,20 @@
             "date": "2026-11-29",
             "file": "20261129-한화에어로도-ai-dc-시장-뛰어든-.md",
             "title": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-sk-ai-기업-100개-모아-100.md",
+            "title": "SK, AI 기업 100개 모아 100조원 생태계 구축한다"
+          },
+          {
+            "date": "2026-11-29",
+            "file": "20261129-국민성장펀드-현대차-두산-대한항공-등.md",
+            "title": "국민성장펀드, 현대차·두산·대한항공 등에 4.3조원 지원"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261128125236",
+            "title": ""
           }
         ]
       },
