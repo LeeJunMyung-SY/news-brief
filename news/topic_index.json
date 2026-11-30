@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-30T03:11:14+00:00",
+  "generated_at": "2026-11-30T07:15:46+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1353,
+      "count": 1355,
       "latest_date": "2026-11-30"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1812,
+      "count": 1815,
       "latest_date": "2026-11-30"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1860,
+      "count": 1864,
       "latest_date": "2026-11-30"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4227,
+      "count": 4238,
       "latest_date": "2026-11-30"
     },
     {
@@ -40,21 +40,21 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1427,
+      "count": 1431,
       "latest_date": "2026-11-30"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1209,
+      "count": 1210,
       "latest_date": "2026-11-30"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 698,
+      "count": 700,
       "latest_date": "2026-11-30"
     },
     {
@@ -82,8 +82,8 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 99,
-      "latest_date": "2026-11-29"
+      "count": 100,
+      "latest_date": "2026-11-30"
     },
     {
       "key": "robotics",
@@ -139,6 +139,22 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-kt-연산-자원-최대-80-추론-지원.md",
+        "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#enterprise-ai",
+          "#sovereign-ai",
+          "#reasoning",
+          "#coding",
+          "#on-premise"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217929"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-길진홍의-see그널-erp-통합의-역.md",
         "title": "[길진홍의 See그널] ERP 통합의 역설과 직보 없는 4대 그룹 CISO",
         "importance": 6,
@@ -151,6 +167,36 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=679873"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-쇼핑-주도권-뺏길라-유통가-외부-ai.md",
+        "title": "'쇼핑 주도권 뺏길라'…유통가, 외부 'AI 쇼핑 비서'에 빗장",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#platform-strategy",
+          "#access-control",
+          "#retail",
+          "#ai-agent"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130127000030"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-챗gpt-4년-달라진-한국인-ai-활.md",
+        "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다",
+        "importance": 6,
+        "tags": [
+          "#ai-adoption",
+          "#usage-data",
+          "#openai",
+          "#korea-market",
+          "#personal-agent"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130155006"
       },
       {
         "date": "2026-11-29",
@@ -26411,6 +26457,22 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-kt-연산-자원-최대-80-추론-지원.md",
+        "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#enterprise-ai",
+          "#sovereign-ai",
+          "#reasoning",
+          "#coding",
+          "#on-premise"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217929"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-anthropic-rejects-cl.md",
         "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
         "importance": 6,
@@ -26464,6 +26526,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=217921"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-챗gpt-4년-달라진-한국인-ai-활.md",
+        "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다",
+        "importance": 6,
+        "tags": [
+          "#ai-adoption",
+          "#usage-data",
+          "#openai",
+          "#korea-market",
+          "#personal-agent"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130155006"
       },
       {
         "date": "2026-11-29",
@@ -45956,6 +46033,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
+        "title": "백악관 'AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사'",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#regulation",
+          "#ai-chips",
+          "#geopolitics",
+          "#data-center"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217927"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-젠슨-황-이번-주-의회-출석-대중-칩.md",
         "title": "젠슨 황, 이번 주 美 의회 출석…'대중 칩 유출·수출통제' 집중 추궁 예고",
         "importance": 7,
@@ -46013,6 +46105,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-단독-내년-공공-ai-사업-수요-미리.md",
+        "title": "[단독] 내년 공공 AI 사업 수요 미리 본다…'SW 수요예보'서 첫 별도 공개",
+        "importance": 6,
+        "tags": [
+          "#public-sector",
+          "#procurement",
+          "#ai-market",
+          "#government-program",
+          "#enterprise-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261130000215"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-반도체-증설-견제하는-삼성-sk-투자.md",
         "title": "韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나",
         "importance": 6,
@@ -46024,6 +46131,36 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=679981"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-음악창작자-47-ai-쓴-적-있어-음.md",
+        "title": "음악창작자 47% 'AI 쓴 적 있어'…음저협 '못 막으면 양지서 관리하자'",
+        "importance": 6,
+        "tags": [
+          "#ai-music",
+          "#copyright",
+          "#generative-content",
+          "#creator-economy",
+          "#governance"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130119000005"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-일본-기업-ai-사이버-공격-급증에-.md",
+        "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월",
+        "importance": 6,
+        "tags": [
+          "#safety-incident",
+          "#cybersecurity",
+          "#ai-enabled-attack",
+          "#japan",
+          "#data-breach"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217933"
       },
       {
         "date": "2026-11-30",
@@ -72850,6 +72987,37 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+        "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#labor-shortage",
+          "#infrastructure",
+          "#supply-chain",
+          "#ai-capex"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217931"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-kt-연산-자원-최대-80-추론-지원.md",
+        "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#enterprise-ai",
+          "#sovereign-ai",
+          "#reasoning",
+          "#coding",
+          "#on-premise"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217929"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-매장-결제-단말기도-ai-장착한다.md",
         "title": "매장 결제 단말기도 AI 장착한다",
         "importance": 7,
@@ -72865,6 +73033,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
+        "title": "백악관 'AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사'",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#regulation",
+          "#ai-chips",
+          "#geopolitics",
+          "#data-center"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217927"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-삼성전자-ces서-첫-휴머노이드-공개.md",
         "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
         "importance": 7,
@@ -72876,6 +73059,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=217915"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+        "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#project-finance",
+          "#investment",
+          "#securities",
+          "#ai-infrastructure"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680000"
       },
       {
         "date": "2026-11-30",
@@ -72904,6 +73102,21 @@
         ],
         "source": "파이낸셜뉴스 경제",
         "url": "https://www.fnnews.com/news/202611301051190066"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-gs-허태수-선도기업-ax-성공-방정.md",
+        "title": "GS 허태수 '선도기업 AX 성공 방정식, 제조현장 기본공식 돼야'",
+        "importance": 6,
+        "tags": [
+          "#manufacturing-ax",
+          "#ai-adoption",
+          "#executive-message",
+          "#best-practice",
+          "#gs"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130081100003"
       },
       {
         "date": "2026-11-30",
@@ -72950,6 +73163,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-단독-내년-공공-ai-사업-수요-미리.md",
+        "title": "[단독] 내년 공공 AI 사업 수요 미리 본다…'SW 수요예보'서 첫 별도 공개",
+        "importance": 6,
+        "tags": [
+          "#public-sector",
+          "#procurement",
+          "#ai-market",
+          "#government-program",
+          "#enterprise-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261130000215"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-마이크론-이익-전망-0-41-ai-밸.md",
         "title": "마이크론 이익 전망 -0.41%…'AI 밸류체인 첫 균열'",
         "importance": 6,
@@ -72961,6 +73189,21 @@
         ],
         "source": "한국경제 금융",
         "url": "https://www.hankyung.com/article/202611308322i"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-메모리-수성-골든타임-1-2년-선제개.md",
+        "title": "'韓 메모리, 수성 골든타임 1~2년…선제개발·투자 시급'",
+        "importance": 6,
+        "tags": [
+          "#memory",
+          "#hbm",
+          "#semiconductor",
+          "#china-competition",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130112308"
       },
       {
         "date": "2026-11-30",
@@ -72978,6 +73221,36 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-쇼핑-주도권-뺏길라-유통가-외부-ai.md",
+        "title": "'쇼핑 주도권 뺏길라'…유통가, 외부 'AI 쇼핑 비서'에 빗장",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#platform-strategy",
+          "#access-control",
+          "#retail",
+          "#ai-agent"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130127000030"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-음악창작자-47-ai-쓴-적-있어-음.md",
+        "title": "음악창작자 47% 'AI 쓴 적 있어'…음저협 '못 막으면 양지서 관리하자'",
+        "importance": 6,
+        "tags": [
+          "#ai-music",
+          "#copyright",
+          "#generative-content",
+          "#creator-economy",
+          "#governance"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130119000005"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-일본도-독자-ai-키운다-국방-제조-.md",
         "title": "일본도 독자 AI 키운다…국방·제조 강국 굳히기 시동",
         "importance": 6,
@@ -72989,6 +73262,36 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261129094052"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-챗gpt-4년-달라진-한국인-ai-활.md",
+        "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다",
+        "importance": 6,
+        "tags": [
+          "#ai-adoption",
+          "#usage-data",
+          "#openai",
+          "#korea-market",
+          "#personal-agent"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130155006"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-하정우-부위원장-충북-제조-ax-현장.md",
+        "title": "하정우 부위원장, 충북 제조 AX 현장 점검…중소기업 확산 방안 논의",
+        "importance": 6,
+        "tags": [
+          "#manufacturing-ax",
+          "#ai-adoption",
+          "#sme",
+          "#government-program",
+          "#semiconductor-packaging"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130103527"
       },
       {
         "date": "2026-11-30",
@@ -142920,6 +143223,51 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+        "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#labor-shortage",
+          "#infrastructure",
+          "#supply-chain",
+          "#ai-capex"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217931"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
+        "title": "백악관 'AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사'",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#regulation",
+          "#ai-chips",
+          "#geopolitics",
+          "#data-center"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217927"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+        "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#project-finance",
+          "#investment",
+          "#securities",
+          "#ai-infrastructure"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680000"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-젠슨-황-이번-주-의회-출석-대중-칩.md",
         "title": "젠슨 황, 이번 주 美 의회 출석…'대중 칩 유출·수출통제' 집중 추궁 예고",
         "importance": 7,
@@ -143015,6 +143363,21 @@
         ],
         "source": "한국경제 금융",
         "url": "https://www.hankyung.com/article/202611308322i"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-메모리-수성-골든타임-1-2년-선제개.md",
+        "title": "'韓 메모리, 수성 골든타임 1~2년…선제개발·투자 시급'",
+        "importance": 6,
+        "tags": [
+          "#memory",
+          "#hbm",
+          "#semiconductor",
+          "#china-competition",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130112308"
       },
       {
         "date": "2026-11-30",
@@ -163524,6 +163887,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+        "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#project-finance",
+          "#investment",
+          "#securities",
+          "#ai-infrastructure"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680000"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-디깅노트-포용금융과-자본규제-관건은-.md",
         "title": "[디깅노트] 포용금융과 자본규제, 관건은 위험을 보는 눈",
         "importance": 6,
@@ -181205,6 +181583,21 @@
       },
       {
         "date": "2026-11-30",
+        "file": "20261130-gs-허태수-선도기업-ax-성공-방정.md",
+        "title": "GS 허태수 '선도기업 AX 성공 방정식, 제조현장 기본공식 돼야'",
+        "importance": 6,
+        "tags": [
+          "#manufacturing-ax",
+          "#ai-adoption",
+          "#executive-message",
+          "#best-practice",
+          "#gs"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261130081100003"
+      },
+      {
+        "date": "2026-11-30",
         "file": "20261130-공장에-ai-로봇-도입해-원가율-10.md",
         "title": "공장에 AI·로봇 도입해 원가율 10%P 낮췄다",
         "importance": 6,
@@ -181272,6 +181665,21 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=679978"
+      },
+      {
+        "date": "2026-11-30",
+        "file": "20261130-하정우-부위원장-충북-제조-ax-현장.md",
+        "title": "하정우 부위원장, 충북 제조 AX 현장 점검…중소기업 확산 방안 논의",
+        "importance": 6,
+        "tags": [
+          "#manufacturing-ax",
+          "#ai-adoption",
+          "#sme",
+          "#government-program",
+          "#semiconductor-packaging"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261130103527"
       },
       {
         "date": "2026-11-29",
@@ -191390,6 +191798,21 @@
     ],
     "ai_workforce_training": [
       {
+        "date": "2026-11-30",
+        "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+        "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#labor-shortage",
+          "#infrastructure",
+          "#supply-chain",
+          "#ai-capex"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217931"
+      },
+      {
         "date": "2026-11-29",
         "file": "20261129-ai에-일자리-뺏길라-직원-10명-중.md",
         "title": "AI에 일자리 뺏길라…직원 10명 중 3명 'AI 도입 방해'",
@@ -192818,17 +193241,12 @@
       {
         "date": "2026-11-30",
         "title": "에이전트, 도입과 통제 동시 진행",
-        "summary": "에이전트가 매출·업무 채널이 되며 접근 권한이 플랫폼의 협상 카드가 됐다.",
+        "summary": "에이전트 이용이 일상화되자 플랫폼의 접근 차단이 업계 공통 대응이 됐다.",
         "articles": [
           {
             "date": "2026-11-30",
             "file": "20261130-some-shoppers-let-ai.md",
             "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
-          },
-          {
-            "date": "2026-11-30",
-            "file": "20261130-길진홍의-see그널-erp-통합의-역.md",
-            "title": "[길진홍의 See그널] ERP 통합의 역설과 직보 없는 4대 그룹 CISO"
           },
           {
             "date": "2026-11-30",
@@ -192839,6 +193257,16 @@
             "date": "2026-11-30",
             "file": "20261130-nh농협은행-기업뱅킹에-ai-에이전트.md",
             "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-쇼핑-주도권-뺏길라-유통가-외부-ai.md",
+            "title": "\"쇼핑 주도권 뺏길라\"…유통가, 외부 'AI 쇼핑 비서'에 빗장"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-챗gpt-4년-달라진-한국인-ai-활.md",
+            "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다"
           }
         ]
       },
@@ -199951,17 +200379,12 @@
       {
         "date": "2026-11-30",
         "title": "에이전트, 도입과 통제 동시 진행",
-        "summary": "에이전트가 매출·업무 채널이 되며 접근 권한이 플랫폼의 협상 카드가 됐다.",
+        "summary": "에이전트 이용이 일상화되자 플랫폼의 접근 차단이 업계 공통 대응이 됐다.",
         "articles": [
           {
             "date": "2026-11-30",
             "file": "20261130-some-shoppers-let-ai.md",
             "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
-          },
-          {
-            "date": "2026-11-30",
-            "file": "20261130-길진홍의-see그널-erp-통합의-역.md",
-            "title": "[길진홍의 See그널] ERP 통합의 역설과 직보 없는 4대 그룹 CISO"
           },
           {
             "date": "2026-11-30",
@@ -199972,6 +200395,53 @@
             "date": "2026-11-30",
             "file": "20261130-nh농협은행-기업뱅킹에-ai-에이전트.md",
             "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-쇼핑-주도권-뺏길라-유통가-외부-ai.md",
+            "title": "\"쇼핑 주도권 뺏길라\"…유통가, 외부 'AI 쇼핑 비서'에 빗장"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-챗gpt-4년-달라진-한국인-ai-활.md",
+            "title": "챗GPT 4년, 달라진 한국인 AI 활용법…문서 분석하고 업무 맡긴다"
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "title": "AI 인프라, 전력·인력·자본 경쟁",
+        "summary": "인프라 승부처가 칩에서 전력·시공 인력·금융 조달로 옮겨갔다.",
+        "articles": [
+          {
+            "date": "2026-11-30",
+            "file": "20261130-sk-k-ai-얼라이언스-구상-100.md",
+            "title": "SK, 'K-AI 얼라이언스' 구상…100조 규모 AI생태계 구축"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-ai-전력-격화-가스터빈-지난달-수출.md",
+            "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-ai-병목-메모리-칩에서-전력으로-전.md",
+            "title": "AI 병목, 메모리 칩에서 전력으로…\"전기를 가진 자가 이긴다\" [2027년 대전망]"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+            "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+            "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-메모리-수성-골든타임-1-2년-선제개.md",
+            "title": "\"韓 메모리, 수성 골든타임 1~2년…선제개발·투자 시급\""
           }
         ]
       },
@@ -206273,7 +206743,7 @@
       {
         "date": "2026-11-30",
         "title": "칩 통제·통상 압박 확대",
-        "summary": "칩 공급망이 규제와 관세 협상의 전면 변수로 올라섰다.",
+        "summary": "칩 규제가 판매를 넘어 컴퓨팅 접근권 통제로 넓어지고 있다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -206284,13 +206754,18 @@
             "date": "2026-11-30",
             "file": "20261130-반도체-증설-견제하는-삼성-sk-투자.md",
             "title": "韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
+            "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\""
           }
         ]
       },
       {
         "date": "2026-11-30",
         "title": "AI 능력이 보안·신뢰 리스크로",
-        "summary": "모델 능력과 행동 정책이 곧 보안·신뢰 리스크로 연결되기 시작했다.",
+        "summary": "AI가 공격 비용을 낮추며 보안이 도입의 선결 과제로 떠올랐다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -206306,6 +206781,11 @@
             "date": "2026-11-30",
             "file": "20261130-구글-ai-수장-최근-성능-개선-ai.md",
             "title": "구글 AI 수장 \"최근 성능 개선 AI 스스로 이뤄…AGI 목표\""
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-일본-기업-ai-사이버-공격-급증에-.md",
+            "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월"
           }
         ]
       },
@@ -213799,7 +214279,7 @@
       {
         "date": "2026-11-30",
         "title": "칩 통제·통상 압박 확대",
-        "summary": "칩 공급망이 규제와 관세 협상의 전면 변수로 올라섰다.",
+        "summary": "칩 규제가 판매를 넘어 컴퓨팅 접근권 통제로 넓어지고 있다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -213810,13 +214290,18 @@
             "date": "2026-11-30",
             "file": "20261130-반도체-증설-견제하는-삼성-sk-투자.md",
             "title": "韓 반도체 증설 견제하는 美…삼성·SK 투자 공식 바뀌나"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
+            "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\""
           }
         ]
       },
       {
         "date": "2026-11-30",
-        "title": "AI 인프라, 전력이 최대 병목",
-        "summary": "AI 경쟁의 승부처가 칩에서 전력·설비 확보로 옮겨가고 있다.",
+        "title": "AI 인프라, 전력·인력·자본 경쟁",
+        "summary": "인프라 승부처가 칩에서 전력·시공 인력·금융 조달로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -213835,13 +214320,18 @@
           },
           {
             "date": "2026-11-30",
-            "file": "20261130-ai-특수-누리는-가온전선-데이터센터.md",
-            "title": "AI 특수 누리는 가온전선 \"데이터센터용 전력설비 주문 밀렸다\""
+            "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+            "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출"
           },
           {
             "date": "2026-11-30",
-            "file": "20261130-sk에코플랜트-효성중공업과-ai데이터.md",
-            "title": "SK에코플랜트, 효성중공업과 AI데이터센터 전력설계 고도화 맞손"
+            "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+            "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-메모리-수성-골든타임-1-2년-선제개.md",
+            "title": "\"韓 메모리, 수성 골든타임 1~2년…선제개발·투자 시급\""
           }
         ]
       },
@@ -219475,8 +219965,8 @@
     "ai_industry": [
       {
         "date": "2026-11-30",
-        "title": "AI 인프라, 전력이 최대 병목",
-        "summary": "AI 경쟁의 승부처가 칩에서 전력·설비 확보로 옮겨가고 있다.",
+        "title": "AI 인프라, 전력·인력·자본 경쟁",
+        "summary": "인프라 승부처가 칩에서 전력·시공 인력·금융 조달로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -219495,13 +219985,18 @@
           },
           {
             "date": "2026-11-30",
-            "file": "20261130-ai-특수-누리는-가온전선-데이터센터.md",
-            "title": "AI 특수 누리는 가온전선 \"데이터센터용 전력설비 주문 밀렸다\""
+            "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
+            "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출"
           },
           {
             "date": "2026-11-30",
-            "file": "20261130-sk에코플랜트-효성중공업과-ai데이터.md",
-            "title": "SK에코플랜트, 효성중공업과 AI데이터센터 전력설계 고도화 맞손"
+            "file": "20261130-이도테라원-8700억-규모-수도권-a.md",
+            "title": "이도테라원, 8700억 규모 수도권 AI 데이터센터 사업 본궤도 진입"
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-메모리-수성-골든타임-1-2년-선제개.md",
+            "title": "\"韓 메모리, 수성 골든타임 1~2년…선제개발·투자 시급\""
           }
         ]
       },
@@ -229650,7 +230145,7 @@
       {
         "date": "2026-11-30",
         "title": "AI 능력이 보안·신뢰 리스크로",
-        "summary": "모델 능력과 행동 정책이 곧 보안·신뢰 리스크로 연결되기 시작했다.",
+        "summary": "AI가 공격 비용을 낮추며 보안이 도입의 선결 과제로 떠올랐다.",
         "articles": [
           {
             "date": "2026-11-30",
@@ -229666,6 +230161,11 @@
             "date": "2026-11-30",
             "file": "20261130-구글-ai-수장-최근-성능-개선-ai.md",
             "title": "구글 AI 수장 \"최근 성능 개선 AI 스스로 이뤄…AGI 목표\""
+          },
+          {
+            "date": "2026-11-30",
+            "file": "20261130-일본-기업-ai-사이버-공격-급증에-.md",
+            "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월"
           }
         ]
       },
