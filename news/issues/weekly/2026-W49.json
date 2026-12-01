@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-01T08:13:32.679290+09:00",
-  "run_id": "run_20261201_081332",
-  "summary_ko": "에이전트가 업무·매출로 확산되는 가운데 속도 조절과 칩·암호 통제가 과제로 부상한 주.",
+  "updated_at": "2026-12-01T12:12:05.922477+09:00",
+  "run_id": "run_20261201_121205",
+  "summary_ko": "에이전트가 업무·금융으로 확산되는 가운데 속도 조절과 칩·암호 통제가 과제로 부상한 주.",
   "issues": [
     {
-      "title": "에이전트의 업무·커머스 확산과 통제",
-      "body_ko": "에이전트가 결제·오피스로 번지며 접근 권한과 책임 규범이 도입 전제가 됐다.",
+      "title": "에이전트의 업무·금융 확산과 통제",
+      "body_ko": "에이전트가 결제·오피스·은행 채널로 번지며 권한과 책임 규범이 도입 전제가 됐다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -33,8 +33,19 @@
           "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
         },
         {
-          "url": "https://www.finextra.com/blogposting/33614/ai-agents-can-now-initiate-payments-who-governs-the-agreement-when-they-get-it-wrong?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "title": ""
+          "date": "2026-12-01",
+          "file": "20261201-aws-launches-special.md",
+          "title": "AWS launches specialised AI for financial services"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+          "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\""
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
+          "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축"
         }
       ]
     },
@@ -70,7 +81,7 @@
     },
     {
       "title": "칩 통제와 인프라 병목",
-      "body_ko": "칩 통제가 추적 의무로 구체화되고 전력·인력 병목이 겹쳐 조달 리스크가 커졌다.",
+      "body_ko": "칩 통제가 추적 의무로 구체화되고 전력 병목이 입지 경쟁으로 번져 조달 리스크가 커졌다.",
       "topics": [
         "ai_compute_energy",
         "ai_policy"
@@ -105,12 +116,22 @@
           "date": "2026-12-01",
           "file": "20261201-ai-데이터센터-전력난에-센서-sw로.md",
           "title": "AI 데이터센터 전력난에…센서·SW로 송전망 용량 높인다"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
+          "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치"
         }
       ]
     },
     {
       "title": "AI발 암호·보안 위협",
-      "body_ko": "AI가 양자내성암호까지 흔들며 보안이 AI 도입의 선결 조건으로 굳어졌다.",
+      "body_ko": "AI가 양자내성암호까지 흔들며 개발사 내부 통제와 보안 투자가 동시에 강화됐다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -135,6 +156,16 @@
           "date": "2026-12-01",
           "file": "20261201-국내-금융권-정보보호-예산-비중-10.md",
           "title": "국내 금융권 정보보호 예산 비중 10.2%…AI 투자는 '자체 구축' 집중"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
+          "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
+          "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
         }
       ]
     },

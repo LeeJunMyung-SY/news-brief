@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-30T23:13:43+00:00",
+  "generated_at": "2026-12-01T03:12:16+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1358,
+      "count": 1359,
       "latest_date": "2026-12-01"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1819,
+      "count": 1821,
       "latest_date": "2026-12-01"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1869,
+      "count": 1871,
       "latest_date": "2026-12-01"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4247,
+      "count": 4250,
       "latest_date": "2026-12-01"
     },
     {
@@ -40,14 +40,14 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1436,
+      "count": 1439,
       "latest_date": "2026-12-01"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1214,
+      "count": 1219,
       "latest_date": "2026-12-01"
     },
     {
@@ -109,6 +109,35 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-aws-launches-special.md",
+        "title": "AWS launches specialised AI for financial services",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#enterprise-ai",
+          "#agent",
+          "#aws",
+          "#vertical-ai"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+        "title": "서기원 차기 KB국민은행장 내정자 'AI·핀테크 대응…일하는 방식 바꿀 것'",
+        "importance": 7,
+        "tags": [
+          "#banking",
+          "#org-change",
+          "#agent-banking",
+          "#kb"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261201092925"
       },
       {
         "date": "2026-12-01",
@@ -26544,6 +26573,20 @@
         "url": "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/"
       },
       {
+        "date": "2026-12-01",
+        "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
+        "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다",
+        "importance": 6,
+        "tags": [
+          "#on-premise",
+          "#open-weights",
+          "#closed-network",
+          "#finance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261201110859"
+      },
+      {
         "date": "2026-11-30",
         "file": "20261130-an-expert-cryptograp.md",
         "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
@@ -46178,6 +46221,35 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261201000006"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
+        "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...'실질적 위협 없어'",
+        "importance": 6,
+        "tags": [
+          "#pqc",
+          "#cryptography",
+          "#anthropic",
+          "#security-research"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217963"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
+        "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한",
+        "importance": 6,
+        "tags": [
+          "#ai-governance",
+          "#cryptography",
+          "#pqc",
+          "#internal-policy",
+          "#openai"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217979"
       },
       {
         "date": "2026-11-30",
@@ -73180,6 +73252,21 @@
       },
       {
         "date": "2026-12-01",
+        "file": "20261201-aws-launches-special.md",
+        "title": "AWS launches specialised AI for financial services",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#enterprise-ai",
+          "#agent",
+          "#aws",
+          "#vertical-ai"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-01",
         "file": "20261201-nvidia-tightens-chip.md",
         "title": "Nvidia tightens chip controls with new hires and tracking requirements",
         "importance": 7,
@@ -73210,6 +73297,20 @@
       },
       {
         "date": "2026-12-01",
+        "file": "20261201-ai-매출-비중-30-넘긴-한컴-34.md",
+        "title": "AI 매출 비중 30% 넘긴 한컴, 343억 주주환원 나선 배경",
+        "importance": 6,
+        "tags": [
+          "#monetization",
+          "#roi-case",
+          "#software",
+          "#shareholder-return"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680094"
+      },
+      {
+        "date": "2026-12-01",
         "file": "20261201-spacexsi-absorbs-cur.md",
         "title": "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
         "importance": 6,
@@ -73235,6 +73336,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=680042"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-삼성중공업-세계-첫-대형-부유식-데이.md",
+        "title": "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권",
+        "importance": 6,
+        "tags": [
+          "#data-center",
+          "#floating-dc",
+          "#new-business",
+          "#shipbuilding"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217970"
       },
       {
         "date": "2026-11-30",
@@ -143601,6 +143716,47 @@
         "url": "https://www.etnews.com/20261201000006"
       },
       {
+        "date": "2026-12-01",
+        "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+        "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”",
+        "importance": 6,
+        "tags": [
+          "#power-grid",
+          "#data-center",
+          "#policy-proposal",
+          "#liquid-cooling"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261201000164"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
+        "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치",
+        "importance": 6,
+        "tags": [
+          "#data-center",
+          "#public-ai",
+          "#regional-strategy"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261201000180"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-삼성중공업-세계-첫-대형-부유식-데이.md",
+        "title": "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권",
+        "importance": 6,
+        "tags": [
+          "#data-center",
+          "#floating-dc",
+          "#new-business",
+          "#shipbuilding"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217970"
+      },
+      {
         "date": "2026-11-30",
         "file": "20261130-sk-k-ai-얼라이언스-구상-100.md",
         "title": "SK, 'K-AI 얼라이언스' 구상…100조 규모 AI생태계 구축",
@@ -164268,6 +164424,49 @@
       },
       {
         "date": "2026-12-01",
+        "file": "20261201-aws-launches-special.md",
+        "title": "AWS launches specialised AI for financial services",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#enterprise-ai",
+          "#agent",
+          "#aws",
+          "#vertical-ai"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
+        "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축",
+        "importance": 7,
+        "tags": [
+          "#securities",
+          "#ai-adoption",
+          "#internal-platform",
+          "#closed-network"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261201087300008"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+        "title": "서기원 차기 KB국민은행장 내정자 'AI·핀테크 대응…일하는 방식 바꿀 것'",
+        "importance": 7,
+        "tags": [
+          "#banking",
+          "#org-change",
+          "#agent-banking",
+          "#kb"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261201092925"
+      },
+      {
+        "date": "2026-12-01",
         "file": "20261201-duco-partners-aws-qu.md",
         "title": "Duco partners AWS Quick to drive post-trade efficiency",
         "importance": 6,
@@ -164279,6 +164478,34 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/pressarticle/111805/duco-partners-aws-quick-to-drive-post-trade-efficiency?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
+        "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다",
+        "importance": 6,
+        "tags": [
+          "#on-premise",
+          "#open-weights",
+          "#closed-network",
+          "#finance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261201110859"
+      },
+      {
+        "date": "2026-12-01",
+        "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
+        "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...'실질적 위협 없어'",
+        "importance": 6,
+        "tags": [
+          "#pqc",
+          "#cryptography",
+          "#anthropic",
+          "#security-research"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=217963"
       },
       {
         "date": "2026-11-30",
@@ -193731,21 +193958,13 @@
             "date": "2026-12-01",
             "file": "20261201-openai-would-rather-.md",
             "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
-          },
-          {
-            "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-            "title": ""
-          },
-          {
-            "url": "https://zdnet.co.kr/view/?no=20261130212807",
-            "title": ""
           }
         ]
       },
       {
         "date": "2026-12-01",
         "title": "AI가 흔든 차세대 암호",
-        "summary": "AI가 암호 전환 계획 자체의 재점검을 요구하고 있다.",
+        "summary": "위협은 아직 이론적이나 개발사 스스로 사용 통제에 나섰다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -193753,19 +193972,21 @@
             "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
           },
           {
-            "url": "https://www.bloter.net/news/articleView.html?idxno=680058",
-            "title": ""
+            "date": "2026-12-01",
+            "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
+            "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
           },
           {
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-            "title": ""
+            "date": "2026-12-01",
+            "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
+            "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
           }
         ]
       },
       {
         "date": "2026-12-01",
-        "title": "칩 통제의 기업 내재화",
-        "summary": "수출 통제가 공급사의 추적 의무로 내려와 조달 조건이 바뀐다.",
+        "title": "칩 통제와 전력 입지 경쟁",
+        "summary": "인프라 확보 조건이 규제 감사와 전력 접속으로 좁혀졌다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -193778,10 +193999,6 @@
             "title": "EU, 美 대중 반도체 장비 수출 통제 'MATCH 법안'에 공동 반발"
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=217945",
-            "title": ""
-          },
-          {
             "date": "2026-12-01",
             "file": "20261201-amazon-plans-to-sell.md",
             "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
@@ -193790,6 +194007,21 @@
             "date": "2026-12-01",
             "file": "20261201-엔비디아-이스라엘에-20만개-규모-g.md",
             "title": "엔비디아, 이스라엘에 20만개 규모 GPU 투입…차세대 'AI 팩토리' 대규모 구축"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+            "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
+            "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-삼성중공업-세계-첫-대형-부유식-데이.md",
+            "title": "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권"
           }
         ]
       },
@@ -201343,14 +201575,6 @@
             "date": "2026-12-01",
             "file": "20261201-openai-would-rather-.md",
             "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
-          },
-          {
-            "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-            "title": ""
-          },
-          {
-            "url": "https://zdnet.co.kr/view/?no=20261130212807",
-            "title": ""
           }
         ]
       },
@@ -205510,7 +205734,7 @@
       {
         "date": "2026-12-01",
         "title": "AI가 흔든 차세대 암호",
-        "summary": "AI가 암호 전환 계획 자체의 재점검을 요구하고 있다.",
+        "summary": "위협은 아직 이론적이나 개발사 스스로 사용 통제에 나섰다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -205518,19 +205742,21 @@
             "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
           },
           {
-            "url": "https://www.bloter.net/news/articleView.html?idxno=680058",
-            "title": ""
+            "date": "2026-12-01",
+            "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
+            "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
           },
           {
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-            "title": ""
+            "date": "2026-12-01",
+            "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
+            "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
           }
         ]
       },
       {
         "date": "2026-12-01",
-        "title": "업무의 에이전트 전환·금융 내재화",
-        "summary": "업무 도구가 에이전트형으로 바뀌고 금융권은 내재화로 대응한다.",
+        "title": "금융권 AI 내재화·에이전트 뱅킹",
+        "summary": "금융 AX가 사내 플랫폼과 에이전트 채널 재편으로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -205549,8 +205775,23 @@
           },
           {
             "date": "2026-12-01",
-            "file": "20261201-ai로-감사시간-아껴-해킹-횡령-위험.md",
-            "title": "“AI로 감사시간 아껴 해킹·횡령 위험 더 살피죠”"
+            "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
+            "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+            "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\""
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-aws-launches-special.md",
+            "title": "AWS launches specialised AI for financial services"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
+            "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다"
           }
         ]
       },
@@ -211920,8 +212161,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-01",
-        "title": "칩 통제의 기업 내재화",
-        "summary": "수출 통제가 공급사의 추적 의무로 내려와 조달 조건이 바뀐다.",
+        "title": "칩 통제와 전력 입지 경쟁",
+        "summary": "인프라 확보 조건이 규제 감사와 전력 접속으로 좁혀졌다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -211934,10 +212175,6 @@
             "title": "EU, 美 대중 반도체 장비 수출 통제 'MATCH 법안'에 공동 반발"
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=217945",
-            "title": ""
-          },
-          {
             "date": "2026-12-01",
             "file": "20261201-amazon-plans-to-sell.md",
             "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
@@ -211946,6 +212183,21 @@
             "date": "2026-12-01",
             "file": "20261201-엔비디아-이스라엘에-20만개-규모-g.md",
             "title": "엔비디아, 이스라엘에 20만개 규모 GPU 투입…차세대 'AI 팩토리' 대규모 구축"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+            "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
+            "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-삼성중공업-세계-첫-대형-부유식-데이.md",
+            "title": "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권"
           }
         ]
       },
@@ -217638,8 +217890,8 @@
     "ai_agents": [
       {
         "date": "2026-12-01",
-        "title": "업무의 에이전트 전환·금융 내재화",
-        "summary": "업무 도구가 에이전트형으로 바뀌고 금융권은 내재화로 대응한다.",
+        "title": "금융권 AI 내재화·에이전트 뱅킹",
+        "summary": "금융 AX가 사내 플랫폼과 에이전트 채널 재편으로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -217658,8 +217910,23 @@
           },
           {
             "date": "2026-12-01",
-            "file": "20261201-ai로-감사시간-아껴-해킹-횡령-위험.md",
-            "title": "“AI로 감사시간 아껴 해킹·횡령 위험 더 살피죠”"
+            "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
+            "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+            "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\""
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-aws-launches-special.md",
+            "title": "AWS launches specialised AI for financial services"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
+            "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다"
           }
         ]
       },
@@ -224803,8 +225070,8 @@
     "ai_industry": [
       {
         "date": "2026-12-01",
-        "title": "업무의 에이전트 전환·금융 내재화",
-        "summary": "업무 도구가 에이전트형으로 바뀌고 금융권은 내재화로 대응한다.",
+        "title": "금융권 AI 내재화·에이전트 뱅킹",
+        "summary": "금융 AX가 사내 플랫폼과 에이전트 채널 재편으로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-01",
@@ -224823,8 +225090,23 @@
           },
           {
             "date": "2026-12-01",
-            "file": "20261201-ai로-감사시간-아껴-해킹-횡령-위험.md",
-            "title": "“AI로 감사시간 아껴 해킹·횡령 위험 더 살피죠”"
+            "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
+            "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
+            "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\""
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-aws-launches-special.md",
+            "title": "AWS launches specialised AI for financial services"
+          },
+          {
+            "date": "2026-12-01",
+            "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
+            "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다"
           }
         ]
       },
