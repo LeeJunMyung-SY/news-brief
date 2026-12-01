@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-01T16:15:44.753909+09:00",
-  "run_id": "run_20261201_161544",
-  "summary_ko": "에이전트·금융 AX가 제도권에 들어서는 가운데 AI 통제와 인프라 조달이 핵심 과제로 떠오른 주.",
+  "updated_at": "2026-12-02T08:38:37.586174+09:00",
+  "run_id": "run_20261202_083837",
+  "summary_ko": "에이전트·금융 AX가 제도권에 들어서고 클라우드가 기업 AI 판을 재편한 주.",
   "issues": [
     {
       "title": "에이전트의 업무·금융 확산과 제도화",
-      "body_ko": "에이전트가 결제·오피스·은행으로 번지자 당국이 결제 표준과 책임 규율 마련에 나섰다.",
+      "body_ko": "에이전트가 결제·은행 거래로 번지자 당국이 실증과 책임 규율로 제도화에 나섰다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -19,18 +19,8 @@
         },
         {
           "date": "2026-11-30",
-          "file": "20261130-쿠팡-ai-에이전트-자동접속-제한-사.md",
-          "title": "쿠팡, AI 에이전트 자동접속 제한…사전 서면 승인 의무화"
-        },
-        {
-          "date": "2026-11-30",
           "file": "20261130-nh농협은행-기업뱅킹에-ai-에이전트.md",
           "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-amazon-launches-ai-n.md",
-          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
         },
         {
           "date": "2026-12-01",
@@ -44,34 +34,55 @@
         },
         {
           "date": "2026-12-01",
-          "file": "20261201-게시판-교보증권-사내-ai-플랫폼-에.md",
-          "title": "[게시판] 교보증권, 사내 AI 플랫폼 '에이드' 구축"
-        },
-        {
-          "date": "2026-12-01",
           "file": "20261201-금융위-ai-산업에-매년-10조원-공.md",
           "title": "금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
+          "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다"
         }
       ]
     },
     {
-      "title": "프런티어 AI 속도 조절의 국제화",
-      "body_ko": "선두 연구소의 자율 제한이 국가 간 공동 안전기준 논의로 확산됐다.",
+      "title": "클라우드 빅테크의 엔터프라이즈 공세",
+      "body_ko": "클라우드사가 모델·에이전트·업무도구·칩을 묶어 기업 AI의 기본 플랫폼 자리를 노린다.",
+      "topics": [
+        "ai_industry",
+        "llm_models",
+        "ai_agents"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-01",
+          "file": "20261201-amazon-launches-ai-n.md",
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-샘-알트먼-오픈ai-보안-ai-모델-.md",
+          "title": "샘 알트먼 \"오픈AI 보안 AI 모델, AWS서 출시…기업 AI 도입 함께 지원\""
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-amazon-releases-its-.md",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-기업-업무-이해하는-ai-에이전트-만.md",
+          "title": "기업 업무 이해하는 AI 에이전트 만든다…AWS, '컨텍스트' 정식 출시"
+        }
+      ]
+    },
+    {
+      "title": "프런티어 AI 통제의 국제화",
+      "body_ko": "연구소 자율 제한이 정부 기관 경고와 국제 레드라인 논의로 확산됐다.",
       "topics": [
         "ai_policy",
         "llm_models"
       ],
       "articles": [
-        {
-          "date": "2026-11-30",
-          "file": "20261130-구글-ai-수장-최근-성능-개선-ai.md",
-          "title": "구글 AI 수장 \"최근 성능 개선 AI 스스로 이뤄…AGI 목표\""
-        },
-        {
-          "date": "2026-11-30",
-          "file": "20261130-anthropic-rejects-cl.md",
-          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development"
-        },
         {
           "date": "2026-12-01",
           "file": "20261201-anthropic-pauses-fro.md",
@@ -86,46 +97,27 @@
           "date": "2026-12-01",
           "file": "20261201-영국-총리-ai-발전-인간-통제-능력.md",
           "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-uk-ai-security-insti.md",
+          "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
         }
       ]
     },
     {
-      "title": "칩 통제·전력 병목과 GPU 수급 반전",
-      "body_ko": "통제 강화와 전력 병목 속에 GPU 과잉 신호가 겹쳐 조달 전략 재점검이 필요해졌다.",
+      "title": "AI 인프라 조달·금융 구도 재편",
+      "body_ko": "연산 공급 확대와 GPU 과잉 신호 속에 칩 통제·전력·금융 조건이 조달 전략을 바꾸고 있다.",
       "topics": [
         "ai_compute_energy",
-        "ai_policy"
+        "ai_policy",
+        "금융회사 AI"
       ],
       "articles": [
         {
           "date": "2026-11-30",
-          "file": "20261130-젠슨-황-이번-주-의회-출석-대중-칩.md",
-          "title": "젠슨 황, 이번 주 美 의회 출석…'대중 칩 유출·수출통제' 집중 추궁 예고"
-        },
-        {
-          "date": "2026-11-30",
           "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
           "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\""
-        },
-        {
-          "date": "2026-11-30",
-          "file": "20261130-ai-병목-메모리-칩에서-전력으로-전.md",
-          "title": "AI 병목, 메모리 칩에서 전력으로…\"전기를 가진 자가 이긴다\" [2027년 대전망]"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-nvidia-tightens-chip.md",
-          "title": "Nvidia tightens chip controls with new hires and tracking requirements"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-eu-대중-반도체-장비-수출-통제-m.md",
-          "title": "EU, 美 대중 반도체 장비 수출 통제 'MATCH 법안'에 공동 반발"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
-          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
         },
         {
           "date": "2026-12-01",
@@ -134,14 +126,34 @@
         },
         {
           "date": "2026-12-01",
-          "file": "20261201-gs건설-동해-데이터센터-임차-협상-.md",
-          "title": "GS건설, 동해 데이터센터 임차 협상 진전…공사 매출 확대 '탄력'"
+          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-aws-자체-ai-칩-성능-10배로-.md",
+          "title": "AWS, 자체 AI 칩 성능 10배로…엔비디아 GPU도 200만 개 늘린다"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-엔비디아-경쟁사-세레브라스와-분리형-.md",
+          "title": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-spacex-coreweave-tap.md",
+          "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
+          "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
         }
       ]
     },
     {
       "title": "AI발 암호·보안 위협",
-      "body_ko": "AI가 양자내성암호까지 흔들며 개발사 내부 통제와 보안 투자가 동시에 강화됐다.",
+      "body_ko": "AI가 양자내성암호까지 흔들며 금융 감독기구가 암호 전환을 직접 의제로 올렸다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -151,11 +163,6 @@
           "date": "2026-11-30",
           "file": "20261130-an-expert-cryptograp.md",
           "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
-        },
-        {
-          "date": "2026-11-30",
-          "file": "20261130-일본-기업-ai-사이버-공격-급증에-.md",
-          "title": "일본 기업, AI 사이버 공격 급증에 비상…인구당 공격 건수 미국 추월"
         },
         {
           "date": "2026-12-01",
@@ -169,54 +176,17 @@
         },
         {
           "date": "2026-12-01",
-          "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
-          "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
-        },
-        {
-          "date": "2026-12-01",
           "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
           "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
-        }
-      ]
-    },
-    {
-      "title": "국내 AI 생태계와 로봇 공급망",
-      "body_ko": "국내 AI 투자와 로봇 양산이 커지는 가운데 중국의 로봇 수출 통제가 공급망 변수로 떠올랐다.",
-      "topics": [
-        "ai_industry",
-        "physical_ai_robotics",
-        "physical_ai"
-      ],
-      "articles": [
-        {
-          "date": "2026-11-30",
-          "file": "20261130-sk-k-ai-얼라이언스-구상-100.md",
-          "title": "SK, 'K-AI 얼라이언스' 구상…100조 규모 AI생태계 구축"
         },
         {
-          "date": "2026-11-30",
-          "file": "20261130-삼성전자-ces서-첫-휴머노이드-공개.md",
-          "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술"
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+          "title": ""
         },
         {
-          "date": "2026-11-30",
-          "file": "20261130-첫-고객-맞은-현대차-기아-모베드-산.md",
-          "title": "첫 고객 맞은 현대차·기아 '모베드', 산업 현장으로 무대 확장"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-두산로보틱스-생산시설-4배-확장-솔루.md",
-          "title": "두산로보틱스, 美 생산시설 4배 확장 '솔루션사업' 승부"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-중국-군사-활용-가능한-로봇-수출-제.md",
-          "title": "중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-모두의-ai-15일-출시-해외-유료-.md",
-          "title": "'모두의 AI' 15일 출시...\"해외 유료 AI 성능 90%, 추론은 아직\""
+          "date": "2026-12-02",
+          "file": "20261202-pra-and-lloyds-chief.md",
+          "title": "PRA and Lloyds chiefs raise encryption concerns"
         }
       ]
     }
