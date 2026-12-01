@@ -1,118 +1,18 @@
 {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01T12:12:05.922477+09:00",
-  "run_id": "run_20261201_121205",
-  "summary_ko": "속도 조절·암호 통제 속에 금융권은 AI 내재화와 에이전트 전환을 서두른 하루.",
+  "updated_at": "2026-12-01T16:15:44.753909+09:00",
+  "run_id": "run_20261201_161544",
+  "summary_ko": "금융 AX 빗장이 풀리는 사이 프런티어 AI 통제는 국가 의제로 커진 하루.",
   "issues": [
     {
-      "title": "프런티어 AI 속도 조절 공식화",
-      "summary_ko": "선두 연구소의 자율규제가 입법 논의의 기준점이 됐다.",
-      "topics": [
-        "ai_policy",
-        "llm_models"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-01",
-          "file": "20261201-anthropic-pauses-fro.md",
-          "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-openai-would-rather-.md",
-          "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
-        }
-      ]
-    },
-    {
-      "title": "AI가 흔든 차세대 암호",
-      "summary_ko": "위협은 아직 이론적이나 개발사 스스로 사용 통제에 나섰다.",
-      "topics": [
-        "ai_policy",
-        "금융회사 AI"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-01",
-          "file": "20261201-anthropic-reportedly.md",
-          "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-앤트로픽-미공개-클로드-암호-연구-공.md",
-          "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\""
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
-          "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
-        }
-      ]
-    },
-    {
-      "title": "칩 통제와 전력 입지 경쟁",
-      "summary_ko": "인프라 확보 조건이 규제 감사와 전력 접속으로 좁혀졌다.",
-      "topics": [
-        "ai_compute_energy",
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-01",
-          "file": "20261201-nvidia-tightens-chip.md",
-          "title": "Nvidia tightens chip controls with new hires and tracking requirements"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-eu-대중-반도체-장비-수출-통제-m.md",
-          "title": "EU, 美 대중 반도체 장비 수출 통제 'MATCH 법안'에 공동 반발"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-amazon-plans-to-sell.md",
-          "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-엔비디아-이스라엘에-20만개-규모-g.md",
-          "title": "엔비디아, 이스라엘에 20만개 규모 GPU 투입…차세대 'AI 팩토리' 대규모 구축"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
-          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
-          "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-삼성중공업-세계-첫-대형-부유식-데이.md",
-          "title": "삼성중공업, 세계 첫 대형 부유식 데이터센터 수주 가시권"
-        }
-      ]
-    },
-    {
-      "title": "금융권 AI 내재화·에이전트 뱅킹",
-      "summary_ko": "금융 AX가 사내 플랫폼과 에이전트 채널 재편으로 옮겨갔다.",
+      "title": "금융 AX 규제 빗장 해제",
+      "summary_ko": "망분리 해제와 결제 규율로 금융 AX의 제도 전제가 바뀐다.",
       "topics": [
         "금융회사 AI",
-        "ai_agents",
-        "ai_industry"
+        "ai_policy",
+        "ai_agents"
       ],
       "articles": [
-        {
-          "date": "2026-12-01",
-          "file": "20261201-amazon-launches-ai-n.md",
-          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-duco-partners-aws-qu.md",
-          "title": "Duco partners AWS Quick to drive post-trade efficiency"
-        },
         {
           "date": "2026-12-01",
           "file": "20261201-국내-금융권-정보보호-예산-비중-10.md",
@@ -135,8 +35,118 @@
         },
         {
           "date": "2026-12-01",
-          "file": "20261201-비드래프트-1800억-파라미터-ai-.md",
-          "title": "비드래프트, 1800억 파라미터 AI 노트북 한 대에 담았다"
+          "file": "20261201-duco-partners-aws-qu.md",
+          "title": "Duco partners AWS Quick to drive post-trade efficiency"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-금융위-ai-산업에-매년-10조원-공.md",
+          "title": "금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진"
+        },
+        {
+          "url": "https://www.mk.co.kr/news/economy/12222674",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "프런티어 AI 통제의 국제화",
+      "summary_ko": "기업 자율규제와 내부 통제가 국가 간 공동 기준 논의로 번졌다.",
+      "topics": [
+        "ai_policy",
+        "llm_models"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-01",
+          "file": "20261201-anthropic-pauses-fro.md",
+          "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-openai-would-rather-.md",
+          "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-anthropic-reportedly.md",
+          "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
+          "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-영국-총리-ai-발전-인간-통제-능력.md",
+          "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진"
+        }
+      ]
+    },
+    {
+      "title": "AI 인프라 수급의 반전",
+      "summary_ko": "GPU 과잉 신호와 대형 임차 수요가 겹쳐 조달 협상력이 이동한다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-01",
+          "file": "20261201-nvidia-tightens-chip.md",
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-amazon-plans-to-sell.md",
+          "title": "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
+          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-데이터센터-서밋-in-충청-세종시-원.md",
+          "title": "[데이터센터 서밋 in 충청] 세종시, 원전 1기급 AI 데이터센터 유치"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-엔비디아-gpu-공급-과잉-조짐-서버.md",
+          "title": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-gs건설-동해-데이터센터-임차-협상-.md",
+          "title": "GS건설, 동해 데이터센터 임차 협상 진전…공사 매출 확대 '탄력'"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-크래프톤-크래프톤그리드-주식-2천50.md",
+          "title": "크래프톤 \"크래프톤그리드 주식 2천500억원에 취득\""
+        }
+      ]
+    },
+    {
+      "title": "로봇 기술의 블록화와 개방",
+      "summary_ko": "통제와 플랫폼 개방이 동시에 로봇 공급망 선택지를 재편한다.",
+      "topics": [
+        "physical_ai_robotics",
+        "physical_ai",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-01",
+          "file": "20261201-중국-군사-활용-가능한-로봇-수출-제.md",
+          "title": "중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제"
+        },
+        {
+          "date": "2026-12-01",
+          "file": "20261201-xpeng-says-its-own-c.md",
+          "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers"
         }
       ]
     }
