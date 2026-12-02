@@ -1,12 +1,12 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T12:11:12.484908+09:00",
-  "run_id": "run_20261202_121112",
-  "summary_ko": "클라우드 재편 속 에이전트 결제가 실증에 들고 AI 칩은 국가 자산이 된 하루.",
+  "updated_at": "2026-12-02T16:16:14.941101+09:00",
+  "run_id": "run_20261202_161614",
+  "summary_ko": "기업 AI가 클라우드 패키지와 실거래로 옮겨가고 칩은 안보 리스크가 된 하루.",
   "issues": [
     {
       "title": "클라우드발 엔터프라이즈 AI 재편",
-      "summary_ko": "기업 AI 구매 단위가 클라우드 패키지로 옮겨가고 있다.",
+      "summary_ko": "기업 AI 구매 단위가 통합 패키지로 옮겨가고 있다.",
       "topics": [
         "ai_industry",
         "llm_models",
@@ -38,12 +38,22 @@
           "date": "2026-12-02",
           "file": "20261202-맷-가먼-aws-ceo-ai-에이전트.md",
           "title": "맷 가먼 AWS CEO \"AI 에이전트가 소프트웨어의 새로운 슈퍼유저\""
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-엔비디아-차세대-오픈-모델-네모트론-.md",
+          "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-델-엔비디아-ai-에이전트-데이터-처.md",
+          "title": "델·엔비디아, AI 에이전트 데이터 처리 최대 4배 가속…스토리지서 접근 통제"
         }
       ]
     },
     {
-      "title": "에이전트 결제의 실증 확산",
-      "summary_ko": "에이전트 결제가 국내외 금융 인프라에 실제로 붙고 있다.",
+      "title": "에이전트의 실거래 진입",
+      "summary_ko": "에이전트가 결제·예매 같은 실거래 채널에 붙고 있다.",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -57,11 +67,6 @@
         },
         {
           "date": "2026-12-02",
-          "file": "20261202-google-reportedly-pl.md",
-          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
-        },
-        {
-          "date": "2026-12-02",
           "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
           "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
         },
@@ -72,14 +77,24 @@
         },
         {
           "date": "2026-12-02",
+          "file": "20261202-google-reportedly-pl.md",
+          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+        },
+        {
+          "date": "2026-12-02",
           "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
           "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-모두의-ai-로-ktx-예매한다-코레.md",
+          "title": "'모두의 AI'로 KTX 예매한다...코레일 공식 API 개방"
         }
       ]
     },
     {
       "title": "AI 칩의 국가 안보 자산화",
-      "summary_ko": "AI 칩이 기업 상품에서 국가 통제 자산으로 바뀌고 있다.",
+      "summary_ko": "AI 칩 공급이 정치·안보 리스크에 직접 노출됐다.",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -91,8 +106,14 @@
           "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218007",
-          "title": ""
+          "date": "2026-12-02",
+          "file": "20261202-메가스피드-내부-문건서-엔비디아칩-1.md",
+          "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-젠슨-황-청문회-후폭풍-부통령이-복귀.md",
+          "title": "젠슨 황 청문회 후폭풍…\"부통령이 복귀 압박, 백악관 기부 시인\""
         }
       ]
     },
@@ -121,11 +142,20 @@
           "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
         },
         {
-          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "date": "2026-12-02",
+          "file": "20261202-워크데이-ai-신규-계약-3배로-늘어.md",
+          "title": "워크데이, AI 신규 계약 3배로 늘어…연간 구독 매출 전망 상향"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261202134527",
           "title": ""
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261202094735",
+          "url": "https://www.hankyung.com/article/202612023936g",
+          "title": ""
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218015",
           "title": ""
         }
       ]
