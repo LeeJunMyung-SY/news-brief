@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:38:48+00:00",
+  "generated_at": "2026-12-02T03:11:27+00:00",
   "topics": [
     {
       "key": "llm_models",
@@ -12,21 +12,21 @@
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1830,
+      "count": 1833,
       "latest_date": "2026-12-02"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1881,
+      "count": 1885,
       "latest_date": "2026-12-02"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4269,
+      "count": 4273,
       "latest_date": "2026-12-02"
     },
     {
@@ -40,21 +40,21 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1447,
+      "count": 1448,
       "latest_date": "2026-12-02"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1225,
+      "count": 1229,
       "latest_date": "2026-12-02"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 706,
+      "count": 707,
       "latest_date": "2026-12-02"
     },
     {
@@ -82,8 +82,8 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 100,
-      "latest_date": "2026-11-30"
+      "count": 101,
+      "latest_date": "2026-12-02"
     },
     {
       "key": "robotics",
@@ -97,6 +97,21 @@
     "ai_agents": [
       {
         "date": "2026-12-02",
+        "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+        "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여",
+        "importance": 8,
+        "tags": [
+          "#agentic-payment",
+          "#finance",
+          "#ai-adoption",
+          "#pilot",
+          "#partnership"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202082600017"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
         "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다",
         "importance": 7,
@@ -108,6 +123,20 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/economy/12222912"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-mastercard-and-krung.md",
+        "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+        "importance": 7,
+        "tags": [
+          "#agentic-commerce",
+          "#banking",
+          "#partnership",
+          "#payments"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
         "date": "2026-12-02",
@@ -174,6 +203,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261202022533"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+        "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#retail",
+          "#geo",
+          "#market-research"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680209"
       },
       {
         "date": "2026-12-01",
@@ -46358,6 +46401,21 @@
     "ai_policy": [
       {
         "date": "2026-12-02",
+        "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+        "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여",
+        "importance": 8,
+        "tags": [
+          "#agentic-payment",
+          "#finance",
+          "#ai-adoption",
+          "#pilot",
+          "#partnership"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202082600017"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
         "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다",
         "importance": 7,
@@ -46413,6 +46471,20 @@
       },
       {
         "date": "2026-12-02",
+        "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+        "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#semiconductor",
+          "#government-stake",
+          "#nvidia"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218008"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-house-passes-baaja-p.md",
         "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
         "importance": 6,
@@ -46436,6 +46508,34 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218000"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-식약처-의약품-ai-심사시스템-가동-.md",
+        "title": "식약처, 의약품 AI 심사시스템 가동…검토서 초안 작성 지원",
+        "importance": 6,
+        "tags": [
+          "#public-sector-ai",
+          "#ai-adoption",
+          "#regtech",
+          "#healthcare"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202029600017"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-이형일-전기차-전환의-골든타임-자율주.md",
+        "title": "이형일 '전기차 전환의 골든타임…자율주행 상용화 기반 구축'",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#industrial-policy",
+          "#data-regulation",
+          "#physical-ai"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612020919058134"
       },
       {
         "date": "2026-12-01",
@@ -73598,6 +73698,20 @@
       },
       {
         "date": "2026-12-02",
+        "file": "20261202-mastercard-and-krung.md",
+        "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+        "importance": 7,
+        "tags": [
+          "#agentic-commerce",
+          "#banking",
+          "#partnership",
+          "#payments"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
         "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진",
         "importance": 7,
@@ -73609,6 +73723,20 @@
         ],
         "source": "연합뉴스 경제",
         "url": "https://www.yna.co.kr/view/AKR20261201171800053"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+        "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#semiconductor",
+          "#government-stake",
+          "#nvidia"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218008"
       },
       {
         "date": "2026-12-02",
@@ -73661,6 +73789,34 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261202022533"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+        "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#retail",
+          "#geo",
+          "#market-research"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680209"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-식약처-의약품-ai-심사시스템-가동-.md",
+        "title": "식약처, 의약품 AI 심사시스템 가동…검토서 초안 작성 지원",
+        "importance": 6,
+        "tags": [
+          "#public-sector-ai",
+          "#ai-adoption",
+          "#regtech",
+          "#healthcare"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202029600017"
       },
       {
         "date": "2026-12-02",
@@ -144335,6 +144491,20 @@
       },
       {
         "date": "2026-12-02",
+        "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+        "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#semiconductor",
+          "#government-stake",
+          "#nvidia"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218008"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-house-passes-baaja-p.md",
         "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
         "importance": 6,
@@ -165153,6 +165323,21 @@
     "금융회사 AI": [
       {
         "date": "2026-12-02",
+        "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+        "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여",
+        "importance": 8,
+        "tags": [
+          "#agentic-payment",
+          "#finance",
+          "#ai-adoption",
+          "#pilot",
+          "#partnership"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202082600017"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
         "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다",
         "importance": 7,
@@ -165164,6 +165349,20 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/economy/12222912"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-mastercard-and-krung.md",
+        "title": "Mastercard and Krungthai team on agentic commerce bank account payments",
+        "importance": 7,
+        "tags": [
+          "#agentic-commerce",
+          "#banking",
+          "#partnership",
+          "#payments"
+        ],
+        "source": "Finextra",
+        "url": "https://www.finextra.com/newsarticle/48841/mastercard-and-krungthai-team-on-agentic-commerce-bank-account-payments?utm_medium=rssfinextra&utm_source=finextrafeed"
       },
       {
         "date": "2026-12-02",
@@ -165208,6 +165407,20 @@
       },
       {
         "date": "2026-12-02",
+        "file": "20261202-게시판-nh농협은행-2026-ax-혁.md",
+        "title": "[게시판] NH농협은행, 2026 AX 혁신대상 시상식",
+        "importance": 6,
+        "tags": [
+          "#banking",
+          "#org-change",
+          "#ax",
+          "#ai-adoption"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202045300002"
+      },
+      {
+        "date": "2026-12-02",
         "file": "20261202-국민성장펀드-블라인드펀드-7-2조-조.md",
         "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화",
         "importance": 6,
@@ -165218,6 +165431,20 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/economy/12223505"
+      },
+      {
+        "date": "2026-12-02",
+        "file": "20261202-신한은행-급한-궁금증은-카톡으로-내일.md",
+        "title": "신한은행 '급한 궁금증은 카톡으로'…내일부터 챗봇 서비스",
+        "importance": 6,
+        "tags": [
+          "#banking",
+          "#chatbot",
+          "#ai-adoption",
+          "#customer-service"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202057800002"
       },
       {
         "date": "2026-12-01",
@@ -183130,6 +183357,20 @@
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218000"
       },
       {
+        "date": "2026-12-02",
+        "file": "20261202-이형일-전기차-전환의-골든타임-자율주.md",
+        "title": "이형일 '전기차 전환의 골든타임…자율주행 상용화 기반 구축'",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#industrial-policy",
+          "#data-regulation",
+          "#physical-ai"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612020919058134"
+      },
+      {
         "date": "2026-12-01",
         "file": "20261201-중국-군사-활용-가능한-로봇-수출-제.md",
         "title": "중국, 군사 활용 가능한 로봇 수출 제한...핵심 기술도 통제",
@@ -193417,6 +193658,20 @@
     ],
     "ai_workforce_training": [
       {
+        "date": "2026-12-02",
+        "file": "20261202-게시판-nh농협은행-2026-ax-혁.md",
+        "title": "[게시판] NH농협은행, 2026 AX 혁신대상 시상식",
+        "importance": 6,
+        "tags": [
+          "#banking",
+          "#org-change",
+          "#ax",
+          "#ai-adoption"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261202045300002"
+      },
+      {
         "date": "2026-11-30",
         "file": "20261130-ai-데이터센터-붐에-미국-산업계-비.md",
         "title": "AI 데이터센터 붐에 미국 산업계 비상…인력난·방산 타격·도심 진출",
@@ -194895,10 +195150,6 @@
         "summary": "투자 규모보다 성과와 재무 체력을 묻는 국면이다.",
         "articles": [
           {
-            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-            "title": ""
-          },
-          {
             "date": "2026-12-02",
             "file": "20261202-ai로-일은-빨라졌는데-기업-절반-가.md",
             "title": "AI로 일은 빨라졌는데…기업 절반 가까이 \"생산성 그대로\""
@@ -194912,6 +195163,14 @@
             "date": "2026-12-02",
             "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
             "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
+          },
+          {
+            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+            "title": ""
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261202094735",
+            "title": ""
           }
         ]
       },
@@ -209387,8 +209646,8 @@
       },
       {
         "date": "2026-12-02",
-        "title": "에이전트 금융의 실증 단계 진입",
-        "summary": "에이전트가 금융 거래 채널로 제도권에 들어서고 있다.",
+        "title": "에이전트 결제의 실증 확산",
+        "summary": "에이전트 결제가 국내외 금융 인프라에 실제로 붙고 있다.",
         "articles": [
           {
             "date": "2026-12-02",
@@ -209397,13 +209656,23 @@
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-국민성장펀드-블라인드펀드-7-2조-조.md",
-            "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화"
+            "file": "20261202-google-reportedly-pl.md",
+            "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-google-reportedly-pl.md",
-            "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+            "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+            "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
+          },
+          {
+            "date": "2026-12-02",
+            "file": "20261202-mastercard-and-krung.md",
+            "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
+          },
+          {
+            "date": "2026-12-02",
+            "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+            "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림"
           }
         ]
       },
@@ -216620,13 +216889,25 @@
       },
       {
         "date": "2026-12-02",
+        "title": "AI 칩의 국가 안보 자산화",
+        "summary": "AI 칩이 기업 상품에서 국가 통제 자산으로 바뀌고 있다.",
+        "articles": [
+          {
+            "date": "2026-12-02",
+            "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+            "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218007",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
         "title": "AI 투자 수익성 검증 압력",
         "summary": "투자 규모보다 성과와 재무 체력을 묻는 국면이다.",
         "articles": [
-          {
-            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-            "title": ""
-          },
           {
             "date": "2026-12-02",
             "file": "20261202-ai로-일은-빨라졌는데-기업-절반-가.md",
@@ -216641,6 +216922,14 @@
             "date": "2026-12-02",
             "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
             "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
+          },
+          {
+            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+            "title": ""
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261202094735",
+            "title": ""
           }
         ]
       },
@@ -222375,8 +222664,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-02",
-        "title": "에이전트 금융의 실증 단계 진입",
-        "summary": "에이전트가 금융 거래 채널로 제도권에 들어서고 있다.",
+        "title": "에이전트 결제의 실증 확산",
+        "summary": "에이전트 결제가 국내외 금융 인프라에 실제로 붙고 있다.",
         "articles": [
           {
             "date": "2026-12-02",
@@ -222385,34 +222674,23 @@
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-국민성장펀드-블라인드펀드-7-2조-조.md",
-            "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화"
-          },
-          {
-            "date": "2026-12-02",
             "file": "20261202-google-reportedly-pl.md",
             "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-02",
-        "title": "AI발 암호 위협의 감독 의제화",
-        "summary": "암호 전환이 금융 감독의 우선 과제로 올라섰다.",
-        "articles": [
-          {
-            "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-            "title": ""
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-pra-and-lloyds-chief.md",
-            "title": "PRA and Lloyds chiefs raise encryption concerns"
+            "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+            "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-uk-ai-security-insti.md",
-            "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
+            "file": "20261202-mastercard-and-krung.md",
+            "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
+          },
+          {
+            "date": "2026-12-02",
+            "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+            "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림"
           }
         ]
       },
@@ -222421,10 +222699,6 @@
         "title": "AI 투자 수익성 검증 압력",
         "summary": "투자 규모보다 성과와 재무 체력을 묻는 국면이다.",
         "articles": [
-          {
-            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-            "title": ""
-          },
           {
             "date": "2026-12-02",
             "file": "20261202-ai로-일은-빨라졌는데-기업-절반-가.md",
@@ -222439,6 +222713,14 @@
             "date": "2026-12-02",
             "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
             "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
+          },
+          {
+            "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+            "title": ""
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261202094735",
+            "title": ""
           }
         ]
       },
@@ -228849,8 +229131,8 @@
     "ai_policy": [
       {
         "date": "2026-12-02",
-        "title": "에이전트 금융의 실증 단계 진입",
-        "summary": "에이전트가 금융 거래 채널로 제도권에 들어서고 있다.",
+        "title": "에이전트 결제의 실증 확산",
+        "summary": "에이전트 결제가 국내외 금융 인프라에 실제로 붙고 있다.",
         "articles": [
           {
             "date": "2026-12-02",
@@ -228859,34 +229141,39 @@
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-국민성장펀드-블라인드펀드-7-2조-조.md",
-            "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화"
+            "file": "20261202-google-reportedly-pl.md",
+            "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
           },
           {
             "date": "2026-12-02",
-            "file": "20261202-google-reportedly-pl.md",
-            "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+            "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+            "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
+          },
+          {
+            "date": "2026-12-02",
+            "file": "20261202-mastercard-and-krung.md",
+            "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
+          },
+          {
+            "date": "2026-12-02",
+            "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+            "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림"
           }
         ]
       },
       {
         "date": "2026-12-02",
-        "title": "AI발 암호 위협의 감독 의제화",
-        "summary": "암호 전환이 금융 감독의 우선 과제로 올라섰다.",
+        "title": "AI 칩의 국가 안보 자산화",
+        "summary": "AI 칩이 기업 상품에서 국가 통제 자산으로 바뀌고 있다.",
         "articles": [
           {
-            "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+            "date": "2026-12-02",
+            "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+            "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218007",
             "title": ""
-          },
-          {
-            "date": "2026-12-02",
-            "file": "20261202-pra-and-lloyds-chief.md",
-            "title": "PRA and Lloyds chiefs raise encryption concerns"
-          },
-          {
-            "date": "2026-12-02",
-            "file": "20261202-uk-ai-security-insti.md",
-            "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
           }
         ]
       },

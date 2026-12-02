@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-02T08:38:37.586174+09:00",
-  "run_id": "run_20261202_083837",
-  "summary_ko": "에이전트·금융 AX가 제도권에 들어서고 클라우드가 기업 AI 판을 재편한 주.",
+  "updated_at": "2026-12-02T12:11:12.484908+09:00",
+  "run_id": "run_20261202_121112",
+  "summary_ko": "에이전트 금융이 실증에 들고 클라우드와 국가가 AI 판을 재편한 주.",
   "issues": [
     {
       "title": "에이전트의 업무·금융 확산과 제도화",
-      "body_ko": "에이전트가 결제·은행 거래로 번지자 당국이 실증과 책임 규율로 제도화에 나섰다.",
+      "body_ko": "에이전트가 결제·은행 거래로 번지자 당국 실증에 결제기관·핀테크가 합류하며 제도화가 빨라졌다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -41,6 +41,16 @@
           "date": "2026-12-02",
           "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
           "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+          "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-mastercard-and-krung.md",
+          "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
         }
       ]
     },
@@ -107,7 +117,7 @@
     },
     {
       "title": "AI 인프라 조달·금융 구도 재편",
-      "body_ko": "연산 공급 확대와 GPU 과잉 신호 속에 칩 통제·전력·금융 조건이 조달 전략을 바꾸고 있다.",
+      "body_ko": "GPU 과잉 신호 속 정부 개입·칩 통제·전력·금융 조건이 맞물려 조달 전략을 바꾸고 있다.",
       "topics": [
         "ai_compute_energy",
         "ai_policy",
@@ -148,6 +158,11 @@
           "date": "2026-12-02",
           "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
           "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+          "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
         }
       ]
     },
@@ -180,13 +195,13 @@
           "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
         },
         {
-          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-          "title": ""
-        },
-        {
           "date": "2026-12-02",
           "file": "20261202-pra-and-lloyds-chief.md",
           "title": "PRA and Lloyds chiefs raise encryption concerns"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+          "title": ""
         }
       ]
     }

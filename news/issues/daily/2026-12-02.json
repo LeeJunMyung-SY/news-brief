@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02T08:38:37.586174+09:00",
-  "run_id": "run_20261202_083837",
-  "summary_ko": "클라우드가 모델·에이전트·칩을 묶어 기업 AI 표준을 다툰 하루.",
+  "updated_at": "2026-12-02T12:11:12.484908+09:00",
+  "run_id": "run_20261202_121112",
+  "summary_ko": "클라우드 재편 속 에이전트 결제가 실증에 들고 AI 칩은 국가 자산이 된 하루.",
   "issues": [
     {
       "title": "클라우드발 엔터프라이즈 AI 재편",
@@ -42,8 +42,8 @@
       ]
     },
     {
-      "title": "에이전트 금융의 실증 단계 진입",
-      "summary_ko": "에이전트가 금융 거래 채널로 제도권에 들어서고 있다.",
+      "title": "에이전트 결제의 실증 확산",
+      "summary_ko": "에이전트 결제가 국내외 금융 인프라에 실제로 붙고 있다.",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -57,37 +57,42 @@
         },
         {
           "date": "2026-12-02",
-          "file": "20261202-국민성장펀드-블라인드펀드-7-2조-조.md",
-          "title": "국민성장펀드 블라인드펀드 7.2조 조기 결성…이달부터 투자 본격화"
+          "file": "20261202-google-reportedly-pl.md",
+          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
         },
         {
           "date": "2026-12-02",
-          "file": "20261202-google-reportedly-pl.md",
-          "title": "Google reportedly plans to turn Search into a personal AI agent that emails, shops, and calls businesses"
+          "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
+          "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-mastercard-and-krung.md",
+          "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
+        },
+        {
+          "date": "2026-12-02",
+          "file": "20261202-쇼핑몰-절반이-ai-답변서-실종-플래.md",
+          "title": "쇼핑몰 절반이 AI 답변서 실종…플래티어 조사로 본 쏠림"
         }
       ]
     },
     {
-      "title": "AI발 암호 위협의 감독 의제화",
-      "summary_ko": "암호 전환이 금융 감독의 우선 과제로 올라섰다.",
+      "title": "AI 칩의 국가 안보 자산화",
+      "summary_ko": "AI 칩이 기업 상품에서 국가 통제 자산으로 바뀌고 있다.",
       "topics": [
-        "금융회사 AI",
-        "ai_policy"
+        "ai_policy",
+        "ai_compute_energy"
       ],
       "articles": [
         {
-          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+          "date": "2026-12-02",
+          "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
+          "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218007",
           "title": ""
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-pra-and-lloyds-chief.md",
-          "title": "PRA and Lloyds chiefs raise encryption concerns"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-uk-ai-security-insti.md",
-          "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
         }
       ]
     },
@@ -100,10 +105,6 @@
         "금융회사 AI"
       ],
       "articles": [
-        {
-          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-          "title": ""
-        },
         {
           "date": "2026-12-02",
           "file": "20261202-ai로-일은-빨라졌는데-기업-절반-가.md",
@@ -118,6 +119,14 @@
           "date": "2026-12-02",
           "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
           "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
+        },
+        {
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+          "title": ""
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261202094735",
+          "title": ""
         }
       ]
     }
