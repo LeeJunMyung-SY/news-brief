@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-03T09:40:10.448677+09:00",
-  "run_id": "run_20261203_094010",
+  "updated_at": "2026-12-03T12:11:32.799468+09:00",
+  "run_id": "run_20261203_121132",
   "summary_ko": "에이전트가 실거래·금융 창구로 들고, 클라우드와 국가가 AI 판을 재편한 주.",
   "issues": [
     {
       "title": "에이전트의 실거래·금융 진입",
-      "body_ko": "에이전트가 결제·금융비교로 번지며 당국 실증과 유통 전략 분기를 불렀다.",
+      "body_ko": "에이전트가 결제·금융비교·국내 커머스로 번지며 당국 실증과 유통 전략 분기를 불렀다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -48,14 +48,20 @@
           "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680264",
-          "title": ""
+          "date": "2026-12-03",
+          "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+          "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+          "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다"
         }
       ]
     },
     {
       "title": "클라우드 빅테크의 엔터프라이즈 공세",
-      "body_ko": "클라우드가 모델·에이전트를 고객 데이터센터까지 묶어 기업 AI 기본 플랫폼을 노린다.",
+      "body_ko": "클라우드가 모델·에이전트·구축 인력을 묶어 기업 AI 기본 플랫폼 자리를 노린다.",
       "topics": [
         "ai_industry",
         "llm_models",
@@ -88,8 +94,14 @@
           "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261203041548",
-          "title": ""
+          "date": "2026-12-03",
+          "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+          "title": "AWS \"파트너와 함께 AI 시장 키운다\"…FDE 인증·교육 프로그램 신설"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-스노우플레이크-ai-수요에-3분기-매.md",
+          "title": "스노우플레이크, AI 수요에 3분기 매출 45% 성장…시간외 주가 10% 급등"
         }
       ]
     },
@@ -115,16 +127,12 @@
           "date": "2026-12-02",
           "file": "20261202-uk-ai-security-insti.md",
           "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
-        },
-        {
-          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-          "title": ""
         }
       ]
     },
     {
       "title": "AI 칩의 안보·사법 리스크화",
-      "body_ko": "우회수출 시인과 수사, 전력 병목이 겹쳐 연산 조달 전략을 다시 짜게 만든다.",
+      "body_ko": "우회수출 수사와 부처 간 엇갈린 신호, 전력 병목이 겹쳐 연산 조달 전략을 다시 짜게 만든다.",
       "topics": [
         "ai_compute_energy",
         "ai_policy"
@@ -164,6 +172,11 @@
           "date": "2026-12-03",
           "file": "20261203-k-전력기기-미국-데이터센터-수주-랠.md",
           "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-엔비디아-사태에-엇갈린-미-정부-메시.md",
+          "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호"
         }
       ]
     },
@@ -204,6 +217,11 @@
           "date": "2026-12-03",
           "file": "20261203-ai-minister-advises-.md",
           "title": "AI minister advises Brits to open second bank account in case of cyber shutdown"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+          "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다"
         }
       ]
     }

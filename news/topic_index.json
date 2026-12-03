@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-03T00:40:21+00:00",
+  "generated_at": "2026-12-03T03:11:44+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1370,
+      "count": 1371,
       "latest_date": "2026-12-03"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1842,
+      "count": 1847,
       "latest_date": "2026-12-03"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1894,
+      "count": 1897,
       "latest_date": "2026-12-03"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4286,
+      "count": 4294,
       "latest_date": "2026-12-03"
     },
     {
@@ -40,14 +40,14 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1454,
+      "count": 1456,
       "latest_date": "2026-12-03"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1235,
+      "count": 1237,
       "latest_date": "2026-12-03"
     },
     {
@@ -140,6 +140,63 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-스노우플레이크-ai-수요에-3분기-매.md",
+        "title": "스노우플레이크, AI 수요에 3분기 매출 45% 성장…시간외 주가 10% 급등",
+        "importance": 7,
+        "tags": [
+          "#monetization",
+          "#roi-case",
+          "#enterprise-ai",
+          "#data-platform",
+          "#earnings"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203092215"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+        "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동",
+        "importance": 7,
+        "tags": [
+          "#agentic-commerce",
+          "#partnership",
+          "#ai-adoption",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203092603"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+        "title": "AWS '파트너와 함께 AI 시장 키운다'…FDE 인증·교육 프로그램 신설",
+        "importance": 6,
+        "tags": [
+          "#enterprise-ai",
+          "#partnership",
+          "#fde",
+          "#monetization"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203112522"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+        "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#ai-agent",
+          "#red-teaming",
+          "#public-sector"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261203000146"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-perplexity-caught-an.md",
         "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
         "importance": 6,
@@ -151,6 +208,20 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+        "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#super-app",
+          "#ai-adoption",
+          "#korea"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261203000139"
       },
       {
         "date": "2026-12-03",
@@ -26872,6 +26943,21 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-kt-오픈라우터-공급-한-달만-토큰-.md",
+        "title": "KT, 오픈라우터 공급 한 달만 토큰 5000억개 처리",
+        "importance": 6,
+        "tags": [
+          "#inference",
+          "#monetization",
+          "#open-weights",
+          "#korea",
+          "#telco"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203103244"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-the-demand-for-front.md",
         "title": "The demand for frontier intelligence",
         "importance": 6,
@@ -46646,6 +46732,20 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+        "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#ai-agent",
+          "#red-teaming",
+          "#public-sector"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261203000146"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-perplexity-caught-an.md",
         "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
         "importance": 6,
@@ -46657,6 +46757,20 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-과기정통부-2027년-예산-29-7조.md",
+        "title": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
+        "importance": 6,
+        "tags": [
+          "#public-budget",
+          "#ai-policy",
+          "#korea",
+          "#government-support"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218055"
       },
       {
         "date": "2026-12-03",
@@ -46684,6 +46798,20 @@
         ],
         "source": "파이낸셜뉴스 경제",
         "url": "https://www.fnnews.com/news/202612030743009228"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-엔비디아-사태에-엇갈린-미-정부-메시.md",
+        "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#regulation",
+          "#gpu-supply"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218045"
       },
       {
         "date": "2026-12-02",
@@ -74027,6 +74155,63 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-빗썸-ai-전면-도입-추진-고객-서비.md",
+        "title": "빗썸, AI 전면 도입 추진…고객 서비스부터 이상거래 탐지까지",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#crypto",
+          "#ai-adoption",
+          "#fraud-detection"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261203067500002"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-스노우플레이크-ai-수요에-3분기-매.md",
+        "title": "스노우플레이크, AI 수요에 3분기 매출 45% 성장…시간외 주가 10% 급등",
+        "importance": 7,
+        "tags": [
+          "#monetization",
+          "#roi-case",
+          "#enterprise-ai",
+          "#data-platform",
+          "#earnings"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203092215"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+        "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동",
+        "importance": 7,
+        "tags": [
+          "#agentic-commerce",
+          "#partnership",
+          "#ai-adoption",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203092603"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+        "title": "AWS '파트너와 함께 AI 시장 키운다'…FDE 인증·교육 프로그램 신설",
+        "importance": 6,
+        "tags": [
+          "#enterprise-ai",
+          "#partnership",
+          "#fde",
+          "#monetization"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203112522"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-k-전력기기-미국-데이터센터-수주-랠.md",
         "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대",
         "importance": 6,
@@ -74037,6 +74222,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218026"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-kt-오픈라우터-공급-한-달만-토큰-.md",
+        "title": "KT, 오픈라우터 공급 한 달만 토큰 5000억개 처리",
+        "importance": 6,
+        "tags": [
+          "#inference",
+          "#monetization",
+          "#open-weights",
+          "#korea",
+          "#telco"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203103244"
       },
       {
         "date": "2026-12-03",
@@ -74054,6 +74254,34 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-과기정통부-2027년-예산-29-7조.md",
+        "title": "과기정통부, 2027년 예산 29.7조 확정...AI 대전환 등 집중 투입",
+        "importance": 6,
+        "tags": [
+          "#public-budget",
+          "#ai-policy",
+          "#korea",
+          "#government-support"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218055"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+        "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#super-app",
+          "#ai-adoption",
+          "#korea"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261203000139"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-요기요-오픈ai-닷츠-연동-에이전트로.md",
         "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원",
         "importance": 6,
@@ -74065,6 +74293,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261203000013"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-호텔-예약부터-it-서비스까지-메리어.md",
+        "title": "호텔 예약부터 IT 서비스까지…메리어트·프레시디오, AWS와 AI 혁신",
+        "importance": 6,
+        "tags": [
+          "#ai-adoption",
+          "#enterprise-ai",
+          "#process-redesign",
+          "#org-change"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203113720"
       },
       {
         "date": "2026-12-02",
@@ -145033,6 +145275,21 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-kt-오픈라우터-공급-한-달만-토큰-.md",
+        "title": "KT, 오픈라우터 공급 한 달만 토큰 5000억개 처리",
+        "importance": 6,
+        "tags": [
+          "#inference",
+          "#monetization",
+          "#open-weights",
+          "#korea",
+          "#telco"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261203103244"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-미-법무부-엔비디아에-소환장-발부-수.md",
         "title": "미 법무부, 엔비디아에 소환장 발부…“수사 대상 아닌 증인 신분”",
         "importance": 6,
@@ -145044,6 +145301,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261203000007"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-엔비디아-사태에-엇갈린-미-정부-메시.md",
+        "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#regulation",
+          "#gpu-supply"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218045"
       },
       {
         "date": "2026-12-02",
@@ -165993,6 +166264,20 @@
       },
       {
         "date": "2026-12-03",
+        "file": "20261203-빗썸-ai-전면-도입-추진-고객-서비.md",
+        "title": "빗썸, AI 전면 도입 추진…고객 서비스부터 이상거래 탐지까지",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#crypto",
+          "#ai-adoption",
+          "#fraud-detection"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261203067500002"
+      },
+      {
+        "date": "2026-12-03",
         "file": "20261203-ai-minister-advises-.md",
         "title": "AI minister advises Brits to open second bank account in case of cyber shutdown",
         "importance": 6,
@@ -166032,6 +166317,20 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/pressarticle/111843/allica-bank-revamps-app-with-ai?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-03",
+        "file": "20261203-씽크풀-미국-증시-왜-움직이나-ai로.md",
+        "title": "씽크풀, 미국 증시 '왜 움직이나' AI로 한눈에… 증권사 MTS 공급 확대",
+        "importance": 6,
+        "tags": [
+          "#securities",
+          "#finance",
+          "#ai-adoption",
+          "#b2b-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261203000175"
       },
       {
         "date": "2026-12-02",
@@ -195882,8 +196181,8 @@
     "ai_agents": [
       {
         "date": "2026-12-03",
-        "title": "개인 에이전트, 금융·커머스 창구로",
-        "summary": "에이전트가 대중화되며 상품 유통의 첫 접점이 바뀌고 있다.",
+        "title": "개인 에이전트, 커머스·금융 창구로",
+        "summary": "국내 플랫폼이 에이전트 입점과 자체 에이전트로 갈리고 있다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -195901,8 +196200,41 @@
             "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원"
           },
           {
-            "url": "https://www.bloter.net/news/articleView.html?idxno=680264",
-            "title": ""
+            "date": "2026-12-03",
+            "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+            "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+            "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "title": "AI발 암호·사이버 위협 격상",
+        "summary": "공격과 방어 모두 AI화되며 보안 체계 전환이 급해졌다.",
+        "articles": [
+          {
+            "date": "2026-12-03",
+            "file": "20261203-nsa-urges-faster-enc.md",
+            "title": "NSA urges faster encryption upgrades as AI discovery raises security risks"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-ai-minister-advises-.md",
+            "title": "AI minister advises Brits to open second bank account in case of cyber shutdown"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-perplexity-caught-an.md",
+            "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+            "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다"
           }
         ]
       },
@@ -203166,8 +203498,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-03",
-        "title": "개인 에이전트, 금융·커머스 창구로",
-        "summary": "에이전트가 대중화되며 상품 유통의 첫 접점이 바뀌고 있다.",
+        "title": "개인 에이전트, 커머스·금융 창구로",
+        "summary": "국내 플랫폼이 에이전트 입점과 자체 에이전트로 갈리고 있다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -203185,8 +203517,14 @@
             "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원"
           },
           {
-            "url": "https://www.bloter.net/news/articleView.html?idxno=680264",
-            "title": ""
+            "date": "2026-12-03",
+            "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+            "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+            "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다"
           }
         ]
       },
@@ -203206,20 +203544,21 @@
             "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261203041548",
-            "title": ""
-          },
-          {
             "date": "2026-12-03",
             "file": "20261203-allica-bank-revamps-.md",
             "title": "Allica Bank revamps app with AI"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+            "title": "AWS \"파트너와 함께 AI 시장 키운다\"…FDE 인증·교육 프로그램 신설"
           }
         ]
       },
       {
         "date": "2026-12-03",
         "title": "AI발 암호·사이버 위협 격상",
-        "summary": "암호 전환과 운영 회복력이 시한 있는 과제가 됐다.",
+        "summary": "공격과 방어 모두 AI화되며 보안 체계 전환이 급해졌다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -203235,6 +203574,11 @@
             "date": "2026-12-03",
             "file": "20261203-perplexity-caught-an.md",
             "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+            "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다"
           }
         ]
       },
@@ -209721,8 +210065,8 @@
     "ai_industry": [
       {
         "date": "2026-12-03",
-        "title": "개인 에이전트, 금융·커머스 창구로",
-        "summary": "에이전트가 대중화되며 상품 유통의 첫 접점이 바뀌고 있다.",
+        "title": "개인 에이전트, 커머스·금융 창구로",
+        "summary": "국내 플랫폼이 에이전트 입점과 자체 에이전트로 갈리고 있다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -209740,8 +210084,14 @@
             "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원"
           },
           {
-            "url": "https://www.bloter.net/news/articleView.html?idxno=680264",
-            "title": ""
+            "date": "2026-12-03",
+            "file": "20261203-지마켓-무신사-놀유니버스-오픈ai-닷.md",
+            "title": "지마켓·무신사·놀유니버스, 오픈AI ‘닷츠’와 연동"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-당근-ai-에이전트-당근이-도입-중고.md",
+            "title": "당근, AI 에이전트 '당근이' 도입…중고거래·부동산·커뮤니티 잇는다"
           }
         ]
       },
@@ -209761,13 +210111,14 @@
             "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261203041548",
-            "title": ""
-          },
-          {
             "date": "2026-12-03",
             "file": "20261203-allica-bank-revamps-.md",
             "title": "Allica Bank revamps app with AI"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+            "title": "AWS \"파트너와 함께 AI 시장 키운다\"…FDE 인증·교육 프로그램 신설"
           }
         ]
       },
@@ -220089,13 +220440,14 @@
             "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261203041548",
-            "title": ""
-          },
-          {
             "date": "2026-12-03",
             "file": "20261203-allica-bank-revamps-.md",
             "title": "Allica Bank revamps app with AI"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-aws-파트너와-함께-ai-시장-키운.md",
+            "title": "AWS \"파트너와 함께 AI 시장 키운다\"…FDE 인증·교육 프로그램 신설"
           }
         ]
       },
@@ -224329,7 +224681,7 @@
       {
         "date": "2026-12-03",
         "title": "칩 우회수출, 시인에서 수사로",
-        "summary": "GPU 조달 리스크가 정치에서 사법 영역으로 넘어갔다.",
+        "summary": "미 정부 내 엇갈린 신호로 GPU 통제 방향이 불확실해졌다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -224340,13 +224692,18 @@
             "date": "2026-12-03",
             "file": "20261203-미-법무부-엔비디아에-소환장-발부-수.md",
             "title": "미 법무부, 엔비디아에 소환장 발부…“수사 대상 아닌 증인 신분”"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-엔비디아-사태에-엇갈린-미-정부-메시.md",
+            "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호"
           }
         ]
       },
       {
         "date": "2026-12-03",
         "title": "AI발 암호·사이버 위협 격상",
-        "summary": "암호 전환과 운영 회복력이 시한 있는 과제가 됐다.",
+        "summary": "공격과 방어 모두 AI화되며 보안 체계 전환이 급해졌다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -224362,6 +224719,11 @@
             "date": "2026-12-03",
             "file": "20261203-perplexity-caught-an.md",
             "title": "Perplexity caught an autonomous AI hacker trying to steal tokens"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
+            "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다"
           }
         ]
       },
@@ -232053,7 +232415,7 @@
       {
         "date": "2026-12-03",
         "title": "칩 우회수출, 시인에서 수사로",
-        "summary": "GPU 조달 리스크가 정치에서 사법 영역으로 넘어갔다.",
+        "summary": "미 정부 내 엇갈린 신호로 GPU 통제 방향이 불확실해졌다.",
         "articles": [
           {
             "date": "2026-12-03",
@@ -232064,6 +232426,11 @@
             "date": "2026-12-03",
             "file": "20261203-미-법무부-엔비디아에-소환장-발부-수.md",
             "title": "미 법무부, 엔비디아에 소환장 발부…“수사 대상 아닌 증인 신분”"
+          },
+          {
+            "date": "2026-12-03",
+            "file": "20261203-엔비디아-사태에-엇갈린-미-정부-메시.md",
+            "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호"
           }
         ]
       },
