@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-02T16:16:14.941101+09:00",
-  "run_id": "run_20261202_161614",
-  "summary_ko": "에이전트가 실거래에 들고 클라우드·국가가 AI 판을 재편한 주.",
+  "updated_at": "2026-12-03T09:40:10.448677+09:00",
+  "run_id": "run_20261203_094010",
+  "summary_ko": "에이전트가 실거래·금융 창구로 들고, 클라우드와 국가가 AI 판을 재편한 주.",
   "issues": [
     {
-      "title": "에이전트의 업무·금융 확산과 제도화",
-      "body_ko": "에이전트가 결제·예매 등 실거래로 번지며 당국·공공 실증이 제도화를 앞당겼다.",
+      "title": "에이전트의 실거래·금융 진입",
+      "body_ko": "에이전트가 결제·금융비교로 번지며 당국 실증과 유통 전략 분기를 불렀다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -14,28 +14,8 @@
       "articles": [
         {
           "date": "2026-11-30",
-          "file": "20261130-some-shoppers-let-ai.md",
-          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows"
-        },
-        {
-          "date": "2026-11-30",
           "file": "20261130-nh농협은행-기업뱅킹에-ai-에이전트.md",
           "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-aws-launches-special.md",
-          "title": "AWS launches specialised AI for financial services"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-서기원-차기-kb국민은행장-내정자-a.md",
-          "title": "서기원 차기 KB국민은행장 내정자 \"AI·핀테크 대응…일하는 방식 바꿀 것\""
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-금융위-ai-산업에-매년-10조원-공.md",
-          "title": "금융위, AI 산업에 매년 10조원 공급…고보안 금융사 망분리 해제 추진"
         },
         {
           "date": "2026-12-02",
@@ -53,15 +33,29 @@
           "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
         },
         {
-          "date": "2026-12-02",
-          "file": "20261202-모두의-ai-로-ktx-예매한다-코레.md",
-          "title": "'모두의 AI'로 KTX 예매한다...코레일 공식 API 개방"
+          "date": "2026-12-03",
+          "file": "20261203-moneysupermarket-bri.md",
+          "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-openai-just-dropped-.md",
+          "title": "OpenAI just dropped the cost of Dots by $80 a month"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-요기요-오픈ai-닷츠-연동-에이전트로.md",
+          "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680264",
+          "title": ""
         }
       ]
     },
     {
       "title": "클라우드 빅테크의 엔터프라이즈 공세",
-      "body_ko": "클라우드·GPU 업체가 모델·에이전트·데이터 인프라를 묶어 기업 AI 기본 플랫폼을 노린다.",
+      "body_ko": "클라우드가 모델·에이전트를 고객 데이터센터까지 묶어 기업 AI 기본 플랫폼을 노린다.",
       "topics": [
         "ai_industry",
         "llm_models",
@@ -89,20 +83,19 @@
           "title": "기업 업무 이해하는 AI 에이전트 만든다…AWS, '컨텍스트' 정식 출시"
         },
         {
-          "date": "2026-12-02",
-          "file": "20261202-엔비디아-차세대-오픈-모델-네모트론-.md",
-          "title": "엔비디아, 차세대 오픈 모델 '네모트론 4' 발표...내년 초 출시"
+          "date": "2026-12-03",
+          "file": "20261203-클로드-쓰려-클라우드-갈-필요-없다-.md",
+          "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장"
         },
         {
-          "date": "2026-12-02",
-          "file": "20261202-델-엔비디아-ai-에이전트-데이터-처.md",
-          "title": "델·엔비디아, AI 에이전트 데이터 처리 최대 4배 가속…스토리지서 접근 통제"
+          "url": "https://zdnet.co.kr/view/?no=20261203041548",
+          "title": ""
         }
       ]
     },
     {
       "title": "프런티어 AI 통제의 국제화",
-      "body_ko": "연구소 자율 제한이 정부 기관 경고와 국제 레드라인 논의로 확산됐다.",
+      "body_ko": "연구소 자율 제한이 정부 경고와 의회 압박으로 번지며 모델 로드맵이 규제 변수에 묶였다.",
       "topics": [
         "ai_policy",
         "llm_models"
@@ -115,11 +108,6 @@
         },
         {
           "date": "2026-12-01",
-          "file": "20261201-openai-would-rather-.md",
-          "title": "OpenAI would rather have no superintelligence than one that takes control from humanity"
-        },
-        {
-          "date": "2026-12-01",
           "file": "20261201-영국-총리-ai-발전-인간-통제-능력.md",
           "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진"
         },
@@ -127,16 +115,19 @@
           "date": "2026-12-02",
           "file": "20261202-uk-ai-security-insti.md",
           "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "title": ""
         }
       ]
     },
     {
-      "title": "AI 인프라 조달·금융 구도 재편",
-      "body_ko": "GPU 과잉 신호 속 칩 통제·밀수 의혹·전력 병목이 맞물려 조달 전략을 바꾸고 있다.",
+      "title": "AI 칩의 안보·사법 리스크화",
+      "body_ko": "우회수출 시인과 수사, 전력 병목이 겹쳐 연산 조달 전략을 다시 짜게 만든다.",
       "topics": [
         "ai_compute_energy",
-        "ai_policy",
-        "금융회사 AI"
+        "ai_policy"
       ],
       "articles": [
         {
@@ -150,36 +141,6 @@
           "title": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락"
         },
         {
-          "date": "2026-12-01",
-          "file": "20261201-데이터센터-서밋-in-충청-ai-데이.md",
-          "title": "[데이터센터 서밋 in 충청] AI 데이터센터 구축 병목은 전력…“공급 여유 지역 공개해야”"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-aws-자체-ai-칩-성능-10배로-.md",
-          "title": "AWS, 자체 AI 칩 성능 10배로…엔비디아 GPU도 200만 개 늘린다"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-엔비디아-경쟁사-세레브라스와-분리형-.md",
-          "title": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-spacex-coreweave-tap.md",
-          "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-건축비만-3조2천억원-포항에-대규모-.md",
-          "title": "건축비만 3조2천억원…포항에 대규모 AI 데이터센터 추진"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-트럼프-인텔-이어-엔비디아-지분도-인.md",
-          "title": "트럼프, 인텔 이어 엔비디아 지분도 인수 검토"
-        },
-        {
           "date": "2026-12-02",
           "file": "20261202-메가스피드-내부-문건서-엔비디아칩-1.md",
           "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함"
@@ -188,12 +149,27 @@
           "date": "2026-12-02",
           "file": "20261202-젠슨-황-청문회-후폭풍-부통령이-복귀.md",
           "title": "젠슨 황 청문회 후폭풍…\"부통령이 복귀 압박, 백악관 기부 시인\""
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-nvidia-ceo-jensen-hu.md",
+          "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-미-법무부-엔비디아에-소환장-발부-수.md",
+          "title": "미 법무부, 엔비디아에 소환장 발부…“수사 대상 아닌 증인 신분”"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-k-전력기기-미국-데이터센터-수주-랠.md",
+          "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대"
         }
       ]
     },
     {
       "title": "AI발 암호·보안 위협",
-      "body_ko": "AI가 암호 체계와 정부 시스템까지 흔들며 보안이 감독·정책 의제로 올라섰다.",
+      "body_ko": "AI가 암호 체계를 흔들자 미·영 당국이 전환 가속과 금융 회복력을 요구하고 나섰다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -210,16 +186,6 @@
           "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
         },
         {
-          "date": "2026-12-01",
-          "file": "20261201-국내-금융권-정보보호-예산-비중-10.md",
-          "title": "국내 금융권 정보보호 예산 비중 10.2%…AI 투자는 '자체 구축' 집중"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-오픈ai-내부-암호-해독-연구-중단-.md",
-          "title": "오픈AI, 내부 암호 해독 연구 중단 지시...미공개 모델 활용 제한"
-        },
-        {
           "date": "2026-12-02",
           "file": "20261202-pra-and-lloyds-chief.md",
           "title": "PRA and Lloyds chiefs raise encryption concerns"
@@ -230,8 +196,14 @@
           "title": "AI 사이버 공격에 각국 정부 잇달아 뚫려...캐나다도 데이터 유출"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261202144909",
-          "title": ""
+          "date": "2026-12-03",
+          "file": "20261203-nsa-urges-faster-enc.md",
+          "title": "NSA urges faster encryption upgrades as AI discovery raises security risks"
+        },
+        {
+          "date": "2026-12-03",
+          "file": "20261203-ai-minister-advises-.md",
+          "title": "AI minister advises Brits to open second bank account in case of cyber shutdown"
         }
       ]
     }
