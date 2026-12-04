@@ -1,12 +1,42 @@
 {
   "date": "2026-12-04",
-  "updated_at": "2026-12-04T12:13:56.142577+09:00",
-  "run_id": "run_20261204_121356",
-  "summary_ko": "AI 암호·칩 리스크가 깊어지는 사이 기업은 에이전트·AX 실행 체계를 다진 하루.",
+  "updated_at": "2026-12-04T16:14:02.657865+09:00",
+  "run_id": "run_20261204_161402",
+  "summary_ko": "AI 수익성 의문이 시장을 흔든 사이 금융·기업은 AX 실행을 다진 하루.",
   "issues": [
     {
-      "title": "암호 위기, 금융권 비용으로 전이",
-      "summary_ko": "보안 경고가 시장 충격을 넘어 은행권 전환 예산 문제가 됐다.",
+      "title": "AI 수익성 의문, 시장 충격으로",
+      "summary_ko": "범용 모델 둔화와 특화 에이전트 급성장이 극명히 갈렸다.",
+      "topics": [
+        "ai_industry",
+        "llm_models",
+        "ai_compute_energy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-04",
+          "file": "20261204-오픈ai-연환산-매출-500억달러서-.md",
+          "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-제가-오전에-꿈을-꿨던건가요-코스피-.md",
+          "title": "“제가 오전에 꿈을 꿨던건가요”…코스피, 오픈AI발 충격에 5.1% 하락"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-데빈-개발사-코그니션-기업가치-102.md",
+          "title": "'데빈' 개발사 코그니션, 기업가치 102조...3개월 만에 63% 상승"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218099",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "암호·보안 위기, 금융 감독으로 확대",
+      "summary_ko": "AI발 보안 위협이 비용 추산을 넘어 감독 범위를 넓혔다.",
       "topics": [
         "금융회사 AI",
         "ai_policy"
@@ -24,8 +54,8 @@
         },
         {
           "date": "2026-12-04",
-          "file": "20261204-ai-is-fueling-a-cybe.md",
-          "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'"
+          "file": "20261204-ai-암호화-위협에-은행권-비상-25.md",
+          "title": "AI 암호화 위협에 은행권 비상…250억달러 비용 부담"
         },
         {
           "date": "2026-12-04",
@@ -34,8 +64,69 @@
         },
         {
           "date": "2026-12-04",
-          "file": "20261204-ai-암호화-위협에-은행권-비상-25.md",
-          "title": "AI 암호화 위협에 은행권 비상…250억달러 비용 부담"
+          "file": "20261204-ai-해킹-위협-커지자-금감원-대출중.md",
+          "title": "AI 해킹 위협 커지자…금감원, 대출중개법인 보안 강화 주문"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-그레이노이즈-실시간-센서망으로-세계-.md",
+          "title": "그레이노이즈, 실시간 센서망으로 세계 22개 조직 체크포인트 서버 표적 공격 규명"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-ai-감시-피하는-능력-1년-새-커져.md",
+          "title": "AI 감시 피하는 능력 1년 새 커져…영국 정부 연구소 시험 결과"
+        }
+      ]
+    },
+    {
+      "title": "AX, 판매 현장·조직 구조 속으로",
+      "summary_ko": "AI가 금융 판매 접점과 대기업 조직 설계에 직접 들어갔다.",
+      "topics": [
+        "금융회사 AI",
+        "ai_industry",
+        "ai_agents"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-04",
+          "file": "20261204-compare-the-market-i.md",
+          "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-세일즈포스-오픈ai-챗gpt포스-공개.md",
+          "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-it서비스-3사-경영진-유지하고-현장.md",
+          "title": "IT서비스 3사, 경영진 유지하고 현장 중심 AX 조직 재편"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-microsoft-s-60-000-w.md",
+          "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-김정남-신한은행장-내정자-스테이블코인.md",
+          "title": "김정남 신한은행장 내정자 \"스테이블코인서 선도적 위치…AI로 비용 절감\""
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-신한은행-투자상품-상담할-때-생성형-.md",
+          "title": "신한은행 \"투자상품 상담할 때 생성형 AI 시스템 활용\""
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-kt-세대교체-인사-임원-상무보-25.md",
+          "title": "KT, 세대교체 인사…임원·상무보 25% 감축·AX 조직 확대"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-한컴-ai-팀-서비스-노마디안-베타-.md",
+          "title": "한컴, AI 팀 서비스 '노마디안' 美 베타 15일 출시…10인 미만 기업 겨냥"
         }
       ]
     },
@@ -66,76 +157,6 @@
           "date": "2026-12-04",
           "file": "20261204-젠슨-황-리스크-탈엔비디아-부추기나-.md",
           "title": "젠슨 황 리스크, '탈엔비디아' 부추기나…AWS·구글·오픈AI, AI칩 경쟁 본격화"
-        }
-      ]
-    },
-    {
-      "title": "에이전트, 업무·거래 시스템 안으로",
-      "summary_ko": "에이전트가 실제 업무·결제 시스템에 붙으며 규칙 정비가 병행된다.",
-      "topics": [
-        "ai_agents",
-        "금융회사 AI",
-        "ai_industry"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-04",
-          "file": "20261204-compare-the-market-i.md",
-          "title": "Compare the Market introduces agentic finance protocol to set rules for AI shopping"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-lumin-digital-adds-a.md",
-          "title": "Lumin Digital adds AI agent detection capabilities"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-세일즈포스-오픈ai-챗gpt포스-공개.md",
-          "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-여행도-맞춤형-컨시어지-서비스로-놀유.md",
-          "title": "여행도 맞춤형 컨시어지 서비스로…놀유니버스, 'AI노리' 정식 출시"
-        }
-      ]
-    },
-    {
-      "title": "AX 조직·수익 모델 재편",
-      "summary_ko": "AI 효과를 조직 통합과 성과형 과금으로 실현하려 한다.",
-      "topics": [
-        "ai_industry",
-        "금융회사 AI"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-04",
-          "file": "20261204-microsoft-s-60-000-w.md",
-          "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-sk바이오팜-최윤정에-ax-실행-일임.md",
-          "title": "SK바이오팜, 최윤정에 AX 실행 일임…RPT 독립 성장축 육성"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-it서비스-3사-경영진-유지하고-현장.md",
-          "title": "IT서비스 3사, 경영진 유지하고 현장 중심 AX 조직 재편"
-        },
-        {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680406",
-          "title": ""
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-사람-대신-성과로-돈-번다-한국-aw.md",
-          "title": "사람 대신 성과로 돈 번다…한국 AWS 파트너, AI 시대 사업 모델 전환"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-김정남-신한은행장-내정자-스테이블코인.md",
-          "title": "김정남 신한은행장 내정자 \"스테이블코인서 선도적 위치…AI로 비용 절감\""
         }
       ]
     }
