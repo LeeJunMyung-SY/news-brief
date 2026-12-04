@@ -1,41 +1,22 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-04T16:14:02.657865+09:00",
-  "run_id": "run_20261204_161402",
-  "summary_ko": "에이전트가 실거래로 들고, 암호·칩 리스크와 수익성 의문이 판을 흔든 주.",
+  "updated_at": "2026-12-05T08:14:10.640268+09:00",
+  "run_id": "run_20261205_081410",
+  "summary_ko": "에이전트가 실거래로 들고, AI발 보안 위협이 금융 IT 우선순위를 바꾼 주.",
   "issues": [
     {
-      "title": "에이전트의 실거래·업무 진입",
-      "body_ko": "에이전트가 결제 표준과 기업 업무 시스템으로 동시에 파고들었다.",
+      "title": "에이전트의 실거래·접점 경쟁",
+      "body_ko": "에이전트가 결제·업무로 들어가자 접점 주도권 다툼이 본격화됐다.",
       "topics": [
         "ai_agents",
-        "금융회사 AI"
+        "금융회사 AI",
+        "ai_industry"
       ],
       "articles": [
-        {
-          "date": "2026-11-30",
-          "file": "20261130-nh농협은행-기업뱅킹에-ai-에이전트.md",
-          "title": "NH농협은행, 기업뱅킹에 AI 에이전트 도입"
-        },
         {
           "date": "2026-12-02",
           "file": "20261202-ai가-계좌이체부터-예-적금-가입까지.md",
           "title": "AI가 계좌이체부터 예·적금 가입까지…금융당국, 내년부터 실증 나선다"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-카카오페이-금융결제원-주관-ai-에이.md",
-          "title": "카카오페이, 금융결제원 주관 'AI 에이전트 결제' 실증 참여"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-mastercard-and-krung.md",
-          "title": "Mastercard and Krungthai team on agentic commerce bank account payments"
-        },
-        {
-          "date": "2026-12-03",
-          "file": "20261203-moneysupermarket-bri.md",
-          "title": "MoneySuperMarket brings financial services to dots in ChatGPT for UK launch"
         },
         {
           "date": "2026-12-03",
@@ -54,43 +35,38 @@
         },
         {
           "date": "2026-12-04",
-          "file": "20261204-lumin-digital-adds-a.md",
-          "title": "Lumin Digital adds AI agent detection capabilities"
-        },
-        {
-          "date": "2026-12-04",
           "file": "20261204-세일즈포스-오픈ai-챗gpt포스-공개.md",
           "title": "세일즈포스-오픈AI, '챗GPT포스' 공개…닷츠로 기업 업무 자동화"
         },
         {
-          "date": "2026-12-04",
-          "file": "20261204-한컴-ai-팀-서비스-노마디안-베타-.md",
-          "title": "한컴, AI 팀 서비스 '노마디안' 美 베타 15일 출시…10인 미만 기업 겨냥"
+          "date": "2026-12-05",
+          "file": "20261205-네이버-쿠팡-무신사-피클-등-외부-a.md",
+          "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-네카오의-반격-이달-ai-비서-출시.md",
+          "title": "네카오의 반격…이달 AI 비서 출시"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-블랙프라이데이-ai-쇼핑-이용-급증-.md",
+          "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만"
         }
       ]
     },
     {
-      "title": "AI발 암호·보안 위협",
-      "body_ko": "암호 위협 경고가 금융권 비용 부담과 감독 강화로 번졌다.",
+      "title": "AI발 암호·보안 위협의 금융 확산",
+      "body_ko": "암호 경고가 금융사 IT 우선순위와 감독, 전환 시한으로 구체화됐다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
       ],
       "articles": [
         {
-          "date": "2026-11-30",
-          "file": "20261130-an-expert-cryptograp.md",
-          "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier"
-        },
-        {
           "date": "2026-12-01",
           "file": "20261201-anthropic-reportedly.md",
           "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-pra-and-lloyds-chief.md",
-          "title": "PRA and Lloyds chiefs raise encryption concerns"
         },
         {
           "date": "2026-12-03",
@@ -98,19 +74,9 @@
           "title": "NSA urges faster encryption upgrades as AI discovery raises security risks"
         },
         {
-          "date": "2026-12-03",
-          "file": "20261203-kisa-모의해킹에-ai-에이전트-투.md",
-          "title": "KISA, 모의해킹에 AI 에이전트 투입…취약점 2.1배 더 찾았다"
-        },
-        {
           "date": "2026-12-04",
           "file": "20261204-오픈ai-앤트로픽-등-8개사-공동성명.md",
           "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\""
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-us-government-s-cryp.md",
-          "title": "US government's cryptography warning sends bitcoin crashing"
         },
         {
           "date": "2026-12-04",
@@ -123,91 +89,31 @@
           "title": "AI 해킹 위협 커지자…금감원, 대출중개법인 보안 강화 주문"
         },
         {
-          "date": "2026-12-04",
-          "file": "20261204-그레이노이즈-실시간-센서망으로-세계-.md",
-          "title": "그레이노이즈, 실시간 센서망으로 세계 22개 조직 체크포인트 서버 표적 공격 규명"
+          "date": "2026-12-05",
+          "file": "20261205-hsbc-redirects-all-t.md",
+          "title": "HSBC redirects all tech efforts to cybersecurity amid AI fears - Sky News"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-new-york-regulator-s.md",
+          "title": "New York regulator seeks details of AI use in financial services"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-google-is-forcing-we.md",
+          "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
         }
       ]
     },
     {
-      "title": "AI 칩의 안보·사법 리스크화",
-      "body_ko": "밀수 인정과 형사 회부 논의로 칩 조달 다변화가 불가피해졌다.",
-      "topics": [
-        "ai_compute_energy",
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "date": "2026-11-30",
-          "file": "20261130-백악관-ai-칩-중국-유출-확인되면-.md",
-          "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\""
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-메가스피드-내부-문건서-엔비디아칩-1.md",
-          "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함"
-        },
-        {
-          "date": "2026-12-03",
-          "file": "20261203-미-법무부-엔비디아에-소환장-발부-수.md",
-          "title": "미 법무부, 엔비디아에 소환장 발부…“수사 대상 아닌 증인 신분”"
-        },
-        {
-          "date": "2026-12-03",
-          "file": "20261203-오픈ai-자체-ai-칩-할라페뇨-첫-.md",
-          "title": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-젠슨-황-상원-청문회서-칩-밀수-사실.md",
-          "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-텐센트-알리바바-바이트댄스-엔비디아-.md",
-          "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-jensen-huang-lied-to.md",
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says"
-        }
-      ]
-    },
-    {
-      "title": "엔터프라이즈 AI 수익화 압박과 재편",
-      "body_ko": "수익성 검증 압력 속에 공급사는 패키지화, 수요 기업은 조직을 재편했다.",
+      "title": "AI 수익성 검증과 조직 재편",
+      "body_ko": "수익성 의문이 세계 시장을 흔들자 기업은 AX를 실적 조직으로 바꿨다.",
       "topics": [
         "ai_industry",
         "llm_models",
         "ai_agents"
       ],
       "articles": [
-        {
-          "date": "2026-12-01",
-          "file": "20261201-amazon-launches-ai-n.md",
-          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-amazon-releases-its-.md",
-          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’"
-        },
-        {
-          "date": "2026-12-03",
-          "file": "20261203-클로드-쓰려-클라우드-갈-필요-없다-.md",
-          "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-it서비스-3사-경영진-유지하고-현장.md",
-          "title": "IT서비스 3사, 경영진 유지하고 현장 중심 AX 조직 재편"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-사람-대신-성과로-돈-번다-한국-aw.md",
-          "title": "사람 대신 성과로 돈 번다…한국 AWS 파트너, AI 시대 사업 모델 전환"
-        },
         {
           "date": "2026-12-04",
           "file": "20261204-오픈ai-연환산-매출-500억달러서-.md",
@@ -220,19 +126,71 @@
         },
         {
           "date": "2026-12-04",
-          "file": "20261204-kt-세대교체-인사-임원-상무보-25.md",
-          "title": "KT, 세대교체 인사…임원·상무보 25% 감축·AX 조직 확대"
+          "file": "20261204-it서비스-3사-경영진-유지하고-현장.md",
+          "title": "IT서비스 3사, 경영진 유지하고 현장 중심 AX 조직 재편"
         },
         {
           "date": "2026-12-04",
           "file": "20261204-신한은행-투자상품-상담할-때-생성형-.md",
           "title": "신한은행 \"투자상품 상담할 때 생성형 AI 시스템 활용\""
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-엔비디아-8-급락-ai-수익성-우려에.md",
+          "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "title": ""
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261204175818",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "AI 칩의 안보·사법 리스크화",
+      "body_ko": "밀수 인정과 정치 압박 속에 칩 조달 다변화와 증설이 동시에 진행됐다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-02",
+          "file": "20261202-메가스피드-내부-문건서-엔비디아칩-1.md",
+          "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-젠슨-황-상원-청문회서-칩-밀수-사실.md",
+          "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로"
+        },
+        {
+          "date": "2026-12-04",
+          "file": "20261204-텐센트-알리바바-바이트댄스-엔비디아-.md",
+          "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "title": ""
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-tsmc-adds-100b-to-ar.md",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-미니맥스-중국산-ai-칩에-최적화한-.md",
+          "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개"
         }
       ]
     },
     {
       "title": "프런티어 AI 통제의 국제화",
-      "body_ko": "자율 제한이 입법·감독으로 번지고 감시 한계도 수치로 드러났다.",
+      "body_ko": "자율 제한이 입법·감독 논의로 번졌지만 외부 검증의 한계도 드러났다.",
       "topics": [
         "ai_policy",
         "llm_models"
@@ -242,16 +200,6 @@
           "date": "2026-12-01",
           "file": "20261201-anthropic-pauses-fro.md",
           "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation"
-        },
-        {
-          "date": "2026-12-01",
-          "file": "20261201-영국-총리-ai-발전-인간-통제-능력.md",
-          "title": "영국 총리 \"AI 발전, 인간 통제 능력 앞지를 수도\"...국제 공동 대응 추진"
-        },
-        {
-          "date": "2026-12-02",
-          "file": "20261202-uk-ai-security-insti.md",
-          "title": "UK AI Security Institute warns AI-driven model development is outpacing safeguards"
         },
         {
           "date": "2026-12-03",
@@ -265,13 +213,12 @@
         },
         {
           "date": "2026-12-04",
-          "file": "20261204-딥시크-ai-안전-문제로-고성능-모델.md",
-          "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침"
-        },
-        {
-          "date": "2026-12-04",
           "file": "20261204-ai-감시-피하는-능력-1년-새-커져.md",
           "title": "AI 감시 피하는 능력 1년 새 커져…영국 정부 연구소 시험 결과"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "title": ""
         }
       ]
     }
