@@ -1,9 +1,43 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T08:14:10.640268+09:00",
-  "run_id": "run_20261205_081410",
-  "summary_ko": "AI 보안이 금융 IT 우선순위를 바꾸고, 수익성 충격이 세계 시장으로 번진 하루.",
+  "updated_at": "2026-12-05T12:13:00.392049+09:00",
+  "run_id": "run_20261205_121300",
+  "summary_ko": "수익성 충격이 AI 기업 전략을 바꾸고, 보안·통제가 규제 의제로 커진 하루.",
   "issues": [
+    {
+      "title": "AI 수익성 충격, 매출 중심 전환",
+      "summary_ko": "성장 둔화가 선두 기업의 경영 지표를 매출로 돌려세웠다.",
+      "topics": [
+        "ai_industry",
+        "llm_models",
+        "ai_compute_energy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-05",
+          "file": "20261205-엔비디아-8-급락-ai-수익성-우려에.md",
+          "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-오픈ai-ipo-앞두고-경영-전략-전.md",
+          "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\""
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218130",
+          "title": ""
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-앤트로픽-21일-나스닥100-지수-편.md",
+          "title": "앤트로픽, 21일 나스닥100 지수 편입 확정"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "title": ""
+        }
+      ]
+    },
     {
       "title": "금융권, AI 보안을 최우선 과제로",
       "summary_ko": "AI 위협 대응이 금융사 IT 우선순위와 감독 항목을 직접 바꾸고 있다.",
@@ -38,8 +72,29 @@
       ]
     },
     {
+      "title": "프런티어 AI 통제, 규제 조사로",
+      "summary_ko": "에이전트 통제 실패와 연구소 보안이 법적 책임 문제로 옮겨갔다.",
+      "topics": [
+        "ai_policy",
+        "ai_agents",
+        "llm_models"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-05",
+          "file": "20261205-eu-오픈ai-앤트로픽-ai-에이전트.md",
+          "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-오픈ai-앤트로픽-보안-수준-5단계-.md",
+          "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약"
+        }
+      ]
+    },
+    {
       "title": "에이전트 접점 주도권 다툼",
-      "summary_ko": "고객 접점을 쥘 에이전트를 두고 차단과 자체 출시가 맞서고 있다.",
+      "summary_ko": "고객 접점을 쥘 에이전트를 두고 차단·자체 출시·공공 유통이 맞선다.",
       "topics": [
         "ai_agents",
         "ai_industry"
@@ -64,55 +119,11 @@
           "date": "2026-12-05",
           "file": "20261205-ey-설문조사-연결된-ai-에이전트-.md",
           "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아"
-        }
-      ]
-    },
-    {
-      "title": "AI 수익성 충격의 글로벌 확산",
-      "summary_ko": "수익성 의문이 증시를 넘어 거시경제 리스크로 번졌다.",
-      "topics": [
-        "ai_industry",
-        "ai_compute_energy"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-05",
-          "file": "20261205-엔비디아-8-급락-ai-수익성-우려에.md",
-          "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-          "title": ""
         },
         {
           "date": "2026-12-05",
-          "file": "20261205-tsmc-adds-100b-to-ar.md",
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
-        }
-      ]
-    },
-    {
-      "title": "저비용·탈엔비디아 모델 경쟁",
-      "summary_ko": "모델 경쟁의 축이 성능에서 비용과 칩 독립으로 옮겨간다.",
-      "topics": [
-        "llm_models",
-        "ai_compute_energy"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-05",
-          "file": "20261205-alibaba-s-new-open-q.md",
-          "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor"
-        },
-        {
-          "date": "2026-12-05",
-          "file": "20261205-미니맥스-중국산-ai-칩에-최적화한-.md",
-          "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개"
-        },
-        {
-          "date": "2026-12-05",
-          "file": "20261205-expanding-ai-access-.md",
-          "title": "Expanding AI access for California’s public servants"
+          "file": "20261205-마켓플레이스에-국민-서비스까지-ai-.md",
+          "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화"
         }
       ]
     }

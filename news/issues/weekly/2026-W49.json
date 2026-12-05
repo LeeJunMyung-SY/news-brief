@@ -1,8 +1,8 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-05T08:14:10.640268+09:00",
-  "run_id": "run_20261205_081410",
-  "summary_ko": "에이전트가 실거래로 들고, AI발 보안 위협이 금융 IT 우선순위를 바꾼 주.",
+  "updated_at": "2026-12-05T12:13:00.392049+09:00",
+  "run_id": "run_20261205_121300",
+  "summary_ko": "에이전트가 실거래로 들고, AI 수익성·보안 리스크가 전략 우선순위를 바꾼 주.",
   "issues": [
     {
       "title": "에이전트의 실거래·접점 경쟁",
@@ -52,6 +52,11 @@
           "date": "2026-12-05",
           "file": "20261205-블랙프라이데이-ai-쇼핑-이용-급증-.md",
           "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-마켓플레이스에-국민-서비스까지-ai-.md",
+          "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화"
         }
       ]
     },
@@ -106,8 +111,8 @@
       ]
     },
     {
-      "title": "AI 수익성 검증과 조직 재편",
-      "body_ko": "수익성 의문이 세계 시장을 흔들자 기업은 AX를 실적 조직으로 바꿨다.",
+      "title": "AI 수익성 검증과 전략 전환",
+      "body_ko": "수익성 의문이 시장을 흔들자 공급사·수요기업 모두 매출 중심으로 돌아섰다.",
       "topics": [
         "ai_industry",
         "llm_models",
@@ -140,6 +145,11 @@
           "title": "엔비디아 8% 급락…AI 수익성 우려에 나스닥 2.3% 하락 [월가 업&다운]"
         },
         {
+          "date": "2026-12-05",
+          "file": "20261205-오픈ai-ipo-앞두고-경영-전략-전.md",
+          "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\""
+        },
+        {
           "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
           "title": ""
         },
@@ -151,7 +161,7 @@
     },
     {
       "title": "AI 칩의 안보·사법 리스크화",
-      "body_ko": "밀수 인정과 정치 압박 속에 칩 조달 다변화와 증설이 동시에 진행됐다.",
+      "body_ko": "칩 리스크가 거버넌스와 동맹국 투자 철회로 번지며 조달 다변화가 빨라졌다.",
       "topics": [
         "ai_compute_energy",
         "ai_policy"
@@ -173,10 +183,6 @@
           "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환"
         },
         {
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "title": ""
-        },
-        {
           "date": "2026-12-05",
           "file": "20261205-tsmc-adds-100b-to-ar.md",
           "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
@@ -185,15 +191,30 @@
           "date": "2026-12-05",
           "file": "20261205-미니맥스-중국산-ai-칩에-최적화한-.md",
           "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "title": ""
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-in-new-sec-filing-nv.md",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-sk하이닉스-59조-규모-미국-낸드-.md",
+          "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회"
         }
       ]
     },
     {
       "title": "프런티어 AI 통제의 국제화",
-      "body_ko": "자율 제한이 입법·감독 논의로 번졌지만 외부 검증의 한계도 드러났다.",
+      "body_ko": "자율 제한이 입법·감독을 넘어 EU 공식 조사로 번지며 책임 문제가 부상했다.",
       "topics": [
         "ai_policy",
-        "llm_models"
+        "llm_models",
+        "ai_agents"
       ],
       "articles": [
         {
@@ -215,6 +236,16 @@
           "date": "2026-12-04",
           "file": "20261204-ai-감시-피하는-능력-1년-새-커져.md",
           "title": "AI 감시 피하는 능력 1년 새 커져…영국 정부 연구소 시험 결과"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-eu-오픈ai-앤트로픽-ai-에이전트.md",
+          "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-오픈ai-앤트로픽-보안-수준-5단계-.md",
+          "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약"
         },
         {
           "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
