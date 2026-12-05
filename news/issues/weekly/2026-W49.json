@@ -1,8 +1,8 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-05T16:11:55.778877+09:00",
-  "run_id": "run_20261205_161155",
-  "summary_ko": "에이전트가 실거래로 들고, AI 수익성·보안 리스크가 전략 우선순위를 바꾼 주.",
+  "updated_at": "2026-12-06T08:13:40.042266+09:00",
+  "run_id": "run_20261206_081340",
+  "summary_ko": "에이전트가 실거래로 들고, AI 수익성·암호 보안·통제 갈등이 전략 순위를 바꾼 주.",
   "issues": [
     {
       "title": "에이전트의 실거래·접점 경쟁",
@@ -57,12 +57,17 @@
           "date": "2026-12-05",
           "file": "20261205-마켓플레이스에-국민-서비스까지-ai-.md",
           "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-우리동네gs-ai로-숨은-구매-수요-.md",
+          "title": "우리동네GS, AI로 숨은 구매 수요 찾았다…검색 주문 14.5%↑"
         }
       ]
     },
     {
       "title": "AI발 암호·보안 위협의 금융 확산",
-      "body_ko": "암호 경고가 금융사 IT 우선순위와 감독, 전환 시한·탐지 표준으로 구체화됐다.",
+      "body_ko": "암호 경고가 당사자 확인과 전환 시한, 금융 감독·자산 가격으로 번졌다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -112,6 +117,20 @@
           "date": "2026-12-05",
           "file": "20261205-ai-보이스피싱-탐지-기준-생긴다.md",
           "title": "AI 보이스피싱 탐지 기준 생긴다"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-openai-and-anthropic.md",
+          "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-bitcoin-trades-below.md",
+          "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
+        },
+        {
+          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+          "title": ""
         }
       ]
     },
@@ -153,6 +172,11 @@
           "date": "2026-12-05",
           "file": "20261205-오픈ai-ipo-앞두고-경영-전략-전.md",
           "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\""
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-youtube-cuts-fully-a.md",
+          "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists"
         }
       ]
     },
@@ -187,16 +211,6 @@
         },
         {
           "date": "2026-12-05",
-          "file": "20261205-미니맥스-중국산-ai-칩에-최적화한-.md",
-          "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개"
-        },
-        {
-          "date": "2026-12-05",
-          "file": "20261205-in-new-sec-filing-nv.md",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-        },
-        {
-          "date": "2026-12-05",
           "file": "20261205-sk하이닉스-59조-규모-미국-낸드-.md",
           "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회"
         },
@@ -214,12 +228,22 @@
           "date": "2026-12-05",
           "file": "20261205-네이버클라우드가-글로벌-ai-인프라-.md",
           "title": "네이버클라우드가 글로벌 AI 인프라 시장에 뛰어든 이유"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-젠슨-황-의회-조사-녹취록-공개-모른.md",
+          "title": "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-jensen-huang-s-drubb.md",
+          "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
         }
       ]
     },
     {
-      "title": "프런티어 AI 통제의 국제화",
-      "body_ko": "자율 제한이 입법·EU 조사와 인간 책임 공동 원칙으로 번지며 규범화됐다.",
+      "title": "프런티어 AI 통제와 검증 갈등",
+      "body_ko": "자율 제한이 국제 규범으로 번졌지만 외부 검증은 기업 기밀과 충돌했다.",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -235,11 +259,6 @@
           "date": "2026-12-03",
           "file": "20261203-앤트로픽-ai-속도-조절-위한-입법원.md",
           "title": "앤트로픽, AI 속도 조절 위한 입법원칙 제안…한국은 산업 위축 우려도"
-        },
-        {
-          "date": "2026-12-04",
-          "file": "20261204-leading-ai-models-ar.md",
-          "title": "Leading AI models are becoming increasingly difficult to monitor"
         },
         {
           "date": "2026-12-04",
@@ -260,6 +279,24 @@
           "date": "2026-12-05",
           "file": "20261205-영국-국왕-빅테크들과-ai-개발-10.md",
           "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\""
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-rival-ai-labs-anthro.md",
+          "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-openai-s-latest-ai-m.md",
+          "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218140",
+          "title": ""
+        },
+        {
+          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+          "title": ""
         }
       ]
     }
