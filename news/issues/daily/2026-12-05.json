@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T12:13:00.392049+09:00",
-  "run_id": "run_20261205_121300",
-  "summary_ko": "수익성 충격이 AI 기업 전략을 바꾸고, 보안·통제가 규제 의제로 커진 하루.",
+  "updated_at": "2026-12-05T16:11:55.778877+09:00",
+  "run_id": "run_20261205_161155",
+  "summary_ko": "수익성 충격 속에도 인프라 베팅은 이어지고, 보안·통제가 규범 의제로 커진 하루.",
   "issues": [
     {
       "title": "AI 수익성 충격, 매출 중심 전환",
@@ -24,26 +24,61 @@
           "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\""
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218130",
-          "title": ""
-        },
-        {
           "date": "2026-12-05",
           "file": "20261205-앤트로픽-21일-나스닥100-지수-편.md",
           "title": "앤트로픽, 21일 나스닥100 지수 편입 확정"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-          "title": ""
         }
       ]
     },
     {
-      "title": "금융권, AI 보안을 최우선 과제로",
-      "summary_ko": "AI 위협 대응이 금융사 IT 우선순위와 감독 항목을 직접 바꾸고 있다.",
+      "title": "AI 인프라 확장과 칩 통제 우회",
+      "summary_ko": "AI 수혜 경쟁이 칩 밖 설비·운영으로 번지고 통제는 우회로를 만난다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-05",
+          "file": "20261205-sk하이닉스-59조-규모-미국-낸드-.md",
+          "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-tsmc-adds-100b-to-ar.md",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-삼성-하만-넘는-역대-최대-m-a-임.md",
+          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-네이버클라우드가-글로벌-ai-인프라-.md",
+          "title": "네이버클라우드가 글로벌 AI 인프라 시장에 뛰어든 이유"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-중국-ai-기업-미국-규제-돌파-위해.md",
+          "title": "중국 AI 기업, 미국 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-젠슨-황-연간-50-100개-기업-투.md",
+          "title": "\"젠슨 황, 연간 50~100개 기업 투자 검토…직접 관여 잦아\""
+        }
+      ]
+    },
+    {
+      "title": "AI 보안·통제, 감독과 규범으로",
+      "summary_ko": "보안과 통제 책임이 금융 감독·규제 조사·공동 원칙으로 제도화된다.",
       "topics": [
         "금융회사 AI",
-        "ai_policy"
+        "ai_policy",
+        "ai_agents",
+        "llm_models"
       ],
       "articles": [
         {
@@ -58,30 +93,6 @@
         },
         {
           "date": "2026-12-05",
-          "file": "20261205-google-is-forcing-we.md",
-          "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-          "title": ""
-        },
-        {
-          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-          "title": ""
-        }
-      ]
-    },
-    {
-      "title": "프런티어 AI 통제, 규제 조사로",
-      "summary_ko": "에이전트 통제 실패와 연구소 보안이 법적 책임 문제로 옮겨갔다.",
-      "topics": [
-        "ai_policy",
-        "ai_agents",
-        "llm_models"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-05",
           "file": "20261205-eu-오픈ai-앤트로픽-ai-에이전트.md",
           "title": "EU, 오픈AI·앤트로픽 'AI 에이전트 탈출' 공식 조사 추진"
         },
@@ -89,6 +100,21 @@
           "date": "2026-12-05",
           "file": "20261205-오픈ai-앤트로픽-보안-수준-5단계-.md",
           "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-google-is-forcing-we.md",
+          "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-영국-국왕-빅테크들과-ai-개발-10.md",
+          "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\""
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-ai-보이스피싱-탐지-기준-생긴다.md",
+          "title": "AI 보이스피싱 탐지 기준 생긴다"
         }
       ]
     },

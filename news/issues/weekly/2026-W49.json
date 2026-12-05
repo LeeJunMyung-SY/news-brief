@@ -1,7 +1,7 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-05T12:13:00.392049+09:00",
-  "run_id": "run_20261205_121300",
+  "updated_at": "2026-12-05T16:11:55.778877+09:00",
+  "run_id": "run_20261205_161155",
   "summary_ko": "에이전트가 실거래로 들고, AI 수익성·보안 리스크가 전략 우선순위를 바꾼 주.",
   "issues": [
     {
@@ -62,7 +62,7 @@
     },
     {
       "title": "AI발 암호·보안 위협의 금융 확산",
-      "body_ko": "암호 경고가 금융사 IT 우선순위와 감독, 전환 시한으로 구체화됐다.",
+      "body_ko": "암호 경고가 금융사 IT 우선순위와 감독, 전환 시한·탐지 표준으로 구체화됐다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -107,6 +107,11 @@
           "date": "2026-12-05",
           "file": "20261205-google-is-forcing-we.md",
           "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-ai-보이스피싱-탐지-기준-생긴다.md",
+          "title": "AI 보이스피싱 탐지 기준 생긴다"
         }
       ]
     },
@@ -148,23 +153,16 @@
           "date": "2026-12-05",
           "file": "20261205-오픈ai-ipo-앞두고-경영-전략-전.md",
           "title": "오픈AI, IPO 앞두고 경영 전략 전환…\"사용자 수보다 매출\""
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-          "title": ""
-        },
-        {
-          "url": "https://zdnet.co.kr/view/?no=20261204175818",
-          "title": ""
         }
       ]
     },
     {
-      "title": "AI 칩의 안보·사법 리스크화",
-      "body_ko": "칩 리스크가 거버넌스와 동맹국 투자 철회로 번지며 조달 다변화가 빨라졌다.",
+      "title": "AI 칩 리스크와 인프라 재편",
+      "body_ko": "칩의 안보·사법 리스크가 조달 다변화와 칩 밖 인프라 투자 확대를 재촉했다.",
       "topics": [
         "ai_compute_energy",
-        "ai_policy"
+        "ai_policy",
+        "ai_industry"
       ],
       "articles": [
         {
@@ -193,10 +191,6 @@
           "title": "미니맥스, 중국산 AI 칩에 최적화한 2조7400억 매개변수 'M4' 공개"
         },
         {
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-          "title": ""
-        },
-        {
           "date": "2026-12-05",
           "file": "20261205-in-new-sec-filing-nv.md",
           "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
@@ -205,12 +199,27 @@
           "date": "2026-12-05",
           "file": "20261205-sk하이닉스-59조-규모-미국-낸드-.md",
           "title": "SK하이닉스, 59조 규모 미국 낸드 공장 건설 계획 철회"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-중국-ai-기업-미국-규제-돌파-위해.md",
+          "title": "중국 AI 기업, 미국 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-삼성-하만-넘는-역대-최대-m-a-임.md",
+          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지"
+        },
+        {
+          "date": "2026-12-05",
+          "file": "20261205-네이버클라우드가-글로벌-ai-인프라-.md",
+          "title": "네이버클라우드가 글로벌 AI 인프라 시장에 뛰어든 이유"
         }
       ]
     },
     {
       "title": "프런티어 AI 통제의 국제화",
-      "body_ko": "자율 제한이 입법·감독을 넘어 EU 공식 조사로 번지며 책임 문제가 부상했다.",
+      "body_ko": "자율 제한이 입법·EU 조사와 인간 책임 공동 원칙으로 번지며 규범화됐다.",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -248,8 +257,9 @@
           "title": "오픈AI·앤트로픽 보안 수준 5단계 중 3단계 불과…중국 해킹에 취약"
         },
         {
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "title": ""
+          "date": "2026-12-05",
+          "file": "20261205-영국-국왕-빅테크들과-ai-개발-10.md",
+          "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\""
         }
       ]
     }
