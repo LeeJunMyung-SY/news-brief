@@ -1,12 +1,12 @@
 {
   "week": "2026-W49",
-  "updated_at": "2026-12-06T08:13:40.042266+09:00",
-  "run_id": "run_20261206_081340",
-  "summary_ko": "에이전트가 실거래로 들고, AI 수익성·암호 보안·통제 갈등이 전략 순위를 바꾼 주.",
+  "updated_at": "2026-12-06T12:13:59.015926+09:00",
+  "run_id": "run_20261206_121359",
+  "summary_ko": "에이전트가 실거래·조직으로 들고, 수익성·암호 보안·통제 갈등이 전략 순위를 바꾼 주.",
   "issues": [
     {
       "title": "에이전트의 실거래·접점 경쟁",
-      "body_ko": "에이전트가 결제·업무로 들어가자 접점 주도권 다툼이 본격화됐다.",
+      "body_ko": "에이전트가 결제·업무·조직 지식으로 들어가며 접점 주도권 다툼이 커졌다.",
       "topics": [
         "ai_agents",
         "금융회사 AI",
@@ -60,14 +60,19 @@
         },
         {
           "date": "2026-12-06",
-          "file": "20261206-우리동네gs-ai로-숨은-구매-수요-.md",
-          "title": "우리동네GS, AI로 숨은 구매 수요 찾았다…검색 주문 14.5%↑"
+          "file": "20261206-신한금융-부장-ai-에이전트-로-현장.md",
+          "title": "신한금융, ‘부장 AI 에이전트’로 현장 노하우 자산화…내년 계열사로 확대"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-ai에-13만원-쥐어주고-사업해봐-시.md",
+          "title": "AI에 13만원 쥐어주고 “사업해봐” 시켰더니…10개월 만에 4억 벌어왔다"
         }
       ]
     },
     {
       "title": "AI발 암호·보안 위협의 금융 확산",
-      "body_ko": "암호 경고가 당사자 확인과 전환 시한, 금융 감독·자산 가격으로 번졌다.",
+      "body_ko": "암호 경고가 전환 시한과 금융 감독·자산 가격, 국가급 침해로 번졌다.",
       "topics": [
         "ai_policy",
         "금융회사 AI"
@@ -129,18 +134,19 @@
           "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
         },
         {
-          "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-          "title": ""
+          "date": "2026-12-06",
+          "file": "20261206-중국-연계-해커-ai-활용해-미-ci.md",
+          "title": "중국 연계 해커, AI 활용해 미 CIA·FBI 등 정부기관 해킹 의혹"
         }
       ]
     },
     {
-      "title": "AI 수익성 검증과 전략 전환",
-      "body_ko": "수익성 의문이 시장을 흔들자 공급사·수요기업 모두 매출 중심으로 돌아섰다.",
+      "title": "AI 수익성 검증과 인력·전략 전환",
+      "body_ko": "수익성 압박 속에 기업은 매출 중심 전략과 인력 구조 조정으로 돌아섰다.",
       "topics": [
         "ai_industry",
         "llm_models",
-        "ai_agents"
+        "ai_workforce_training"
       ],
       "articles": [
         {
@@ -175,14 +181,24 @@
         },
         {
           "date": "2026-12-06",
+          "file": "20261206-우리동네gs-ai로-숨은-구매-수요-.md",
+          "title": "우리동네GS, AI로 숨은 구매 수요 찾았다…검색 주문 14.5%↑"
+        },
+        {
+          "date": "2026-12-06",
           "file": "20261206-youtube-cuts-fully-a.md",
           "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-ai-쓰는-기업-96-업무시간-줄었다.md",
+          "title": "AI 쓰는 기업 96% “업무시간 줄었다”…대기업 절반 “신입 채용 축소”"
         }
       ]
     },
     {
       "title": "AI 칩 리스크와 인프라 재편",
-      "body_ko": "칩의 안보·사법 리스크가 조달 다변화와 칩 밖 인프라 투자 확대를 재촉했다.",
+      "body_ko": "칩의 안보·정치 리스크가 조달 다변화와 칩 밖·해외 인프라 투자를 재촉했다.",
       "topics": [
         "ai_compute_energy",
         "ai_policy",
@@ -238,12 +254,22 @@
           "date": "2026-12-06",
           "file": "20261206-jensen-huang-s-drubb.md",
           "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-백악관-젠슨-황-의회-출석-전-발언-.md",
+          "title": "백악관, 젠슨 황 의회 출석 전 '발언 지침' 이메일 파장"
+        },
+        {
+          "date": "2026-12-06",
+          "file": "20261206-베트남-사우디로-향하는-네이버클라우드.md",
+          "title": "베트남·사우디로 향하는 네이버클라우드의 AI 인프라 전략"
         }
       ]
     },
     {
       "title": "프런티어 AI 통제와 검증 갈등",
-      "body_ko": "자율 제한이 국제 규범으로 번졌지만 외부 검증은 기업 기밀과 충돌했다.",
+      "body_ko": "자율 제한이 국제 규범으로 번졌지만 미공개 능력의 외부 검증은 막혀 있다.",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -291,12 +317,9 @@
           "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218140",
-          "title": ""
-        },
-        {
-          "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-          "title": ""
+          "date": "2026-12-06",
+          "file": "20261206-앤트로픽-페이블-5-2-능가하는-미공.md",
+          "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인"
         }
       ]
     }
