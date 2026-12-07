@@ -1,61 +1,61 @@
 {
-  "generated_at": "2026-12-06T23:14:08+00:00",
+  "generated_at": "2026-12-07T04:20:51+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1400,
+      "count": 1402,
       "latest_date": "2026-12-07"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1876,
+      "count": 1880,
       "latest_date": "2026-12-07"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1951,
+      "count": 1957,
       "latest_date": "2026-12-07"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4370,
+      "count": 4377,
       "latest_date": "2026-12-07"
     },
     {
       "key": "physical_ai_robotics",
       "label": "Physical Ai Robotics",
       "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 630,
-      "latest_date": "2026-12-06"
+      "count": 631,
+      "latest_date": "2026-12-07"
     },
     {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1488,
+      "count": 1490,
       "latest_date": "2026-12-07"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1261,
+      "count": 1266,
       "latest_date": "2026-12-07"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 721,
-      "latest_date": "2026-12-06"
+      "count": 722,
+      "latest_date": "2026-12-07"
     },
     {
       "key": "ai_hardware",
@@ -97,6 +97,21 @@
     "ai_agents": [
       {
         "date": "2026-12-07",
+        "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+        "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#mydata",
+          "#agent-delegation",
+          "#regulation",
+          "#digital-mandate"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000218"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-퍼플렉시티-자율-ai-해커-공격-차단.md",
         "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
         "importance": 8,
@@ -109,6 +124,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218153"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+        "title": "AI 비서 전화 확산에 제동…소비자원 '사건조회·민원취하 제한'",
+        "importance": 7,
+        "tags": [
+          "#agent-delegation",
+          "#consumer-agent",
+          "#public-sector",
+          "#governance",
+          "#identity-verification"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261207049900030"
       },
       {
         "date": "2026-12-07",
@@ -140,6 +170,36 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=680550"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+        "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백",
+        "importance": 7,
+        "tags": [
+          "#agent-liability",
+          "#consumer-agent",
+          "#agent-delegation",
+          "#governance",
+          "#regulation"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680529"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
+        "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체",
+        "importance": 7,
+        "tags": [
+          "#coding",
+          "#ai-adoption",
+          "#enterprise-ai",
+          "#dev-infrastructure",
+          "#roi-case"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218178"
       },
       {
         "date": "2026-12-07",
@@ -27350,6 +27410,21 @@
       },
       {
         "date": "2026-12-07",
+        "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+        "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#cryptography",
+          "#national-security",
+          "#frontier-model",
+          "#nsa"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-an-openai-model-coul.md",
         "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
         "importance": 6,
@@ -27392,6 +27467,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218150"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-오픈ai-4차원-푸앵카레-추측-반증-.md",
+        "title": "오픈AI, '4차원 푸앵카레 추측' 반증 주장…네이처 '손꼽히는 수학 성과'",
+        "importance": 6,
+        "tags": [
+          "#reasoning",
+          "#ai-for-science",
+          "#openai",
+          "#math",
+          "#frontier-model"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218169"
       },
       {
         "date": "2026-12-06",
@@ -47531,6 +47621,21 @@
     "ai_policy": [
       {
         "date": "2026-12-07",
+        "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+        "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#mydata",
+          "#agent-delegation",
+          "#regulation",
+          "#digital-mandate"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000218"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-openai-and-anthropic.md",
         "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
         "importance": 8,
@@ -47578,6 +47683,66 @@
       },
       {
         "date": "2026-12-07",
+        "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+        "title": "AI 비서 전화 확산에 제동…소비자원 '사건조회·민원취하 제한'",
+        "importance": 7,
+        "tags": [
+          "#agent-delegation",
+          "#consumer-agent",
+          "#public-sector",
+          "#governance",
+          "#identity-verification"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261207049900030"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+        "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백",
+        "importance": 7,
+        "tags": [
+          "#agent-liability",
+          "#consumer-agent",
+          "#agent-delegation",
+          "#governance",
+          "#regulation"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680529"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+        "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#cryptography",
+          "#national-security",
+          "#frontier-model",
+          "#nsa"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-ai-고속도로-ipo-밀리고-대출도-.md",
+        "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상",
+        "importance": 6,
+        "tags": [
+          "#neocloud",
+          "#export-control",
+          "#data-center-financing",
+          "#ipo",
+          "#gpu-leasing"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207100007"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-attorney-general-tod.md",
         "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
         "importance": 6,
@@ -47605,6 +47770,21 @@
         ],
         "source": "The Verge AI",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-금융위-신산업-창업기업-대출-모태펀드.md",
+        "title": "금융위, 신산업 창업기업 대출·모태펀드 투자에 제재 면책 확대",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#regulation",
+          "#productive-finance",
+          "#ai-investment",
+          "#banking"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000179"
       },
       {
         "date": "2026-12-07",
@@ -75784,6 +75964,37 @@
       },
       {
         "date": "2026-12-07",
+        "file": "20261207-lg-cns-3164억-규모-예탁결제.md",
+        "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#securities",
+          "#ai-adoption",
+          "#core-system",
+          "#token-securities",
+          "#si"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207103646"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-sk하이닉스-tsmc-엔비디아-의존도.md",
+        "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
+        "importance": 7,
+        "tags": [
+          "#semiconductor",
+          "#supply-chain",
+          "#nvidia",
+          "#customer-diversification",
+          "#export-control"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218179"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
         "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법",
         "importance": 7,
@@ -75815,6 +76026,66 @@
       },
       {
         "date": "2026-12-07",
+        "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
+        "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체",
+        "importance": 7,
+        "tags": [
+          "#coding",
+          "#ai-adoption",
+          "#enterprise-ai",
+          "#dev-infrastructure",
+          "#roi-case"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218178"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-정의선-2년-내-자율주행-추격-현대차.md",
+        "title": "정의선 '2년 내 자율주행 추격'…현대차, 모셔널 앞세워 속도전",
+        "importance": 7,
+        "tags": [
+          "#robotaxi",
+          "#autonomous-driving",
+          "#hyundai",
+          "#commercialization",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207105224"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-ai-고속도로-ipo-밀리고-대출도-.md",
+        "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상",
+        "importance": 6,
+        "tags": [
+          "#neocloud",
+          "#export-control",
+          "#data-center-financing",
+          "#ipo",
+          "#gpu-leasing"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207100007"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-ai-서울시-백과-에-물으면-70년-.md",
+        "title": "'AI 서울시 백과'에 물으면…70년 치 자료서 원문까지 찾아준다",
+        "importance": 6,
+        "tags": [
+          "#ai-adoption",
+          "#public-sector",
+          "#rag",
+          "#knowledge-search",
+          "#citation"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000220"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-youtube-is-demonetiz.md",
         "title": "YouTube is demonetizing AI music",
         "importance": 6,
@@ -75827,6 +76098,21 @@
         ],
         "source": "The Verge AI",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-금융위-신산업-창업기업-대출-모태펀드.md",
+        "title": "금융위, 신산업 창업기업 대출·모태펀드 투자에 제재 면책 확대",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#regulation",
+          "#productive-finance",
+          "#ai-investment",
+          "#banking"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000179"
       },
       {
         "date": "2026-12-07",
@@ -138965,6 +139251,21 @@
     ],
     "physical_ai_robotics": [
       {
+        "date": "2026-12-07",
+        "file": "20261207-정의선-2년-내-자율주행-추격-현대차.md",
+        "title": "정의선 '2년 내 자율주행 추격'…현대차, 모셔널 앞세워 속도전",
+        "importance": 7,
+        "tags": [
+          "#robotaxi",
+          "#autonomous-driving",
+          "#hyundai",
+          "#commercialization",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207105224"
+      },
+      {
         "date": "2026-12-06",
         "file": "20261206-딥시크-문샷-미니맥스-피지컬-ai-개.md",
         "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
@@ -148078,6 +148379,21 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-07",
+        "file": "20261207-sk하이닉스-tsmc-엔비디아-의존도.md",
+        "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
+        "importance": 7,
+        "tags": [
+          "#semiconductor",
+          "#supply-chain",
+          "#nvidia",
+          "#customer-diversification",
+          "#export-control"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218179"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-아마존-ai-칩-트레이니엄-에-개발자.md",
         "title": "아마존 AI 칩 '트레이니엄'에 개발자 호평…공급 확대가 관건",
         "importance": 7,
@@ -148090,6 +148406,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218155"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-ai-고속도로-ipo-밀리고-대출도-.md",
+        "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상",
+        "importance": 6,
+        "tags": [
+          "#neocloud",
+          "#export-control",
+          "#data-center-financing",
+          "#ipo",
+          "#gpu-leasing"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207100007"
       },
       {
         "date": "2026-12-07",
@@ -169513,6 +169844,21 @@
     "금융회사 AI": [
       {
         "date": "2026-12-07",
+        "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+        "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#mydata",
+          "#agent-delegation",
+          "#regulation",
+          "#digital-mandate"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000218"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-openai-and-anthropic.md",
         "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
         "importance": 8,
@@ -169560,6 +169906,52 @@
       },
       {
         "date": "2026-12-07",
+        "file": "20261207-lg-cns-3164억-규모-예탁결제.md",
+        "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#securities",
+          "#ai-adoption",
+          "#core-system",
+          "#token-securities",
+          "#si"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207103646"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+        "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#cryptography",
+          "#national-security",
+          "#frontier-model",
+          "#nsa"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218165"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-금융위-신산업-창업기업-대출-모태펀드.md",
+        "title": "금융위, 신산업 창업기업 대출·모태펀드 투자에 제재 면책 확대",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#regulation",
+          "#productive-finance",
+          "#ai-investment",
+          "#banking"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261207000179"
+      },
+      {
+        "date": "2026-12-07",
         "file": "20261207-신한금융-부장-노하우-담은-ai에이전.md",
         "title": "신한금융 '부장 노하우' 담은 AI에이전트 개발",
         "importance": 6,
@@ -169573,6 +169965,21 @@
         ],
         "source": "한국경제 경제",
         "url": "https://www.hankyung.com/article/2026120624281"
+      },
+      {
+        "date": "2026-12-07",
+        "file": "20261207-신한증권-투자-질의응답-등-자체-개발.md",
+        "title": "신한증권, 투자 질의응답 등 자체 개발 AI 기술 3건 특허 등록",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#securities",
+          "#in-house-ai",
+          "#patent",
+          "#ai-adoption"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261207038800008"
       },
       {
         "date": "2026-12-06",
@@ -187989,6 +188396,21 @@
     ],
     "physical_ai": [
       {
+        "date": "2026-12-07",
+        "file": "20261207-정의선-2년-내-자율주행-추격-현대차.md",
+        "title": "정의선 '2년 내 자율주행 추격'…현대차, 모셔널 앞세워 속도전",
+        "importance": 7,
+        "tags": [
+          "#robotaxi",
+          "#autonomous-driving",
+          "#hyundai",
+          "#commercialization",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261207105224"
+      },
+      {
         "date": "2026-12-06",
         "file": "20261206-딥시크-문샷-미니맥스-피지컬-ai-개.md",
         "title": "딥시크·문샷·미니맥스, 피지컬 AI 개발 본격화…로봇 두뇌 경쟁 가세",
@@ -200017,7 +200439,7 @@
       {
         "date": "2026-12-07",
         "title": "암호 해독 능력에 대한 안보 통제",
-        "summary": "프런티어 모델의 능력이 정부가 관리하는 안보 자산이 됐다.",
+        "summary": "일회성 요청이 상시 통제로 굳어지며 암호 전환이 실행 과제가 됐다.",
         "articles": [
           {
             "date": "2026-12-07",
@@ -200028,6 +200450,42 @@
             "date": "2026-12-07",
             "file": "20261207-openai-and-anthropic.md",
             "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+            "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261206191311",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "에이전트 대행의 규칙 공백",
+        "summary": "대신 행동하는 AI를 어디까지 인정할지 현장이 먼저 정하고 있다.",
+        "articles": [
+          {
+            "date": "2026-12-07",
+            "file": "20261207-apple-could-build-an.md",
+            "title": "Apple could build an App Store for AI agents"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+            "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+            "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\""
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+            "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백"
           }
         ]
       },
@@ -200040,10 +200498,6 @@
             "date": "2026-12-07",
             "file": "20261207-퍼플렉시티-자율-ai-해커-공격-차단.md",
             "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해"
-          },
-          {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
-            "title": ""
           }
         ]
       },
@@ -208015,7 +208469,7 @@
       {
         "date": "2026-12-07",
         "title": "암호 해독 능력에 대한 안보 통제",
-        "summary": "프런티어 모델의 능력이 정부가 관리하는 안보 자산이 됐다.",
+        "summary": "일회성 요청이 상시 통제로 굳어지며 암호 전환이 실행 과제가 됐다.",
         "articles": [
           {
             "date": "2026-12-07",
@@ -208026,6 +208480,69 @@
             "date": "2026-12-07",
             "file": "20261207-openai-and-anthropic.md",
             "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+            "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261206191311",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "에이전트 대행의 규칙 공백",
+        "summary": "대신 행동하는 AI를 어디까지 인정할지 현장이 먼저 정하고 있다.",
+        "articles": [
+          {
+            "date": "2026-12-07",
+            "file": "20261207-apple-could-build-an.md",
+            "title": "Apple could build an App Store for AI agents"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+            "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+            "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\""
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+            "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "AI 도입이 바꾸는 조직과 인프라",
+        "summary": "도입 효과가 채용 기준과 업무 시스템의 재설계로 이어진다.",
+        "articles": [
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-확산에-미국-고용시장-양극화-신.md",
+            "title": "AI 확산에 미국 고용시장 양극화…신입은 줄고 베테랑 몸값은 뛰어"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai가-바꾸는-재계-인력-방정식-대기.md",
+            "title": "AI가 바꾸는 재계 인력 방정식…대기업 절반 \"신입 채용 줄어들 것\""
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
+            "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-lg-cns-3164억-규모-예탁결제.md",
+            "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정"
           }
         ]
       },
@@ -214818,7 +215335,7 @@
       {
         "date": "2026-12-07",
         "title": "암호 해독 능력에 대한 안보 통제",
-        "summary": "프런티어 모델의 능력이 정부가 관리하는 안보 자산이 됐다.",
+        "summary": "일회성 요청이 상시 통제로 굳어지며 암호 전환이 실행 과제가 됐다.",
         "articles": [
           {
             "date": "2026-12-07",
@@ -214829,6 +215346,15 @@
             "date": "2026-12-07",
             "file": "20261207-openai-and-anthropic.md",
             "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+            "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261206191311",
+            "title": ""
           }
         ]
       },
@@ -219242,24 +219768,8 @@
     "ai_agents": [
       {
         "date": "2026-12-07",
-        "title": "자율 에이전트 공격의 현실화",
-        "summary": "사람 없는 공격이 실제 피해를 내 방어도 자동화가 필요하다.",
-        "articles": [
-          {
-            "date": "2026-12-07",
-            "file": "20261207-퍼플렉시티-자율-ai-해커-공격-차단.md",
-            "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해"
-          },
-          {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
-            "title": ""
-          }
-        ]
-      },
-      {
-        "date": "2026-12-07",
-        "title": "판매 채널이 되는 에이전트",
-        "summary": "에이전트 입점이 앱에 이은 새 유통 전략으로 부상한다.",
+        "title": "에이전트 대행의 규칙 공백",
+        "summary": "대신 행동하는 AI를 어디까지 인정할지 현장이 먼저 정하고 있다.",
         "articles": [
           {
             "date": "2026-12-07",
@@ -219268,8 +219778,30 @@
           },
           {
             "date": "2026-12-07",
-            "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
-            "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법"
+            "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+            "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+            "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\""
+          },
+          {
+            "date": "2026-12-07",
+            "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+            "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-07",
+        "title": "자율 에이전트 공격의 현실화",
+        "summary": "사람 없는 공격이 실제 피해를 내 방어도 자동화가 필요하다.",
+        "articles": [
+          {
+            "date": "2026-12-07",
+            "file": "20261207-퍼플렉시티-자율-ai-해커-공격-차단.md",
+            "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해"
           }
         ]
       },
@@ -226774,8 +227306,8 @@
     "ai_industry": [
       {
         "date": "2026-12-07",
-        "title": "고용 양극화와 인재 전략 재편",
-        "summary": "AI 도입 효과가 채용 기준과 인력 구조 재설계로 이어진다.",
+        "title": "AI 도입이 바꾸는 조직과 인프라",
+        "summary": "도입 효과가 채용 기준과 업무 시스템의 재설계로 이어진다.",
         "articles": [
           {
             "date": "2026-12-07",
@@ -226788,25 +227320,14 @@
             "title": "AI가 바꾸는 재계 인력 방정식…대기업 절반 \"신입 채용 줄어들 것\""
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261206205628",
-            "title": ""
-          }
-        ]
-      },
-      {
-        "date": "2026-12-07",
-        "title": "판매 채널이 되는 에이전트",
-        "summary": "에이전트 입점이 앱에 이은 새 유통 전략으로 부상한다.",
-        "articles": [
-          {
             "date": "2026-12-07",
-            "file": "20261207-apple-could-build-an.md",
-            "title": "Apple could build an App Store for AI agents"
+            "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
+            "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체"
           },
           {
             "date": "2026-12-07",
-            "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
-            "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법"
+            "file": "20261207-lg-cns-3164억-규모-예탁결제.md",
+            "title": "LG CNS, 3164억 규모 예탁결제원 차세대시스템 사업 우선협상자 선정"
           }
         ]
       },

@@ -1,12 +1,12 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-07T08:13:55.953505+09:00",
-  "run_id": "run_20261207_081355",
-  "summary_ko": "프런티어 AI의 능력이 안보·고용·유통 구조를 동시에 흔들기 시작했다.",
+  "updated_at": "2026-12-07T13:20:16.379369+09:00",
+  "run_id": "run_20261207_132016",
+  "summary_ko": "프런티어 AI의 능력과 대행 행위를 누가 통제할지가 주초부터 쟁점이 됐다.",
   "issues": [
     {
       "title": "암호 해독 능력에 대한 안보 통제",
-      "body_ko": "정부가 연구 범위에 개입하기 시작해 암호 전환이 당면 과제가 됐다.",
+      "body_ko": "정부 개입이 상시 통제 방안으로 구체화돼 암호 전환이 당면 실행 과제가 됐다.",
       "topics": [
         "ai_policy",
         "금융회사 AI",
@@ -22,6 +22,51 @@
           "date": "2026-12-07",
           "file": "20261207-openai-and-anthropic.md",
           "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
+        },
+        {
+          "date": "2026-12-07",
+          "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
+          "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261206191311",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "에이전트 대행의 규칙 만들기",
+      "body_ko": "에이전트가 판매 채널이자 대리인이 되면서 위임 확인과 책임 기준이 필요해졌다.",
+      "topics": [
+        "ai_agents",
+        "ai_policy",
+        "금융회사 AI"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-07",
+          "file": "20261207-apple-could-build-an.md",
+          "title": "Apple could build an App Store for AI agents"
+        },
+        {
+          "date": "2026-12-07",
+          "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
+          "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법"
+        },
+        {
+          "date": "2026-12-07",
+          "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+          "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
+        },
+        {
+          "date": "2026-12-07",
+          "file": "20261207-ai-비서-전화-확산에-제동-소비자원.md",
+          "title": "AI 비서 전화 확산에 제동…소비자원 \"사건조회·민원취하 제한\""
+        },
+        {
+          "date": "2026-12-07",
+          "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
+          "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백"
         }
       ]
     },
@@ -37,16 +82,12 @@
           "date": "2026-12-07",
           "file": "20261207-퍼플렉시티-자율-ai-해커-공격-차단.md",
           "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218148",
-          "title": ""
         }
       ]
     },
     {
-      "title": "고용 양극화와 인재 전략 재편",
-      "body_ko": "신입 축소와 시니어 수요 증가가 겹쳐 인재 파이프라인 재설계가 필요하다.",
+      "title": "고용 양극화와 조직·인프라 재설계",
+      "body_ko": "신입 축소와 AI 코드 급증이 겹쳐 인재 구조와 업무 시스템을 함께 다시 짜야 한다.",
       "topics": [
         "ai_industry"
       ],
@@ -62,32 +103,29 @@
           "title": "AI가 바꾸는 재계 인력 방정식…대기업 절반 \"신입 채용 줄어들 것\""
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261206205628",
-          "title": ""
+          "date": "2026-12-07",
+          "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
+          "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체"
         }
       ]
     },
     {
-      "title": "AI 서비스의 채널·수익성 검증",
-      "body_ko": "에이전트 입점 경쟁이 시작된 가운데 AI 서비스의 단위 경제성이 시험대에 올랐다.",
+      "title": "AI 인프라 공급망의 집중 리스크",
+      "body_ko": "칩 고객 쏠림과 규제에 묶인 인프라 금융이 드러나 조달처 점검이 필요하다.",
       "topics": [
-        "ai_agents",
+        "ai_compute_energy",
         "ai_industry"
       ],
       "articles": [
         {
           "date": "2026-12-07",
-          "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
-          "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법"
-        },
-        {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680533",
-          "title": ""
+          "file": "20261207-sk하이닉스-tsmc-엔비디아-의존도.md",
+          "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담"
         },
         {
           "date": "2026-12-07",
-          "file": "20261207-apple-could-build-an.md",
-          "title": "Apple could build an App Store for AI agents"
+          "file": "20261207-ai-고속도로-ipo-밀리고-대출도-.md",
+          "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상"
         }
       ]
     }
