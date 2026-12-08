@@ -1,48 +1,57 @@
 {
   "date": "2026-12-08",
-  "updated_at": "2026-12-08T08:18:24.287537+09:00",
-  "run_id": "run_20261208_081824",
-  "summary_ko": "AI 경쟁의 속도와 비용, 책임을 다시 계산하려는 움직임이 한꺼번에 나왔다.",
+  "updated_at": "2026-12-08T12:15:16.677757+09:00",
+  "run_id": "run_20261208_121516",
+  "summary_ko": "AI 경쟁의 기준이 속도에서 비용과 책임, 실행 가능한 제도로 옮겨가고 있다.",
   "issues": [
     {
-      "title": "개발 속도 조절론의 부상",
-      "summary_ko": "선도 연구소 내부에서 멈춤 지점을 공개적으로 거론하기 시작했다.",
+      "title": "금융권 AI의 실행 단계 진입",
+      "summary_ko": "금융 AI가 실험을 지나 대행 실행과 전사 통제 체계를 갖추기 시작했다.",
       "topics": [
-        "ai_policy",
-        "llm_models"
+        "금융회사 AI",
+        "ai_agents",
+        "ai_policy"
       ],
       "articles": [
         {
           "date": "2026-12-08",
-          "file": "20261208-openai-s-chief-scien.md",
-          "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218199",
-          "title": ""
-        },
-        {
-          "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-          "title": ""
+          "file": "20261208-alphasense-inks-agre.md",
+          "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-ai가-인간보다-설득-잘한다-영국-a.md",
-          "title": "“AI가 인간보다 설득 잘한다”…영국 AI보안연구소, 8만명 조사 결과"
+          "file": "20261208-여행자보험-찾아-결제까지-은행-앱-속.md",
+          "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-4차원-매끄러운-푸앵카레-추측-틀렸다.md",
-          "title": "\"4차원 매끄러운 푸앵카레 추측 틀렸다\"…오픈AI, 수학계 난제 반증 제시"
+          "file": "20261208-우리은행-통합-ai-거버넌스-시스템-.md",
+          "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-빗썸-고객센터-ai-에이전트-도입-후.md",
+          "title": "빗썸, 고객센터 AI 에이전트 도입…후속 상담 51.7% 감소"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-월말에-몰아-쓰시네요-ai가-내-소비.md",
+          "title": "“월말에 몰아 쓰시네요”…AI가 내 소비 습관 콕 집는다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-ibk기업은행-중기에-ai-도입-컨설.md",
+          "title": "IBK기업은행, 중기에 AI 도입 컨설팅…현장 적용까지 지원"
         }
       ]
     },
     {
-      "title": "AI 인프라 투자의 신용 리스크",
-      "summary_ko": "수익 기대에 기댄 투자 사슬의 취약성이 시장 지표로 드러났다.",
+      "title": "AI 인프라 투자의 수익성 재평가",
+      "summary_ko": "투자 사슬의 취약성이 신용에 이어 반도체 수급 지표로 번지고 있다.",
       "topics": [
         "ai_compute_energy",
-        "ai_industry"
+        "ai_industry",
+        "llm_models"
       ],
       "articles": [
         {
@@ -57,25 +66,42 @@
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-ai에이전트-확산에-기업용-ssd-매.md",
-          "title": "AI에이전트 확산에 기업용 SSD 매출 48% 급증"
-        },
-        {
-          "date": "2026-12-08",
           "file": "20261208-nvidia-s-secret-deal.md",
           "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680666",
-          "title": ""
+          "date": "2026-12-08",
+          "file": "20261208-d램-낸드-수급-리드타임-줄었다-수출.md",
+          "title": "D램·낸드, 수급 리드타임 줄었다…美 수출 규제 여파"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-5조-가까이-사더니-벌써-변심-외국인.md",
+          "title": "“5조 가까이 사더니 벌써 변심?” 외국인, 삼전닉스 이틀 새 1.5조 팔았다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-나델라-최고-모델이-능사-아니다-비용.md",
+          "title": "나델라 \"최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력\""
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-kdi-ai-인프라-중심-경기-확장-.md",
+          "title": "KDI “AI 인프라 중심 경기 확장 지속…소비 회복세는 둔화”"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-skt-국산-npu-리벨서버-40대-.md",
+          "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입"
         }
       ]
     },
     {
       "title": "에이전트 생태계의 표준과 책임 장치",
-      "summary_ko": "에이전트 확산의 전제인 호환성과 책임 분담 장치가 갖춰지고 있다.",
+      "summary_ko": "에이전트가 실행 채널로 커지며 호환성과 통제 장치가 함께 요구된다.",
       "topics": [
         "ai_agents",
+        "ai_industry",
         "금융회사 AI"
       ],
       "articles": [
@@ -90,43 +116,54 @@
           "title": "Redberry launches insurance for payments AI agents"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261207222917",
-          "title": ""
+          "date": "2026-12-08",
+          "file": "20261208-instinct-and-doordas.md",
+          "title": "Instinct and DoorDash team up for agent-led deliveries"
         },
         {
-          "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
-          "title": ""
+          "date": "2026-12-08",
+          "file": "20261208-메가존클라우드-아티큘레이트-총판-계약.md",
+          "title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-파라다이스그룹-임직원이-구축한-ai-.md",
+          "title": "파라다이스그룹, 임직원이 구축한 AI 에이전트로 고객·일정 관리"
         }
       ]
     },
     {
-      "title": "도입 성과의 현실 점검",
-      "summary_ko": "AI 효과는 도구가 아니라 업무와 조직을 바꾸는 데서 갈린다.",
+      "title": "개발 속도 조절론과 능력 논란의 파급",
+      "summary_ko": "AI 능력을 둘러싼 불확실성이 정책 의제를 넘어 금융시장까지 흔든다.",
       "topics": [
-        "ai_workforce_training",
-        "ai_industry",
+        "ai_policy",
+        "llm_models",
         "금융회사 AI"
       ],
       "articles": [
         {
           "date": "2026-12-08",
-          "file": "20261208-앤트로픽-ai-에이전트-연구-착수-늘.md",
-          "title": "앤트로픽 “AI 에이전트, 연구 착수 늘렸지만 논문 생산성 향상은 제한적”"
+          "file": "20261208-openai-s-chief-scien.md",
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-more-us-companies-ar.md",
-          "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
+          "file": "20261208-ai가-인간보다-설득-잘한다-영국-a.md",
+          "title": "“AI가 인간보다 설득 잘한다”…영국 AI보안연구소, 8만명 조사 결과"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-lgu-aws-클라우드로-ai-개발-.md",
-          "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축"
+          "file": "20261208-4차원-매끄러운-푸앵카레-추측-틀렸다.md",
+          "title": "\"4차원 매끄러운 푸앵카레 추측 틀렸다\"…오픈AI, 수학계 난제 반증 제시"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-alphasense-inks-agre.md",
-          "title": "AlphaSense inks agreement with Deutsche Bank to deliver AI-powered market intelligence"
+          "file": "20261208-디지털엑스-비트코인-30-급락-ai-.md",
+          "title": "디지털엑스 \"비트코인 30% 급락…AI 암호 해독 주장은 미확인\""
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680600",
+          "title": ""
         }
       ]
     }

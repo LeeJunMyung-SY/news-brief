@@ -1,12 +1,12 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-08T08:18:24.287537+09:00",
-  "run_id": "run_20261208_081824",
+  "updated_at": "2026-12-08T12:15:16.677757+09:00",
+  "run_id": "run_20261208_121516",
   "summary_ko": "AI의 능력과 대행, 인프라를 누가 통제하고 비용을 감당할지가 쟁점이 됐다.",
   "issues": [
     {
       "title": "프런티어 AI 능력의 통제와 속도 조절",
-      "body_ko": "암호 연구 제한에서 시작된 통제 논의가 개발 속도 자체를 늦추자는 주장으로 번졌다.",
+      "body_ko": "암호 연구 제한에서 시작된 통제 논의가 속도 조절론과 금융시장 불안으로까지 번졌다.",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -25,11 +25,6 @@
         },
         {
           "date": "2026-12-07",
-          "file": "20261207-미-nsa-ai-암호학-연구-제한-검.md",
-          "title": "미 NSA, AI 암호학 연구 제한 검토…구글·앤트로픽 등 일시 중단"
-        },
-        {
-          "date": "2026-12-07",
           "file": "20261207-하정우-부위원장-ai-안전도-골든타임.md",
           "title": "하정우 부위원장 \"AI 안전도 골든타임\"…초지능 대응 TF 출범 예고"
         },
@@ -39,19 +34,20 @@
           "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218199",
-          "title": ""
-        },
-        {
           "date": "2026-12-08",
           "file": "20261208-ai가-인간보다-설득-잘한다-영국-a.md",
           "title": "“AI가 인간보다 설득 잘한다”…영국 AI보안연구소, 8만명 조사 결과"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-디지털엑스-비트코인-30-급락-ai-.md",
+          "title": "디지털엑스 \"비트코인 30% 급락…AI 암호 해독 주장은 미확인\""
         }
       ]
     },
     {
-      "title": "에이전트 대행의 규칙과 표준",
-      "body_ko": "위임 확인과 지침에 더해 상호운용 표준과 책임 보험까지 등장해 대행의 틀이 잡혀간다.",
+      "title": "에이전트 대행의 규칙과 금융 제도화",
+      "body_ko": "위임 기준과 표준, 보험에 이어 결제 대행의 제도 기반까지 논의돼 실행형 금융이 가까워졌다.",
       "topics": [
         "ai_agents",
         "ai_policy",
@@ -65,11 +61,6 @@
         },
         {
           "date": "2026-12-07",
-          "file": "20261207-놀유니버스가-ai로-여행-계획부터-예.md",
-          "title": "놀유니버스가 AI로 여행 계획부터 예약까지 잇는 셈법"
-        },
-        {
-          "date": "2026-12-07",
           "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
           "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
         },
@@ -80,18 +71,8 @@
         },
         {
           "date": "2026-12-07",
-          "file": "20261207-디깅노트-책임까지-맡길-수-있나-ai.md",
-          "title": "[디깅노트] 책임까지 맡길 수 있나…'AI 에이전트' 시대의 공백"
-        },
-        {
-          "date": "2026-12-07",
           "file": "20261207-ai에게-내-계좌-맡길-수-있나-에이.md",
           "title": "AI에게 내 계좌 맡길 수 있나…에이전틱 금융 넘어야 하는 '신뢰의 벽'"
-        },
-        {
-          "date": "2026-12-07",
-          "file": "20261207-보호의-부채-청구한-ai-송경희-개인.md",
-          "title": "'보호의 부채' 청구한 AI…송경희 개인정보위원장 \"사전 예방 총력\""
         },
         {
           "date": "2026-12-08",
@@ -104,14 +85,30 @@
           "title": "Redberry launches insurance for payments AI agents"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261207222917",
-          "title": ""
+          "date": "2026-12-08",
+          "file": "20261208-여행자보험-찾아-결제까지-은행-앱-속.md",
+          "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-우리은행-통합-ai-거버넌스-시스템-.md",
+          "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-빗썸-고객센터-ai-에이전트-도입-후.md",
+          "title": "빗썸, 고객센터 AI 에이전트 도입…후속 상담 51.7% 감소"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-instinct-and-doordas.md",
+          "title": "Instinct and DoorDash team up for agent-led deliveries"
         }
       ]
     },
     {
-      "title": "사이버 침해의 실물·금융 피해화",
-      "body_ko": "생산 중단 사고가 수사로 이어지고 결제망까지 AI 보조 공격을 받아 방어 설계가 시급해졌다.",
+      "title": "사이버 침해와 데이터 안보",
+      "body_ko": "침해가 생산과 결제망 피해로 번지고 대규모 데이터의 국외 이전까지 안보 문제로 다뤄진다.",
       "topics": [
         "ai_industry",
         "ai_policy",
@@ -129,19 +126,19 @@
           "title": "'제조AX의 역설' 클라우드 해킹이 생산 중단까지…글로벌 생산망 비상"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261207223639",
-          "title": ""
-        },
-        {
           "date": "2026-12-08",
           "file": "20261208-canada-s-interac-hit.md",
           "title": "Canada's Interac hit by AI-assisted security incident"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=680600",
+          "title": ""
         }
       ]
     },
     {
       "title": "고용 재편과 생산성의 간극",
-      "body_ko": "AI 명분의 감원은 늘지만 성과는 업무 재설계 없이는 따라오지 않는다는 근거가 나왔다.",
+      "body_ko": "AI 명분의 감원은 늘지만 성과는 업무 재설계와 직무 교육 없이는 따라오지 않는다.",
       "topics": [
         "ai_workforce_training",
         "ai_industry"
@@ -158,11 +155,6 @@
           "title": "AI가 바꾸는 재계 인력 방정식…대기업 절반 \"신입 채용 줄어들 것\""
         },
         {
-          "date": "2026-12-07",
-          "file": "20261207-앤트로픽-하루-코드-병합-3만건-돌파.md",
-          "title": "앤트로픽, 하루 코드 병합 3만건 돌파...AI 코딩 폭증에 '깃'까지 교체"
-        },
-        {
           "date": "2026-12-08",
           "file": "20261208-more-us-companies-ar.md",
           "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver"
@@ -176,12 +168,22 @@
           "date": "2026-12-08",
           "file": "20261208-lgu-aws-클라우드로-ai-개발-.md",
           "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-교육부-내년-인재양성-부트캠프-확대-.md",
+          "title": "교육부, 내년 인재양성 부트캠프 확대…3999억원 투입"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-발명보다-확산-패권의-공식은-ai-시.md",
+          "title": "발명보다 확산…패권의 공식은 AI 시대에도 유효하다"
         }
       ]
     },
     {
-      "title": "AI 인프라 조달과 금융 리스크",
-      "body_ko": "용량과 부품 확보 경쟁 위에 투자 회수 우려가 겹쳐 조달과 여신의 상대방 위험이 커졌다.",
+      "title": "AI 인프라 조달과 수익성 리스크",
+      "body_ko": "확보 경쟁 위에 수익성 의구심이 겹치며 신용과 수급 지표가 흔들리고 비용 효율이 화두가 됐다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -200,18 +202,8 @@
         },
         {
           "date": "2026-12-07",
-          "file": "20261207-구글-제미나이-4-네온-으로-기업-시.md",
-          "title": "구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명"
-        },
-        {
-          "date": "2026-12-07",
           "file": "20261207-삼성전자-4분기에도-d램-가격-20-.md",
           "title": "삼성전자, 4분기에도 D램 가격 20% 올렸다…AI 인프라 투자 수요 견조"
-        },
-        {
-          "date": "2026-12-07",
-          "file": "20261207-lg-cns-2349억-규모-ai-모.md",
-          "title": "LG CNS, 2349억 규모 AI 모델 학습 인프라 사업 수주"
         },
         {
           "date": "2026-12-08",
@@ -220,17 +212,28 @@
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-ai에이전트-확산에-기업용-ssd-매.md",
-          "title": "AI에이전트 확산에 기업용 SSD 매출 48% 급증"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218193",
-          "title": ""
+          "file": "20261208-nvidia-s-secret-deal.md",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
         },
         {
           "date": "2026-12-08",
-          "file": "20261208-nvidia-s-secret-deal.md",
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
+          "file": "20261208-d램-낸드-수급-리드타임-줄었다-수출.md",
+          "title": "D램·낸드, 수급 리드타임 줄었다…美 수출 규제 여파"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-5조-가까이-사더니-벌써-변심-외국인.md",
+          "title": "“5조 가까이 사더니 벌써 변심?” 외국인, 삼전닉스 이틀 새 1.5조 팔았다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-나델라-최고-모델이-능사-아니다-비용.md",
+          "title": "나델라 \"최고 모델이 능사 아니다…'비용 대비 성과'가 AI 경쟁력\""
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-skt-국산-npu-리벨서버-40대-.md",
+          "title": "SKT, 국산 NPU '리벨서버' 40대 도입…'모두의 AI'에 투입"
         }
       ]
     }
