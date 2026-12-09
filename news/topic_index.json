@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-09T03:17:04+00:00",
+  "generated_at": "2026-12-09T07:17:31+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1423,
+      "count": 1426,
       "latest_date": "2026-12-09"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1907,
+      "count": 1908,
       "latest_date": "2026-12-09"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 1992,
+      "count": 1998,
       "latest_date": "2026-12-09"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4447,
+      "count": 4456,
       "latest_date": "2026-12-09"
     },
     {
@@ -40,21 +40,21 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1517,
+      "count": 1521,
       "latest_date": "2026-12-09"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1291,
+      "count": 1295,
       "latest_date": "2026-12-09"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 733,
+      "count": 735,
       "latest_date": "2026-12-09"
     },
     {
@@ -123,6 +123,21 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-단독-ai로-얼마나-빨라졌나-공공정보.md",
+        "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#coding",
+          "#roi-case",
+          "#public-sector",
+          "#productivity"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261209000404"
       },
       {
         "date": "2026-12-09",
@@ -27874,6 +27889,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
+        "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#recursive-self-improvement",
+          "#california",
+          "#ai-safety",
+          "#frontier-models"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218248"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-ai-성능-높아질수록-감시는-어려워져.md",
         "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중",
         "importance": 6,
@@ -27901,6 +27931,36 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261209000203"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-업스테이지-최신-ai-따라잡았다-김성.md",
+        "title": "업스테이지, 中 최신 AI 따라잡았다…김성훈 대표 'AI 2강도 가능'",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#small-model",
+          "#enterprise-ai",
+          "#korea",
+          "#on-premise"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209134925"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-오픈ai-미래-ai-학습-위해-스스로.md",
+        "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+        "importance": 6,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#openai",
+          "#reinforcement-learning",
+          "#model-behavior"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218251"
       },
       {
         "date": "2026-12-08",
@@ -48390,6 +48450,22 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-미-ai-태스크포스-금융-전력-기업-.md",
+        "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#banking",
+          "#cybersecurity",
+          "#regulation",
+          "#post-quantum",
+          "#critical-infrastructure"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218249"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-양자컴퓨터-보안-위협에-은행권도-비상.md",
         "title": "양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비",
         "importance": 8,
@@ -48480,6 +48556,36 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-단독-ai로-얼마나-빨라졌나-공공정보.md",
+        "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#coding",
+          "#roi-case",
+          "#public-sector",
+          "#productivity"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261209000404"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
+        "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#recursive-self-improvement",
+          "#california",
+          "#ai-safety",
+          "#frontier-models"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218248"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-클라우드플레어-내년까지-pqc-전환.md",
         "title": "클라우드플레어 '내년까지 PQC 전환'",
         "importance": 7,
@@ -48510,6 +48616,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-2026-pqc-전환-성과공유회-열려.md",
+        "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행",
+        "importance": 6,
+        "tags": [
+          "#post-quantum",
+          "#finance",
+          "#cybersecurity",
+          "#regulation",
+          "#public-sector"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209141619"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-ai-성능-높아질수록-감시는-어려워져.md",
         "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중",
         "importance": 6,
@@ -48522,6 +48643,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218238"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-ai-암호-경고에-더-흔들린-비트코인.md",
+        "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]",
+        "importance": 6,
+        "tags": [
+          "#post-quantum",
+          "#digital-assets",
+          "#finance",
+          "#cryptography",
+          "#risk"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/it/12229836"
       },
       {
         "date": "2026-12-09",
@@ -48553,6 +48689,21 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-오픈ai-미래-ai-학습-위해-스스로.md",
+        "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견",
+        "importance": 6,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#openai",
+          "#reinforcement-learning",
+          "#model-behavior"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218251"
       },
       {
         "date": "2026-12-08",
@@ -77271,6 +77422,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-단독-ai로-얼마나-빨라졌나-공공정보.md",
+        "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#coding",
+          "#roi-case",
+          "#public-sector",
+          "#productivity"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261209000404"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-메타-소형-모델-뮤즈-엠버-1-1-출.md",
         "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로",
         "importance": 7,
@@ -77361,6 +77527,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
+        "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#recursive-self-improvement",
+          "#california",
+          "#ai-safety",
+          "#frontier-models"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218248"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-클라우드플레어-내년까지-pqc-전환.md",
         "title": "클라우드플레어 '내년까지 PQC 전환'",
         "importance": 7,
@@ -77376,6 +77557,36 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-한국-공들이는-오픈ai-정기현-신임-.md",
+        "title": "한국 공들이는 오픈AI…정기현 신임 대표 앞세워 소비자 접점 넓힌다",
+        "importance": 7,
+        "tags": [
+          "#org-change",
+          "#openai",
+          "#korea",
+          "#enterprise-ai",
+          "#partnership"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680814"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+        "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
+        "importance": 6,
+        "tags": [
+          "#memory-shortage",
+          "#supply-chain",
+          "#automotive",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218258"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-canva-launches-cora-.md",
         "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
         "importance": 6,
@@ -77387,6 +77598,36 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+        "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
+        "importance": 6,
+        "tags": [
+          "#gpu-utilization",
+          "#infrastructure",
+          "#enterprise-ai",
+          "#cost-management",
+          "#inference"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209121947"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-nc-ai-현대로템-hd현대중공업-대.md",
+        "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범",
+        "importance": 6,
+        "tags": [
+          "#partnership",
+          "#defense-ai",
+          "#sovereign-ai",
+          "#physical-ai",
+          "#unmanned-systems"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218252"
       },
       {
         "date": "2026-12-09",
@@ -77449,6 +77690,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-매출은-lg이노텍-내실은-삼성전기-a.md",
+        "title": "매출은 LG이노텍·내실은 삼성전기…AI 포트폴리오가 가른 실적 명암",
+        "importance": 6,
+        "tags": [
+          "#components",
+          "#ai-server",
+          "#earnings",
+          "#portfolio-strategy",
+          "#korea"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680821"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-삼성-모덱서스-m-a-19조-베팅-열.md",
         "title": "[삼성-모덱서스 M&A]⑥ 19조 베팅, 열쇠는 워싱턴에",
         "importance": 6,
@@ -77461,6 +77717,36 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=680799"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-업스테이지-최신-ai-따라잡았다-김성.md",
+        "title": "업스테이지, 中 최신 AI 따라잡았다…김성훈 대표 'AI 2강도 가능'",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#small-model",
+          "#enterprise-ai",
+          "#korea",
+          "#on-premise"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209134925"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-오토노머스에이투지-일본서-전략적-투자.md",
+        "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#investment",
+          "#partnership",
+          "#japan",
+          "#commercialization"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209140824"
       },
       {
         "date": "2026-12-08",
@@ -150850,6 +151136,50 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+        "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망",
+        "importance": 6,
+        "tags": [
+          "#memory-shortage",
+          "#supply-chain",
+          "#automotive",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218258"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+        "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
+        "importance": 6,
+        "tags": [
+          "#gpu-utilization",
+          "#infrastructure",
+          "#enterprise-ai",
+          "#cost-management",
+          "#inference"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209121947"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-semi-3분기-세계-반도체-장비-매.md",
+        "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”",
+        "importance": 6,
+        "tags": [
+          "#semiconductor",
+          "#capex",
+          "#market-data",
+          "#ai-infrastructure"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261209000394"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
         "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'",
         "importance": 6,
@@ -150876,6 +151206,21 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261209000052"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-매출은-lg이노텍-내실은-삼성전기-a.md",
+        "title": "매출은 LG이노텍·내실은 삼성전기…AI 포트폴리오가 가른 실적 명암",
+        "importance": 6,
+        "tags": [
+          "#components",
+          "#ai-server",
+          "#earnings",
+          "#portfolio-strategy",
+          "#korea"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680821"
       },
       {
         "date": "2026-12-09",
@@ -172661,6 +173006,22 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-미-ai-태스크포스-금융-전력-기업-.md",
+        "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#banking",
+          "#cybersecurity",
+          "#regulation",
+          "#post-quantum",
+          "#critical-infrastructure"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218249"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-양자컴퓨터-보안-위협에-은행권도-비상.md",
         "title": "양자컴퓨터 보안 위협에 은행권도 비상…양자내성암호 도입 준비",
         "importance": 8,
@@ -172721,6 +173082,36 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-2026-pqc-전환-성과공유회-열려.md",
+        "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행",
+        "importance": 6,
+        "tags": [
+          "#post-quantum",
+          "#finance",
+          "#cybersecurity",
+          "#regulation",
+          "#public-sector"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209141619"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-ai-암호-경고에-더-흔들린-비트코인.md",
+        "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]",
+        "importance": 6,
+        "tags": [
+          "#post-quantum",
+          "#digital-assets",
+          "#finance",
+          "#cryptography",
+          "#risk"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/it/12229836"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-stripe-backed-blockc.md",
         "title": "Stripe-backed blockchain Tempo launches post-quantum security group",
         "importance": 6,
@@ -172734,6 +173125,21 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48874/stripe-backed-blockchain-tempo-launches-post-quantum-security-group?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-어바웃-c-현대카드-cpo-ciso-.md",
+        "title": "[어바웃 C] 현대카드, 'CPO·CISO' 겸직 분리할까",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#card",
+          "#org-change",
+          "#cybersecurity",
+          "#governance"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680831"
       },
       {
         "date": "2026-12-08",
@@ -191609,6 +192015,21 @@
       },
       {
         "date": "2026-12-09",
+        "file": "20261209-nc-ai-현대로템-hd현대중공업-대.md",
+        "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범",
+        "importance": 6,
+        "tags": [
+          "#partnership",
+          "#defense-ai",
+          "#sovereign-ai",
+          "#physical-ai",
+          "#unmanned-systems"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218252"
+      },
+      {
+        "date": "2026-12-09",
         "file": "20261209-디깅노트-6년-전-볼리-의-데자뷔-삼.md",
         "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽",
         "importance": 6,
@@ -191621,6 +192042,21 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=680678"
+      },
+      {
+        "date": "2026-12-09",
+        "file": "20261209-오토노머스에이투지-일본서-전략적-투자.md",
+        "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#investment",
+          "#partnership",
+          "#japan",
+          "#commercialization"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261209140824"
       },
       {
         "date": "2026-12-08",
@@ -203875,7 +204311,7 @@
       {
         "date": "2026-12-09",
         "title": "AI 안전 규율의 입법화",
-        "summary": "자율 규제의 한계가 드러나 외부 감독과 법적 책임이 현실 의제가 됐다.",
+        "summary": "규율 대상이 출시 후 위해에서 개발 속도와 보안으로 넓어지고 있다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -203901,13 +204337,31 @@
             "date": "2026-12-09",
             "file": "20261209-chatgpt-generated-gr.md",
             "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
+            "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218261",
+            "title": ""
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-오픈ai-미래-ai-학습-위해-스스로.md",
+            "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261209133038",
+            "title": ""
           }
         ]
       },
       {
         "date": "2026-12-09",
         "title": "금융권 암호 전환과 연쇄 침해",
-        "summary": "위협이 현행 표준 암호로 구체화돼 전환이 업계 공동 과제가 됐다.",
+        "summary": "암호 전환과 침해 대응이 경영진과 조직 구조의 책임 문제가 됐다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -203938,13 +204392,33 @@
             "date": "2026-12-09",
             "file": "20261209-stripe-backed-blockc.md",
             "title": "Stripe-backed blockchain Tempo launches post-quantum security group"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-미-ai-태스크포스-금융-전력-기업-.md",
+            "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-2026-pqc-전환-성과공유회-열려.md",
+            "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-어바웃-c-현대카드-cpo-ciso-.md",
+            "title": "[어바웃 C] 현대카드, 'CPO·CISO' 겸직 분리할까"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-ai-암호-경고에-더-흔들린-비트코인.md",
+            "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]"
           }
         ]
       },
       {
         "date": "2026-12-09",
-        "title": "AI 인프라의 자본·통제 재편",
-        "summary": "호황기 현금이 인프라 인수로 향하고 수혜가 설비 전반으로 번진다.",
+        "title": "AI 인프라의 자본·공급 재편",
+        "summary": "인프라 수요가 설비 인수와 타 산업의 부품 부족으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -203978,18 +204452,23 @@
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-삼성-모덱서스-m-a-19조-베팅-열.md",
-            "title": "[삼성-모덱서스 M&A]⑥ 19조 베팅, 열쇠는 워싱턴에"
+            "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+            "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
-            "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'"
+            "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+            "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-마이크론-hbm-인재-확보-서울-근무.md",
-            "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다"
+            "file": "20261209-semi-3분기-세계-반도체-장비-매.md",
+            "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-매출은-lg이노텍-내실은-삼성전기-a.md",
+            "title": "매출은 LG이노텍·내실은 삼성전기…AI 포트폴리오가 가른 실적 명암"
           }
         ]
       },
@@ -212135,7 +212614,7 @@
       {
         "date": "2026-12-09",
         "title": "AI 안전 규율의 입법화",
-        "summary": "자율 규제의 한계가 드러나 외부 감독과 법적 책임이 현실 의제가 됐다.",
+        "summary": "규율 대상이 출시 후 위해에서 개발 속도와 보안으로 넓어지고 있다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -212161,6 +212640,24 @@
             "date": "2026-12-09",
             "file": "20261209-chatgpt-generated-gr.md",
             "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
+            "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218261",
+            "title": ""
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-오픈ai-미래-ai-학습-위해-스스로.md",
+            "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261209133038",
+            "title": ""
           }
         ]
       },
@@ -216775,7 +217272,7 @@
       {
         "date": "2026-12-09",
         "title": "금융권 암호 전환과 연쇄 침해",
-        "summary": "위협이 현행 표준 암호로 구체화돼 전환이 업계 공동 과제가 됐다.",
+        "summary": "암호 전환과 침해 대응이 경영진과 조직 구조의 책임 문제가 됐다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -216806,6 +217303,26 @@
             "date": "2026-12-09",
             "file": "20261209-stripe-backed-blockc.md",
             "title": "Stripe-backed blockchain Tempo launches post-quantum security group"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-미-ai-태스크포스-금융-전력-기업-.md",
+            "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-2026-pqc-전환-성과공유회-열려.md",
+            "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-어바웃-c-현대카드-cpo-ciso-.md",
+            "title": "[어바웃 C] 현대카드, 'CPO·CISO' 겸직 분리할까"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-ai-암호-경고에-더-흔들린-비트코인.md",
+            "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]"
           }
         ]
       },
@@ -223754,8 +224271,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-09",
-        "title": "AI 인프라의 자본·통제 재편",
-        "summary": "호황기 현금이 인프라 인수로 향하고 수혜가 설비 전반으로 번진다.",
+        "title": "AI 인프라의 자본·공급 재편",
+        "summary": "인프라 수요가 설비 인수와 타 산업의 부품 부족으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -223789,18 +224306,23 @@
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-삼성-모덱서스-m-a-19조-베팅-열.md",
-            "title": "[삼성-모덱서스 M&A]⑥ 19조 베팅, 열쇠는 워싱턴에"
+            "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+            "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
-            "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'"
+            "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+            "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-마이크론-hbm-인재-확보-서울-근무.md",
-            "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다"
+            "file": "20261209-semi-3분기-세계-반도체-장비-매.md",
+            "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-매출은-lg이노텍-내실은-삼성전기-a.md",
+            "title": "매출은 LG이노텍·내실은 삼성전기…AI 포트폴리오가 가른 실적 명암"
           }
         ]
       },
@@ -229916,8 +230438,8 @@
     "ai_industry": [
       {
         "date": "2026-12-09",
-        "title": "AI 인프라의 자본·통제 재편",
-        "summary": "호황기 현금이 인프라 인수로 향하고 수혜가 설비 전반으로 번진다.",
+        "title": "AI 인프라의 자본·공급 재편",
+        "summary": "인프라 수요가 설비 인수와 타 산업의 부품 부족으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -229951,25 +230473,30 @@
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-삼성-모덱서스-m-a-19조-베팅-열.md",
-            "title": "[삼성-모덱서스 M&A]⑥ 19조 베팅, 열쇠는 워싱턴에"
+            "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+            "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
-            "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'"
+            "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+            "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야"
           },
           {
             "date": "2026-12-09",
-            "file": "20261209-마이크론-hbm-인재-확보-서울-근무.md",
-            "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다"
+            "file": "20261209-semi-3분기-세계-반도체-장비-매.md",
+            "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-매출은-lg이노텍-내실은-삼성전기-a.md",
+            "title": "매출은 LG이노텍·내실은 삼성전기…AI 포트폴리오가 가른 실적 명암"
           }
         ]
       },
       {
         "date": "2026-12-09",
-        "title": "피지컬 AI의 현장 실증",
-        "summary": "로봇 도입이 데이터와 통신망을 묶은 현장 체계 구축으로 진행된다.",
+        "title": "피지컬 AI 실증과 사업 영토 확장",
+        "summary": "현장 실증을 넘어 국방과 해외로 수요처를 넓히는 움직임이 나왔다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -229985,6 +230512,25 @@
             "date": "2026-12-09",
             "file": "20261209-디깅노트-6년-전-볼리-의-데자뷔-삼.md",
             "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-nc-ai-현대로템-hd현대중공업-대.md",
+            "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-오토노머스에이투지-일본서-전략적-투자.md",
+            "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261209134546",
+            "title": ""
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-한국-공들이는-오픈ai-정기현-신임-.md",
+            "title": "한국 공들이는 오픈AI…정기현 신임 대표 앞세워 소비자 접점 넓힌다"
           }
         ]
       },
@@ -240812,8 +241358,8 @@
     "physical_ai": [
       {
         "date": "2026-12-09",
-        "title": "피지컬 AI의 현장 실증",
-        "summary": "로봇 도입이 데이터와 통신망을 묶은 현장 체계 구축으로 진행된다.",
+        "title": "피지컬 AI 실증과 사업 영토 확장",
+        "summary": "현장 실증을 넘어 국방과 해외로 수요처를 넓히는 움직임이 나왔다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -240829,6 +241375,25 @@
             "date": "2026-12-09",
             "file": "20261209-디깅노트-6년-전-볼리-의-데자뷔-삼.md",
             "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-nc-ai-현대로템-hd현대중공업-대.md",
+            "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-오토노머스에이투지-일본서-전략적-투자.md",
+            "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261209134546",
+            "title": ""
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-한국-공들이는-오픈ai-정기현-신임-.md",
+            "title": "한국 공들이는 오픈AI…정기현 신임 대표 앞세워 소비자 접점 넓힌다"
           }
         ]
       },
@@ -242173,8 +242738,8 @@
     "physical_ai_robotics": [
       {
         "date": "2026-12-09",
-        "title": "피지컬 AI의 현장 실증",
-        "summary": "로봇 도입이 데이터와 통신망을 묶은 현장 체계 구축으로 진행된다.",
+        "title": "피지컬 AI 실증과 사업 영토 확장",
+        "summary": "현장 실증을 넘어 국방과 해외로 수요처를 넓히는 움직임이 나왔다.",
         "articles": [
           {
             "date": "2026-12-09",
@@ -242190,6 +242755,25 @@
             "date": "2026-12-09",
             "file": "20261209-디깅노트-6년-전-볼리-의-데자뷔-삼.md",
             "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-nc-ai-현대로템-hd현대중공업-대.md",
+            "title": "NC AI·현대로템·HD현대중공업·대한항공, '소버린 국방 AI 동맹' 출범"
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-오토노머스에이투지-일본서-전략적-투자.md",
+            "title": "오토노머스에이투지, 일본서 전략적 투자 유치…자율주행 상용화 속도"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261209134546",
+            "title": ""
+          },
+          {
+            "date": "2026-12-09",
+            "file": "20261209-한국-공들이는-오픈ai-정기현-신임-.md",
+            "title": "한국 공들이는 오픈AI…정기현 신임 대표 앞세워 소비자 접점 넓힌다"
           }
         ]
       },
