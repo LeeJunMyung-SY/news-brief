@@ -1,16 +1,15 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-09T16:17:15.795167+09:00",
-  "run_id": "run_20261209_161715",
-  "summary_ko": "AI의 능력과 인프라를 누가 통제하고 비용과 보안을 감당할지가 쟁점이 됐다.",
+  "updated_at": "2026-12-10T08:20:41.951535+09:00",
+  "run_id": "run_20261210_082041",
+  "summary_ko": "AI의 능력과 인프라, 보안을 누가 통제하고 책임질지가 국가 차원의 쟁점이 됐다.",
   "issues": [
     {
       "title": "프런티어 AI 능력의 통제와 입법화",
-      "body_ko": "능력 통제가 외부 감독 입법을 넘어 개발 속도와 안보 차원의 보안 규율로 번지고 있다.",
+      "body_ko": "자율 규제가 끝나고 능력 통제가 입법과 안보 체계로 넘어가지만 공개 모델이 그 효과를 좁힌다.",
       "topics": [
         "ai_policy",
-        "llm_models",
-        "금융회사 AI"
+        "llm_models"
       ],
       "articles": [
         {
@@ -19,19 +18,9 @@
           "title": "美안보국, 中 탈취 이유로 AI기업에 '암호해독' 연구 중단 요청"
         },
         {
-          "date": "2026-12-07",
-          "file": "20261207-하정우-부위원장-ai-안전도-골든타임.md",
-          "title": "하정우 부위원장 \"AI 안전도 골든타임\"…초지능 대응 TF 출범 예고"
-        },
-        {
           "date": "2026-12-08",
           "file": "20261208-openai-s-chief-scien.md",
           "title": "OpenAI’s chief scientist: “We must establish a stopping point”"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-오픈ai-학교-총격범-요청-1800회.md",
-          "title": "오픈AI \"학교 총격범 요청 1800회 거부\"…WSJ \"유해 답변도 수백건\""
         },
         {
           "date": "2026-12-09",
@@ -45,90 +34,40 @@
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-anthropic-bans-crypt.md",
-          "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
-        },
-        {
-          "date": "2026-12-09",
           "file": "20261209-캘리포니아-ai-자기개선-속도-제한-.md",
           "title": "캘리포니아, AI 자기개선 '속도 제한' 법안 발의...아모데이도 긍정 평가"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218261",
-          "title": ""
         },
         {
           "date": "2026-12-09",
           "file": "20261209-오픈ai-미래-ai-학습-위해-스스로.md",
           "title": "오픈AI, 미래 AI 학습 위해 스스로 부정행위 피하는 모델 발견"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-the-ai-industry-s-er.md",
+          "title": "The AI industry’s era of ‘tremendous self-policing’ is over"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-the-cia-is-reportedl.md",
+          "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-오픈웨이트-키미-k3-1-프로-사이버.md",
+          "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등"
         }
       ]
     },
     {
-      "title": "에이전트 대행의 규칙과 금융 제도화",
-      "body_ko": "위임 기준과 표준, 보험이 갖춰지는 한편 재량과 운영 현실을 따지는 신중론이 힘을 얻는다.",
-      "topics": [
-        "ai_agents",
-        "ai_policy",
-        "금융회사 AI"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-07",
-          "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
-          "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
-        },
-        {
-          "date": "2026-12-07",
-          "file": "20261207-ai에게-내-계좌-맡길-수-있나-에이.md",
-          "title": "AI에게 내 계좌 맡길 수 있나…에이전틱 금융 넘어야 하는 '신뢰의 벽'"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-nvidia-microsoft-and.md",
-          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-여행자보험-찾아-결제까지-은행-앱-속.md",
-          "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-우리은행-통합-ai-거버넌스-시스템-.md",
-          "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-본인전송요구권-민간-전-분야-확대.md",
-          "title": "본인전송요구권 민간 전 분야 확대"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-anthropic-tells-comp.md",
-          "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-단독-ai로-얼마나-빨라졌나-공공정보.md",
-          "title": "[단독]“AI로 얼마나 빨라졌나”…공공정보화 사업서 AI 개발 생산성 첫 측정"
-        }
-      ]
-    },
-    {
-      "title": "금융 침해 확산과 암호 전환",
-      "body_ko": "침해가 카드와 증권으로 번지고 암호 전환이 정부가 경영진에게 요구하는 과제로 올라섰다.",
+      "title": "AI 사이버 위협과 금융권 암호 전환",
+      "body_ko": "침해 확산에 각국이 사이버안보 체계를 재편하고 암호 전환 시한을 당겨 경영진 책임이 커졌다.",
       "topics": [
         "금융회사 AI",
         "ai_policy",
         "ai_industry"
       ],
       "articles": [
-        {
-          "date": "2026-12-08",
-          "file": "20261208-안랩-보안전망-해킹장벽-허문-아르텍스.md",
-          "title": "[안랩 보안전망]㊤ 해킹장벽 허문 아르텍스…내년 공격 범위 더 넓어진다"
-        },
         {
           "date": "2026-12-08",
           "file": "20261208-nhn페이코-해킹에-606만명-정보-.md",
@@ -151,11 +90,6 @@
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-경찰-삼성-nh투자증권-조사-착수.md",
-          "title": "경찰, 삼성·NH투자증권 조사 착수"
-        },
-        {
-          "date": "2026-12-09",
           "file": "20261209-ai가-발견한-취약점은-타원곡선-암호.md",
           "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성"
         },
@@ -165,19 +99,136 @@
           "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의"
         },
         {
-          "date": "2026-12-09",
-          "file": "20261209-2026-pqc-전환-성과공유회-열려.md",
-          "title": "'2026 PQC 전환 성과공유회' 열려...통신·금융 등 5개 분야 시행"
+          "date": "2026-12-10",
+          "file": "20261210-사이버-보안-차르-조기-출범-국가-사.md",
+          "title": "‘사이버 보안 차르’ 조기 출범 … 국가 사이버안보 체계 다시 짠다"
+        },
+        {
+          "url": "https://www.etnews.com/20261210000030",
+          "title": ""
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261210051324",
+          "title": ""
+        },
+        {
+          "url": "https://www.etnews.com/20261210000024",
+          "title": ""
+        },
+        {
+          "url": "https://www.etnews.com/20261210000025",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "에이전트의 플랫폼화와 운영 규율",
+      "body_ko": "에이전트가 개방형 플랫폼으로 자리 잡는 동안 위임 기준과 고위험 작업 통제가 도입 조건이 됐다.",
+      "topics": [
+        "ai_agents",
+        "금융회사 AI",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-07",
+          "file": "20261207-ai-금융비서-시대-마이데이터-손봐야.md",
+          "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-nvidia-microsoft-and.md",
+          "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-여행자보험-찾아-결제까지-은행-앱-속.md",
+          "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-우리은행-통합-ai-거버넌스-시스템-.md",
+          "title": "우리은행, 통합 AI 거버넌스 시스템 구축…위험관리 일원화"
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-어바웃-c-현대카드-cpo-ciso-.md",
-          "title": "[어바웃 C] 현대카드, 'CPO·CISO' 겸직 분리할까"
+          "file": "20261209-anthropic-tells-comp.md",
+          "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-구글-제미나이-에이전트-출시-클로드-.md",
+          "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-ai-코딩-에이전트-작업-1-에서-전.md",
+          "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-ai-토큰-사용량-1년-새-25배-증.md",
+          "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지"
+        }
+      ]
+    },
+    {
+      "title": "AI 인프라의 수익성 리스크와 재편",
+      "body_ko": "수요 전제와 순환 투자에 의문이 커지고 증설은 정치적 반발과 부품 부족에 부딪혔다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-08",
+          "file": "20261208-오라클-신용위험-최고치-오픈ai-리스.md",
+          "title": "오라클 신용위험 최고치…'오픈AI 리스크' 채권시장 번졌다"
+        },
+        {
+          "date": "2026-12-08",
+          "file": "20261208-구글-제미나이-4-고성능-모델-api.md",
+          "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상"
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-ai-암호-경고에-더-흔들린-비트코인.md",
-          "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터]"
+          "file": "20261209-1보-삼성전자-미국-데이터센터-냉각업.md",
+          "title": "[1보]삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-오픈ai-매출-부진-여파-소프트뱅크-.md",
+          "title": "오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
+          "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
+          "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-ai-s-jevons-paradox-.md",
+          "title": "AI’s Jevons paradox may be losing steam"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-senator-hawley-intro.md",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-broadcom-beats-on-ea.md",
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+        },
+        {
+          "url": "https://www.etnews.com/20261209000303",
+          "title": ""
         }
       ]
     },
@@ -210,80 +261,9 @@
           "title": "왕중식 한국IBM 컨설팅 \"AI는 돈 버는 곳부터…전환은 CEO가 이끌어야\""
         },
         {
-          "date": "2026-12-08",
-          "file": "20261208-k뷰티-ai-인재-직접-모신다-개발부.md",
-          "title": "K뷰티, AI 인재 직접 모신다…개발부터 글로벌 사업 운영까지 'AI 네이티브' 속도"
-        },
-        {
           "date": "2026-12-09",
           "file": "20261209-게임업계-종사자-10명-중-9명-ai.md",
           "title": "게임업계 종사자 10명 중 9명 AI 활용... 크런치모드 경험은 늘어"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-한국-공들이는-오픈ai-정기현-신임-.md",
-          "title": "한국 공들이는 오픈AI…정기현 신임 대표 앞세워 소비자 접점 넓힌다"
-        }
-      ]
-    },
-    {
-      "title": "AI 인프라의 수익성 리스크와 재편",
-      "body_ko": "수익성 의구심 속에서도 인프라 수요는 초대형 인수와 타 산업의 부품 부족으로 이어진다.",
-      "topics": [
-        "ai_compute_energy",
-        "ai_industry",
-        "llm_models"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-07",
-          "file": "20261207-ai-고속도로-ipo-밀리고-대출도-.md",
-          "title": "[AI 고속도로] IPO 밀리고 대출도 위태…英 네오클라우드 엔스케일 비상"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-오라클-신용위험-최고치-오픈ai-리스.md",
-          "title": "오라클 신용위험 최고치…'오픈AI 리스크' 채권시장 번졌다"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-nvidia-s-secret-deal.md",
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up"
-        },
-        {
-          "date": "2026-12-08",
-          "file": "20261208-구글-제미나이-4-고성능-모델-api.md",
-          "title": "구글, '제미나이 4' 고성능 모델 API 가격 두 배로 인상"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-1보-삼성전자-미국-데이터센터-냉각업.md",
-          "title": "[1보]삼성전자, 미국 데이터센터 냉각업체 모덱서스 19조원에 인수"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-오픈ai-매출-부진-여파-소프트뱅크-.md",
-          "title": "오픈AI 매출 부진 여파...소프트뱅크 신용 위험 17년 만에 최고"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-검찰-메가스피드가-엔비디아-칩-유출-.md",
-          "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-ai발-메모리-공급난-자동차로-번져-.md",
-          "title": "AI발 메모리 공급난 자동차로 번져...내년 신차 제조비 300달러 증가 전망"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-gpu-절반도-못-쓰는데-또-투자-a.md",
-          "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야"
-        },
-        {
-          "date": "2026-12-09",
-          "file": "20261209-semi-3분기-세계-반도체-장비-매.md",
-          "title": "SEMI “3분기 세계 반도체 장비 매출 규모 488억달러…전년 比 45% 증가”"
         }
       ]
     }
