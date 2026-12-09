@@ -1,12 +1,12 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T08:22:13.471430+09:00",
-  "run_id": "run_20261209_082213",
-  "summary_ko": "AI 통제가 입법과 감독으로 옮겨가고 금융권은 암호 전환과 침해 대응에 쫓긴다.",
+  "updated_at": "2026-12-09T12:16:52.113003+09:00",
+  "run_id": "run_20261209_121652",
+  "summary_ko": "AI발 암호 위협이 구체화되고 인프라 인수와 현장 로봇 실증이 속도를 냈다.",
   "issues": [
     {
       "title": "AI 안전 규율의 입법화",
-      "summary_ko": "자율 규제의 한계를 업계가 인정하며 외부 감독이 현실 의제가 됐다.",
+      "summary_ko": "자율 규제의 한계가 드러나 외부 감독과 법적 책임이 현실 의제가 됐다.",
       "topics": [
         "ai_policy",
         "llm_models"
@@ -26,12 +26,22 @@
           "date": "2026-12-09",
           "file": "20261209-anthropic-bans-crypt.md",
           "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-ai-성능-높아질수록-감시는-어려워져.md",
+          "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-chatgpt-generated-gr.md",
+          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
         }
       ]
     },
     {
       "title": "금융권 암호 전환과 연쇄 침해",
-      "summary_ko": "암호 기반이 흔들리는 가운데 침해가 카드와 증권으로 번졌다.",
+      "summary_ko": "위협이 현행 표준 암호로 구체화돼 전환이 업계 공동 과제가 됐다.",
       "topics": [
         "금융회사 AI",
         "ai_policy"
@@ -56,12 +66,22 @@
           "date": "2026-12-09",
           "file": "20261209-경찰-삼성-nh투자증권-조사-착수.md",
           "title": "경찰, 삼성·NH투자증권 조사 착수"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-ai가-발견한-취약점은-타원곡선-암호.md",
+          "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-stripe-backed-blockc.md",
+          "title": "Stripe-backed blockchain Tempo launches post-quantum security group"
         }
       ]
     },
     {
       "title": "AI 인프라의 자본·통제 재편",
-      "summary_ko": "인프라가 인수와 수출 통제, 신용 위험이 얽힌 자산이 됐다.",
+      "summary_ko": "호황기 현금이 인프라 인수로 향하고 수혜가 설비 전반으로 번진다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -84,10 +104,6 @@
           "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218219",
-          "title": ""
-        },
-        {
           "date": "2026-12-09",
           "file": "20261209-nvidia-chip-sellers-.md",
           "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC"
@@ -96,40 +112,52 @@
           "date": "2026-12-09",
           "file": "20261209-14조원-규모-충청-영남-aidc-속.md",
           "title": "14조원 규모 충청·영남 AIDC 속도전…예정부지 용적률 상향, 인허가 신속처리 추진"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-삼성-10년-만의-초대형-빅딜-왜-지.md",
+          "title": "삼성, 10년 만의 초대형 빅딜…왜 지금인가"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-삼성-모덱서스-m-a-19조-베팅-열.md",
+          "title": "[삼성-모덱서스 M&A]⑥ 19조 베팅, 열쇠는 워싱턴에"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
+          "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-마이크론-hbm-인재-확보-서울-근무.md",
+          "title": "마이크론, HBM 인재 확보…'서울 근무' 카드 꺼냈다"
         }
       ]
     },
     {
-      "title": "비용 효율과 에이전트 실용화",
-      "summary_ko": "성능 경쟁보다 비용과 운영 현실이 도입 판단의 기준이 된다.",
+      "title": "피지컬 AI의 현장 실증",
+      "summary_ko": "로봇 도입이 데이터와 통신망을 묶은 현장 체계 구축으로 진행된다.",
       "topics": [
-        "llm_models",
-        "ai_agents",
+        "physical_ai",
+        "physical_ai_robotics",
         "ai_industry"
       ],
       "articles": [
         {
           "date": "2026-12-09",
-          "file": "20261209-메타-소형-모델-뮤즈-엠버-1-1-출.md",
-          "title": "메타, 소형 모델 '뮤즈 엠버 1.1' 출시…성능 높이고 작업 비용 절반으로"
+          "file": "20261209-빅웨이브로보틱스-삼성중공업에-휴머노이.md",
+          "title": "빅웨이브로보틱스, 삼성중공업에 휴머노이드 공급"
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-술레이먼-ms가-오픈ai-앤트로픽에-.md",
-          "title": "술레이먼 \"MS가 오픈AI·앤트로픽에 2~3개월 뒤처지는 것은 의도적\""
-        },
-        {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680688",
-          "title": ""
+          "file": "20261209-삼성전자-skt-kt와-산업-현장-피.md",
+          "title": "삼성전자, SKT·KT와 산업 현장 '피지컬 AI' 실증"
         },
         {
           "date": "2026-12-09",
-          "file": "20261209-anthropic-tells-comp.md",
-          "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218229",
-          "title": ""
+          "file": "20261209-디깅노트-6년-전-볼리-의-데자뷔-삼.md",
+          "title": "[디깅노트] 6년 전 '볼리'의 데자뷔…삼성 휴머노이드가 넘을 벽"
         }
       ]
     }

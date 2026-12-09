@@ -1,12 +1,12 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-09T08:22:13.471430+09:00",
-  "run_id": "run_20261209_082213",
+  "updated_at": "2026-12-09T12:16:52.113003+09:00",
+  "run_id": "run_20261209_121652",
   "summary_ko": "AI의 능력과 인프라를 누가 통제하고 비용과 보안을 감당할지가 쟁점이 됐다.",
   "issues": [
     {
       "title": "프런티어 AI 능력의 통제와 입법화",
-      "body_ko": "암호 연구 제한에서 출발한 통제 논의가 외부 감독과 입법 요구로 구체화되고 있다.",
+      "body_ko": "능력 통제 논의가 외부 감독 입법과 감시 기술의 한계 문제로 번지고 있다.",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -47,6 +47,16 @@
           "date": "2026-12-09",
           "file": "20261209-anthropic-bans-crypt.md",
           "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-ai-성능-높아질수록-감시는-어려워져.md",
+          "title": "AI 성능 높아질수록 감시는 어려워져…오픈AI, 'AI 신경과학'에 집중"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-chatgpt-generated-gr.md",
+          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
         }
       ]
     },
@@ -93,24 +103,12 @@
           "date": "2026-12-09",
           "file": "20261209-anthropic-tells-comp.md",
           "title": "Anthropic tells companies to check whether simple code will do before building an AI agent"
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218231",
-          "title": ""
-        },
-        {
-          "url": "https://www.finextra.com/newsarticle/48872/obin-raises-28m-to-scale-agentic-transformation-across-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "title": ""
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218200",
-          "title": ""
         }
       ]
     },
     {
       "title": "금융 침해 확산과 암호 전환",
-      "body_ko": "침해가 결제에서 카드와 증권으로 번지고 암호 체계 전환까지 겹쳐 금융 보안 부담이 커졌다.",
+      "body_ko": "침해가 카드와 증권으로 번지고 현행 암호의 취약점까지 알려져 금융 보안 부담이 커졌다.",
       "topics": [
         "금융회사 AI",
         "ai_policy",
@@ -156,6 +154,16 @@
           "date": "2026-12-09",
           "file": "20261209-경찰-삼성-nh투자증권-조사-착수.md",
           "title": "경찰, 삼성·NH투자증권 조사 착수"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-ai가-발견한-취약점은-타원곡선-암호.md",
+          "title": "AI가 발견한 취약점은 '타원곡선 암호'…양자컴퓨터 없이도 공격 가능성"
+        },
+        {
+          "date": "2026-12-09",
+          "file": "20261209-stripe-backed-blockc.md",
+          "title": "Stripe-backed blockchain Tempo launches post-quantum security group"
         }
       ]
     },
@@ -193,14 +201,15 @@
           "title": "K뷰티, AI 인재 직접 모신다…개발부터 글로벌 사업 운영까지 'AI 네이티브' 속도"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218233",
-          "title": ""
+          "date": "2026-12-09",
+          "file": "20261209-게임업계-종사자-10명-중-9명-ai.md",
+          "title": "게임업계 종사자 10명 중 9명 AI 활용... 크런치모드 경험은 늘어"
         }
       ]
     },
     {
       "title": "AI 인프라의 수익성 리스크와 재편",
-      "body_ko": "수익성 의구심이 신용 지표로 번지는 가운데 인프라는 인수와 수출 통제로 재편되고 있다.",
+      "body_ko": "수익성 의구심이 신용 지표로 번지는 가운데 인프라는 초대형 인수와 수출 통제로 재편된다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -248,12 +257,14 @@
           "title": "美 검찰 “메가스피드가 엔비디아 칩 유출 창구”…추가 공소장 후폭풍"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218219",
-          "title": ""
+          "date": "2026-12-09",
+          "file": "20261209-삼성-10년-만의-초대형-빅딜-왜-지.md",
+          "title": "삼성, 10년 만의 초대형 빅딜…왜 지금인가"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680688",
-          "title": ""
+          "date": "2026-12-09",
+          "file": "20261209-가온전선-역대-최대-기록-새로-썼다-.md",
+          "title": "가온전선, '역대 최대' 기록 새로 썼다…단일 수주로 '1340억'"
         }
       ]
     }
