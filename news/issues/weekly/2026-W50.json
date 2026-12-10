@@ -1,7 +1,7 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-10T08:20:41.951535+09:00",
-  "run_id": "run_20261210_082041",
+  "updated_at": "2026-12-10T12:17:37.656737+09:00",
+  "run_id": "run_20261210_121737",
   "summary_ko": "AI의 능력과 인프라, 보안을 누가 통제하고 책임질지가 국가 차원의 쟁점이 됐다.",
   "issues": [
     {
@@ -56,6 +56,11 @@
           "date": "2026-12-10",
           "file": "20261210-오픈웨이트-키미-k3-1-프로-사이버.md",
           "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-방미통위-ai-윤리원칙-제정-뉴스-시.md",
+          "title": "방미통위, 'AI 윤리원칙' 제정…뉴스·시사 사건서 AI 재현 못 쓴다"
         }
       ]
     },
@@ -104,29 +109,28 @@
           "title": "‘사이버 보안 차르’ 조기 출범 … 국가 사이버안보 체계 다시 짠다"
         },
         {
-          "url": "https://www.etnews.com/20261210000030",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-디깅노트-사이버-보안-침해사고-책임론.md",
+          "title": "[디깅노트] 사이버 보안 침해사고 책임론이 놓치고 있는 것"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261210051324",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-국민성장펀드-ai-보안-핵심광물-미래.md",
+          "title": "국민성장펀드, AI 보안·핵심광물·미래차 등 6대 분야 지원"
         },
         {
-          "url": "https://www.etnews.com/20261210000024",
-          "title": ""
-        },
-        {
-          "url": "https://www.etnews.com/20261210000025",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-kpmg-글로벌-ceo-경영-전망-발.md",
+          "title": "KPMG, 글로벌 CEO 경영 전망 발표…\"최대 리스크는 사이버 보안\""
         }
       ]
     },
     {
-      "title": "에이전트의 플랫폼화와 운영 규율",
-      "body_ko": "에이전트가 개방형 플랫폼으로 자리 잡는 동안 위임 기준과 고위험 작업 통제가 도입 조건이 됐다.",
+      "title": "금융 AI의 조직화와 에이전트 규율",
+      "body_ko": "금융권이 전담 조직과 자체 모델을 갖추는 동안 에이전트 위임 기준과 통제가 도입 조건이 됐다.",
       "topics": [
-        "ai_agents",
         "금융회사 AI",
+        "ai_agents",
         "ai_industry"
       ],
       "articles": [
@@ -169,12 +173,27 @@
           "date": "2026-12-10",
           "file": "20261210-ai-토큰-사용량-1년-새-25배-증.md",
           "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-nh투자증권-조직개편-ai-테크부문-.md",
+          "title": "NH투자증권 조직개편…'AI&테크부문'에 AX본부 신설"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-jpmorgan-creates-ai-.md",
+          "title": "JPMorgan creates AI lab to develop foundation models for financial markets"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-메타-개인-ai-에이전트-뮤즈-한국-.md",
+          "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화"
         }
       ]
     },
     {
       "title": "AI 인프라의 수익성 리스크와 재편",
-      "body_ko": "수요 전제와 순환 투자에 의문이 커지고 증설은 정치적 반발과 부품 부족에 부딪혔다.",
+      "body_ko": "수요 전제와 공급사 위험에 의문이 커지고 증설과 인수는 정치와 규제의 벽에 부딪혔다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -227,8 +246,19 @@
           "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
         },
         {
-          "url": "https://www.etnews.com/20261209000303",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-nvidia-just-issued-a.md",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-공공기관이-국산-ai반도체-퍼스트-펭.md",
+          "title": "공공기관이 국산 AI반도체 '퍼스트 펭귄' 된다…2030년 100곳 도입"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-삼성-모덱서스-m-a-심사-막히면-5.md",
+          "title": "[삼성-모덱서스 M&A]⑦ 美 심사 막히면 '5억달러' 문다…규제 리스크 떠안은 계약"
         }
       ]
     },
@@ -264,6 +294,14 @@
           "date": "2026-12-09",
           "file": "20261209-게임업계-종사자-10명-중-9명-ai.md",
           "title": "게임업계 종사자 10명 중 9명 AI 활용... 크런치모드 경험은 늘어"
+        },
+        {
+          "url": "https://www.fnnews.com/news/202612100948117320",
+          "title": ""
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261210095352",
+          "title": ""
         }
       ]
     }

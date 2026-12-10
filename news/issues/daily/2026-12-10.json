@@ -1,77 +1,18 @@
 {
   "date": "2026-12-10",
-  "updated_at": "2026-12-10T08:20:41.951535+09:00",
-  "run_id": "run_20261210_082041",
-  "summary_ko": "AI 사이버 위협 대응이 국가 과제가 되고 에이전트 경쟁은 개방으로 향했다.",
+  "updated_at": "2026-12-10T12:17:37.656737+09:00",
+  "run_id": "run_20261210_121737",
+  "summary_ko": "금융권은 AI 조직과 자체 모델을 키우고 정부는 보안과 수요 창출에 나섰다.",
   "issues": [
     {
-      "title": "AI 사이버 위협의 국가 대응",
-      "summary_ko": "공격 능력이 범용화되자 각국이 지휘 체계와 기업 책임을 손보고 있다.",
+      "title": "금융권 AI 조직과 자체 모델",
+      "summary_ko": "전담 본부와 자체 모델로 금융 AI가 실험에서 상설 사업으로 옮겨간다.",
       "topics": [
-        "ai_policy",
+        "금융회사 AI",
         "llm_models",
         "ai_industry"
       ],
       "articles": [
-        {
-          "date": "2026-12-10",
-          "file": "20261210-사이버-보안-차르-조기-출범-국가-사.md",
-          "title": "‘사이버 보안 차르’ 조기 출범 … 국가 사이버안보 체계 다시 짠다"
-        },
-        {
-          "url": "https://www.etnews.com/20261210000024",
-          "title": ""
-        },
-        {
-          "date": "2026-12-10",
-          "file": "20261210-오픈웨이트-키미-k3-1-프로-사이버.md",
-          "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등"
-        },
-        {
-          "date": "2026-12-10",
-          "file": "20261210-the-cia-is-reportedl.md",
-          "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
-        },
-        {
-          "date": "2026-12-10",
-          "file": "20261210-the-ai-industry-s-er.md",
-          "title": "The AI industry’s era of ‘tremendous self-policing’ is over"
-        },
-        {
-          "url": "https://www.etnews.com/20261210000025",
-          "title": ""
-        },
-        {
-          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-          "title": ""
-        },
-        {
-          "date": "2026-12-10",
-          "file": "20261210-배경훈-잇단-침해사고에-보안-대응-투.md",
-          "title": "배경훈, 잇단 침해사고에 보안 대응 '투트랙' 전략 제시 [현장+]"
-        }
-      ]
-    },
-    {
-      "title": "금융권의 위협 대응과 AI 내재화",
-      "summary_ko": "보안은 경영진 과제가 되고 준법 업무는 AI 도입의 우선 영역이 됐다.",
-      "topics": [
-        "금융회사 AI",
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "url": "https://www.etnews.com/20261210000030",
-          "title": ""
-        },
-        {
-          "url": "https://zdnet.co.kr/view/?no=20261210051324",
-          "title": ""
-        },
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-          "title": ""
-        },
         {
           "date": "2026-12-10",
           "file": "20261210-lseg-invests-in-ai-i.md",
@@ -91,12 +32,78 @@
           "date": "2026-12-10",
           "file": "20261210-branch-appoints-josh.md",
           "title": "Branch appoints Josh Cutler chief AI officer"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-nh투자증권-조직개편-ai-테크부문-.md",
+          "title": "NH투자증권 조직개편…'AI&테크부문'에 AX본부 신설"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-jpmorgan-creates-ai-.md",
+          "title": "JPMorgan creates AI lab to develop foundation models for financial markets"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-미래에셋-금융ai-학술대회-논문-7편.md",
+          "title": "미래에셋, 금융AI 학술대회 논문 7편 채택…\"참여기업 중 최다\""
         }
       ]
     },
     {
-      "title": "기업용 에이전트의 개방과 통제",
-      "summary_ko": "플랫폼은 모델을 가리지 않게 됐고 위험 관리는 소수 고위험 작업에 달렸다.",
+      "title": "AI 사이버 위협의 국가 대응",
+      "summary_ko": "지휘 체계 개편에 정책 자금이 더해졌지만 기업 책임론의 한계도 지적된다.",
+      "topics": [
+        "ai_policy",
+        "llm_models",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-10",
+          "file": "20261210-사이버-보안-차르-조기-출범-국가-사.md",
+          "title": "‘사이버 보안 차르’ 조기 출범 … 국가 사이버안보 체계 다시 짠다"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-오픈웨이트-키미-k3-1-프로-사이버.md",
+          "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-the-cia-is-reportedl.md",
+          "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-the-ai-industry-s-er.md",
+          "title": "The AI industry’s era of ‘tremendous self-policing’ is over"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-배경훈-잇단-침해사고에-보안-대응-투.md",
+          "title": "배경훈, 잇단 침해사고에 보안 대응 '투트랙' 전략 제시 [현장+]"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-디깅노트-사이버-보안-침해사고-책임론.md",
+          "title": "[디깅노트] 사이버 보안 침해사고 책임론이 놓치고 있는 것"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-국민성장펀드-ai-보안-핵심광물-미래.md",
+          "title": "국민성장펀드, AI 보안·핵심광물·미래차 등 6대 분야 지원"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-kpmg-글로벌-ceo-경영-전망-발.md",
+          "title": "KPMG, 글로벌 CEO 경영 전망 발표…\"최대 리스크는 사이버 보안\""
+        }
+      ]
+    },
+    {
+      "title": "에이전트의 개방과 국내 상륙",
+      "summary_ko": "플랫폼은 개방되고 개인용 에이전트는 국내 소비자 접점을 겨냥한다.",
       "topics": [
         "ai_agents",
         "ai_industry",
@@ -127,12 +134,26 @@
           "date": "2026-12-10",
           "file": "20261210-오픈ai-코덱스-로-위험도-9-8점-.md",
           "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-메타-개인-ai-에이전트-뮤즈-한국-.md",
+          "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-관세청에-ai-조사관-뜬다-기업별-탈.md",
+          "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단"
+        },
+        {
+          "url": "https://www.etnews.com/20261210000104",
+          "title": ""
         }
       ]
     },
     {
-      "title": "AI 인프라 수요 논쟁과 증설 제동",
-      "summary_ko": "수요 전제가 의심받는 가운데 증설은 정치와 규제의 벽을 만났다.",
+      "title": "AI 인프라 위험 공시와 공공 수요",
+      "summary_ko": "공급사 위험이 드러나는 한편 정부는 국산 칩의 첫 구매자로 나섰다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -160,20 +181,29 @@
           "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정"
         },
         {
-          "url": "https://www.etnews.com/20261209000303",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-nvidia-just-issued-a.md",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680914",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-공공기관이-국산-ai반도체-퍼스트-펭.md",
+          "title": "공공기관이 국산 AI반도체 '퍼스트 펭귄' 된다…2030년 100곳 도입"
         },
         {
-          "url": "https://www.hankyung.com/article/2026120900751",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-삼성-모덱서스-m-a-심사-막히면-5.md",
+          "title": "[삼성-모덱서스 M&A]⑦ 美 심사 막히면 '5억달러' 문다…규제 리스크 떠안은 계약"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680885",
-          "title": ""
+          "date": "2026-12-10",
+          "file": "20261210-젠슨-황-연봉-1달러로-삭감-2490.md",
+          "title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기"
+        },
+        {
+          "date": "2026-12-10",
+          "file": "20261210-상용화-안-기다린다-kt-통신-인프라.md",
+          "title": "상용화 안 기다린다… KT, 통신 인프라에 AI 입혀 6G 시장 선점"
         }
       ]
     }
