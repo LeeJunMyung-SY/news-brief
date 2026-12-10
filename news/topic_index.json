@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:17:52+00:00",
+  "generated_at": "2026-12-10T07:20:14+00:00",
   "topics": [
     {
       "key": "llm_models",
@@ -12,49 +12,49 @@
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1915,
+      "count": 1920,
       "latest_date": "2026-12-10"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 2010,
+      "count": 2016,
       "latest_date": "2026-12-10"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4481,
+      "count": 4488,
       "latest_date": "2026-12-10"
     },
     {
       "key": "physical_ai_robotics",
       "label": "Physical Ai Robotics",
       "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 640,
+      "count": 642,
       "latest_date": "2026-12-10"
     },
     {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1531,
+      "count": 1534,
       "latest_date": "2026-12-10"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1303,
+      "count": 1308,
       "latest_date": "2026-12-10"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 742,
+      "count": 746,
       "latest_date": "2026-12-10"
     },
     {
@@ -82,7 +82,7 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 112,
+      "count": 113,
       "latest_date": "2026-12-10"
     },
     {
@@ -157,6 +157,21 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+        "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다",
+        "importance": 7,
+        "tags": [
+          "#ai-agents",
+          "#delegation",
+          "#platform-access",
+          "#regulation",
+          "#column"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000156"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-메타-개인-ai-에이전트-뮤즈-한국-.md",
         "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화",
         "importance": 7,
@@ -169,6 +184,51 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218278"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-메타-뮤즈-상륙에-ai-비서-경쟁-본.md",
+        "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
+        "importance": 7,
+        "tags": [
+          "#ai-agents",
+          "#personal-assistant",
+          "#platform-access",
+          "#competition",
+          "#korea-market"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218299"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-애자일소다-에이전틱-ocr-2-1-출.md",
+        "title": "애자일소다, '에이전틱 OCR 2.1' 출시…표 처리 속도 4.8배 개선",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#banking",
+          "#document-ai",
+          "#ocr",
+          "#ai-adoption"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210135216"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+        "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#antitrust",
+          "#ai-agents",
+          "#platform-access",
+          "#meta"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218305"
       },
       {
         "date": "2026-12-10",
@@ -197,6 +257,20 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218265"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-피클-메타-뮤즈-상륙하자-pc버전-출.md",
+        "title": "피클, 메타 '뮤즈' 상륙하자 PC버전 출시…이용자 100만 돌파",
+        "importance": 6,
+        "tags": [
+          "#ai-agents",
+          "#personal-assistant",
+          "#startup",
+          "#user-growth"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000421"
       },
       {
         "date": "2026-12-09",
@@ -48670,6 +48744,21 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+        "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다",
+        "importance": 7,
+        "tags": [
+          "#ai-agents",
+          "#delegation",
+          "#platform-access",
+          "#regulation",
+          "#column"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000156"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-방미통위-ai-윤리원칙-제정-뉴스-시.md",
         "title": "방미통위, 'AI 윤리원칙' 제정…뉴스·시사 사건서 AI 재현 못 쓴다",
         "importance": 7,
@@ -48700,6 +48789,21 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+        "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#antitrust",
+          "#ai-agents",
+          "#platform-access",
+          "#meta"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218305"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-오픈웨이트-키미-k3-1-프로-사이버.md",
         "title": "오픈웨이트 '키미 K3.1 프로', 사이버 공격 능력서 '미소스 5'와 대등",
         "importance": 7,
@@ -48712,6 +48816,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218247"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+        "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대",
+        "importance": 7,
+        "tags": [
+          "#insurance",
+          "#autonomous-driving",
+          "#liability",
+          "#china",
+          "#regulation"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000433"
       },
       {
         "date": "2026-12-10",
@@ -48729,6 +48848,35 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+        "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
+        "importance": 6,
+        "tags": [
+          "#policy-fund",
+          "#investment",
+          "#physical-ai",
+          "#robotics",
+          "#ai-security"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12230967"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-뉴스줌인-국가-사이버안보-새-전략-컨.md",
+        "title": "[뉴스줌인] 국가 사이버안보 새 전략…컨트롤타워 실효성 확보 과제",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#national-strategy",
+          "#governance",
+          "#regulation"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000430"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-디깅노트-사이버-보안-침해사고-책임론.md",
         "title": "[디깅노트] 사이버 보안 침해사고 책임론이 놓치고 있는 것",
         "importance": 6,
@@ -48740,6 +48888,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=680707"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-롯데온도-개인정보-유출-불법-로그인으.md",
+        "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취",
+        "importance": 6,
+        "tags": [
+          "#data-breach",
+          "#privacy",
+          "#security-incident",
+          "#ecommerce"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000423"
       },
       {
         "date": "2026-12-10",
@@ -77849,6 +78011,21 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+        "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다",
+        "importance": 7,
+        "tags": [
+          "#ai-agents",
+          "#delegation",
+          "#platform-access",
+          "#regulation",
+          "#column"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000156"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-마스오토-롯데글로벌로지스-자율주행-트.md",
         "title": "마스오토·롯데글로벌로지스, 자율주행 트레일러 화물운송 시작…하루 800km",
         "importance": 7,
@@ -77876,6 +78053,51 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218278"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-메타-뮤즈-상륙에-ai-비서-경쟁-본.md",
+        "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'",
+        "importance": 7,
+        "tags": [
+          "#ai-agents",
+          "#personal-assistant",
+          "#platform-access",
+          "#competition",
+          "#korea-market"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218299"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+        "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#antitrust",
+          "#ai-agents",
+          "#platform-access",
+          "#meta"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218305"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+        "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속",
+        "importance": 7,
+        "tags": [
+          "#physical-ai",
+          "#robotics",
+          "#on-device-ai",
+          "#partnership",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000175"
       },
       {
         "date": "2026-12-10",
@@ -77949,6 +78171,21 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+        "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
+        "importance": 6,
+        "tags": [
+          "#policy-fund",
+          "#investment",
+          "#physical-ai",
+          "#robotics",
+          "#ai-security"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12230967"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-산업부-찾아가는-m-ax-현장-규제발.md",
         "title": "산업부, '찾아가는 M.AX 현장 규제발굴단' 가동",
         "importance": 6,
@@ -77992,6 +78229,20 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-스포티파이-ai로-음악-산업-급변-속.md",
+        "title": "스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원",
+        "importance": 6,
+        "tags": [
+          "#org-change",
+          "#layoffs",
+          "#generative-ai",
+          "#music-industry"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218292"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-앤트로픽-자체-로봇-개발-정황-하드웨.md",
         "title": "앤트로픽, 자체 로봇 개발 정황…하드웨어 보안 인력 채용",
         "importance": 6,
@@ -78018,6 +78269,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261210091232"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-피클-메타-뮤즈-상륙하자-pc버전-출.md",
+        "title": "피클, 메타 '뮤즈' 상륙하자 PC버전 출시…이용자 100만 돌파",
+        "importance": 6,
+        "tags": [
+          "#ai-agents",
+          "#personal-assistant",
+          "#startup",
+          "#user-growth"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000421"
       },
       {
         "date": "2026-12-09",
@@ -142577,6 +142842,21 @@
     "physical_ai_robotics": [
       {
         "date": "2026-12-10",
+        "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+        "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속",
+        "importance": 7,
+        "tags": [
+          "#physical-ai",
+          "#robotics",
+          "#on-device-ai",
+          "#partnership",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000175"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-sbva-로봇-학습-데이터-전문-메카.md",
         "title": "SBVA, 로봇 학습 데이터 전문 메카 1700억원 시리즈 C 참여",
         "importance": 6,
@@ -142603,6 +142883,21 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261209170453"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+        "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
+        "importance": 6,
+        "tags": [
+          "#policy-fund",
+          "#investment",
+          "#physical-ai",
+          "#robotics",
+          "#ai-security"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12230967"
       },
       {
         "date": "2026-12-10",
@@ -151940,6 +152235,34 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-tsmc-s-november-sale.md",
+        "title": "TSMC’s November sales jump as AI chip demand stays strong",
+        "importance": 6,
+        "tags": [
+          "#tsmc",
+          "#ai-chip",
+          "#foundry",
+          "#demand-signal"
+        ],
+        "source": "CNBC Technology",
+        "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-빅테크-돈으로-ai-투자하는-삼성전기.md",
+        "title": "빅테크 돈으로 AI 투자하는 삼성전기vs 성수기 재고 떠안은 LG이노텍",
+        "importance": 6,
+        "tags": [
+          "#ai-infrastructure",
+          "#substrate",
+          "#capex",
+          "#supply-chain"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680944"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-삼성-모덱서스-m-a-심사-막히면-5.md",
         "title": "[삼성-모덱서스 M&A]⑦ 美 심사 막히면 '5억달러' 문다…규제 리스크 떠안은 계약",
         "importance": 6,
@@ -151980,6 +152303,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261210091232"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-첨단-패키징으로-tsmc-대체-노리는.md",
+        "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄",
+        "importance": 6,
+        "tags": [
+          "#advanced-packaging",
+          "#foundry",
+          "#semiconductor",
+          "#supply-chain"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=680946"
       },
       {
         "date": "2026-12-09",
@@ -173987,6 +174324,51 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-애자일소다-에이전틱-ocr-2-1-출.md",
+        "title": "애자일소다, '에이전틱 OCR 2.1' 출시…표 처리 속도 4.8배 개선",
+        "importance": 7,
+        "tags": [
+          "#finance",
+          "#banking",
+          "#document-ai",
+          "#ocr",
+          "#ai-adoption"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210135216"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+        "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대",
+        "importance": 7,
+        "tags": [
+          "#insurance",
+          "#autonomous-driving",
+          "#liability",
+          "#china",
+          "#regulation"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000433"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-1년-반-만에-240억-돌파-미래에셋.md",
+        "title": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#robo-advisor",
+          "#pension",
+          "#asset-management",
+          "#ai-adoption"
+        ],
+        "source": "한국경제 금융",
+        "url": "https://www.hankyung.com/article/2026120994006"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-branch-appoints-josh.md",
         "title": "Branch appoints Josh Cutler chief AI officer",
         "importance": 6,
@@ -174013,6 +174395,35 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/pressarticle/111919/jack-henry-introduces-ai-assisted-sar-narratives-in-financial-crimes-defender?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-kb금융-손보-부동산신탁-데이타시스템.md",
+        "title": "KB금융, 손보·부동산신탁·데이타시스템 신임 대표 후보 추천",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#org-change",
+          "#executive-appointment",
+          "#ax"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210133802"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-람다256-디지털자산-의심거래-탐지부.md",
+        "title": "람다256, 디지털자산 의심거래 탐지부터 보고까지 '한 번에'",
+        "importance": 6,
+        "tags": [
+          "#finance",
+          "#aml",
+          "#fraud-detection",
+          "#digital-assets",
+          "#compliance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210135750"
       },
       {
         "date": "2026-12-10",
@@ -193039,6 +193450,36 @@
       },
       {
         "date": "2026-12-10",
+        "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+        "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속",
+        "importance": 7,
+        "tags": [
+          "#physical-ai",
+          "#robotics",
+          "#on-device-ai",
+          "#partnership",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000175"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+        "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대",
+        "importance": 7,
+        "tags": [
+          "#insurance",
+          "#autonomous-driving",
+          "#liability",
+          "#china",
+          "#regulation"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261210000433"
+      },
+      {
+        "date": "2026-12-10",
         "file": "20261210-sbva-로봇-학습-데이터-전문-메카.md",
         "title": "SBVA, 로봇 학습 데이터 전문 메카 1700억원 시리즈 C 참여",
         "importance": 6,
@@ -193065,6 +193506,35 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261209170453"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+        "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자",
+        "importance": 6,
+        "tags": [
+          "#policy-fund",
+          "#investment",
+          "#physical-ai",
+          "#robotics",
+          "#ai-security"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12230967"
+      },
+      {
+        "date": "2026-12-10",
+        "file": "20261210-모레-ai-인프라-넘어-국방-피지컬-.md",
+        "title": "모레, AI 인프라 넘어 국방 피지컬 AI로 사업 확장",
+        "importance": 6,
+        "tags": [
+          "#physical-ai",
+          "#defense",
+          "#drone",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261210134231"
       },
       {
         "date": "2026-12-10",
@@ -203876,6 +204346,20 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=680930"
       },
       {
+        "date": "2026-12-10",
+        "file": "20261210-스포티파이-ai로-음악-산업-급변-속.md",
+        "title": "스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원",
+        "importance": 6,
+        "tags": [
+          "#org-change",
+          "#layoffs",
+          "#generative-ai",
+          "#music-industry"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218292"
+      },
+      {
         "date": "2026-12-08",
         "file": "20261208-k뷰티-ai-인재-직접-모신다-개발부.md",
         "title": "K뷰티, AI 인재 직접 모신다…개발부터 글로벌 사업 운영까지 'AI 네이티브' 속도",
@@ -205481,8 +205965,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-10",
-        "title": "금융권 AI 조직과 자체 모델",
-        "summary": "전담 본부와 자체 모델로 금융 AI가 실험에서 상설 사업으로 옮겨간다.",
+        "title": "금융권 AI 조직과 실사용 확대",
+        "summary": "전담 조직과 인사 기준에 이어 자산관리와 후선 업무로 쓰임이 넓어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -205518,6 +206002,31 @@
             "date": "2026-12-10",
             "file": "20261210-미래에셋-금융ai-학술대회-논문-7편.md",
             "title": "미래에셋, 금융AI 학술대회 논문 7편 채택…\"참여기업 중 최다\""
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-1년-반-만에-240억-돌파-미래에셋.md",
+            "title": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-애자일소다-에이전틱-ocr-2-1-출.md",
+            "title": "애자일소다, '에이전틱 OCR 2.1' 출시…표 처리 속도 4.8배 개선"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-kb금융-손보-부동산신탁-데이타시스템.md",
+            "title": "KB금융, 손보·부동산신탁·데이타시스템 신임 대표 후보 추천"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-람다256-디지털자산-의심거래-탐지부.md",
+            "title": "람다256, 디지털자산 의심거래 탐지부터 보고까지 '한 번에'"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+            "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대"
           }
         ]
       },
@@ -212523,8 +213032,8 @@
     "llm_models": [
       {
         "date": "2026-12-10",
-        "title": "금융권 AI 조직과 자체 모델",
-        "summary": "전담 본부와 자체 모델로 금융 AI가 실험에서 상설 사업으로 옮겨간다.",
+        "title": "금융권 AI 조직과 실사용 확대",
+        "summary": "전담 조직과 인사 기준에 이어 자산관리와 후선 업무로 쓰임이 넓어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -212560,13 +213069,38 @@
             "date": "2026-12-10",
             "file": "20261210-미래에셋-금융ai-학술대회-논문-7편.md",
             "title": "미래에셋, 금융AI 학술대회 논문 7편 채택…\"참여기업 중 최다\""
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-1년-반-만에-240억-돌파-미래에셋.md",
+            "title": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-애자일소다-에이전틱-ocr-2-1-출.md",
+            "title": "애자일소다, '에이전틱 OCR 2.1' 출시…표 처리 속도 4.8배 개선"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-kb금융-손보-부동산신탁-데이타시스템.md",
+            "title": "KB금융, 손보·부동산신탁·데이타시스템 신임 대표 후보 추천"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-람다256-디지털자산-의심거래-탐지부.md",
+            "title": "람다256, 디지털자산 의심거래 탐지부터 보고까지 '한 번에'"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+            "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대"
           }
         ]
       },
       {
         "date": "2026-12-10",
         "title": "AI 사이버 위협의 국가 대응",
-        "summary": "지휘 체계 개편에 정책 자금이 더해졌지만 기업 책임론의 한계도 지적된다.",
+        "summary": "전략과 자금은 나왔지만 지휘 체계는 미정이고 대형 유출이 이어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -212607,51 +213141,23 @@
             "date": "2026-12-10",
             "file": "20261210-kpmg-글로벌-ceo-경영-전망-발.md",
             "title": "KPMG, 글로벌 CEO 경영 전망 발표…\"최대 리스크는 사이버 보안\""
-          }
-        ]
-      },
-      {
-        "date": "2026-12-10",
-        "title": "에이전트의 개방과 국내 상륙",
-        "summary": "플랫폼은 개방되고 개인용 에이전트는 국내 소비자 접점을 겨냥한다.",
-        "articles": [
-          {
-            "date": "2026-12-10",
-            "file": "20261210-구글-제미나이-에이전트-출시-클로드-.md",
-            "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-ai-코딩-에이전트-작업-1-에서-전.md",
-            "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생"
+            "file": "20261210-뉴스줌인-국가-사이버안보-새-전략-컨.md",
+            "title": "[뉴스줌인] 국가 사이버안보 새 전략…컨트롤타워 실효성 확보 과제"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-ai-토큰-사용량-1년-새-25배-증.md",
-            "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지"
+            "file": "20261210-롯데온도-개인정보-유출-불법-로그인으.md",
+            "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취"
           },
           {
-            "date": "2026-12-10",
-            "file": "20261210-how-mazda-and-openai.md",
-            "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218293",
+            "title": ""
           },
           {
-            "date": "2026-12-10",
-            "file": "20261210-오픈ai-코덱스-로-위험도-9-8점-.md",
-            "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원"
-          },
-          {
-            "date": "2026-12-10",
-            "file": "20261210-메타-개인-ai-에이전트-뮤즈-한국-.md",
-            "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화"
-          },
-          {
-            "date": "2026-12-10",
-            "file": "20261210-관세청에-ai-조사관-뜬다-기업별-탈.md",
-            "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단"
-          },
-          {
-            "url": "https://www.etnews.com/20261210000104",
+            "url": "https://www.bloter.net/news/articleView.html?idxno=680937",
             "title": ""
           }
         ]
@@ -217316,8 +217822,8 @@
     "ai_industry": [
       {
         "date": "2026-12-10",
-        "title": "금융권 AI 조직과 자체 모델",
-        "summary": "전담 본부와 자체 모델로 금융 AI가 실험에서 상설 사업으로 옮겨간다.",
+        "title": "금융권 AI 조직과 실사용 확대",
+        "summary": "전담 조직과 인사 기준에 이어 자산관리와 후선 업무로 쓰임이 넓어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -217353,13 +217859,38 @@
             "date": "2026-12-10",
             "file": "20261210-미래에셋-금융ai-학술대회-논문-7편.md",
             "title": "미래에셋, 금융AI 학술대회 논문 7편 채택…\"참여기업 중 최다\""
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-1년-반-만에-240억-돌파-미래에셋.md",
+            "title": "1년 반 만에 240억 돌파…미래에셋운용 로보어드바이저로 퇴직연금 굴린다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-애자일소다-에이전틱-ocr-2-1-출.md",
+            "title": "애자일소다, '에이전틱 OCR 2.1' 출시…표 처리 속도 4.8배 개선"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-kb금융-손보-부동산신탁-데이타시스템.md",
+            "title": "KB금융, 손보·부동산신탁·데이타시스템 신임 대표 후보 추천"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-람다256-디지털자산-의심거래-탐지부.md",
+            "title": "람다256, 디지털자산 의심거래 탐지부터 보고까지 '한 번에'"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-테크-차이나-첫-자율주행-전용-보험-.md",
+            "title": "[테크 차이나] 中 첫 '자율주행 전용 보험' 시범 도입…車업계 기술 책임도 시험대"
           }
         ]
       },
       {
         "date": "2026-12-10",
         "title": "AI 사이버 위협의 국가 대응",
-        "summary": "지휘 체계 개편에 정책 자금이 더해졌지만 기업 책임론의 한계도 지적된다.",
+        "summary": "전략과 자금은 나왔지만 지휘 체계는 미정이고 대형 유출이 이어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -217400,13 +217931,31 @@
             "date": "2026-12-10",
             "file": "20261210-kpmg-글로벌-ceo-경영-전망-발.md",
             "title": "KPMG, 글로벌 CEO 경영 전망 발표…\"최대 리스크는 사이버 보안\""
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-뉴스줌인-국가-사이버안보-새-전략-컨.md",
+            "title": "[뉴스줌인] 국가 사이버안보 새 전략…컨트롤타워 실효성 확보 과제"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-롯데온도-개인정보-유출-불법-로그인으.md",
+            "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218293",
+            "title": ""
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=680937",
+            "title": ""
           }
         ]
       },
       {
         "date": "2026-12-10",
-        "title": "에이전트의 개방과 국내 상륙",
-        "summary": "플랫폼은 개방되고 개인용 에이전트는 국내 소비자 접점을 겨냥한다.",
+        "title": "에이전트 상륙과 접근권 갈등",
+        "summary": "연동이 승부처가 되자 접근 허용 범위가 규제와 경쟁법의 문제로 번졌다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -217444,6 +217993,34 @@
             "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단"
           },
           {
+            "date": "2026-12-10",
+            "file": "20261210-메타-뮤즈-상륙에-ai-비서-경쟁-본.md",
+            "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+            "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+            "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-피클-메타-뮤즈-상륙하자-pc버전-출.md",
+            "title": "피클, 메타 '뮤즈' 상륙하자 PC버전 출시…이용자 100만 돌파"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261210143009",
+            "title": ""
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218297",
+            "title": ""
+          },
+          {
             "url": "https://www.etnews.com/20261210000104",
             "title": ""
           }
@@ -217451,8 +218028,8 @@
       },
       {
         "date": "2026-12-10",
-        "title": "AI 인프라 위험 공시와 공공 수요",
-        "summary": "공급사 위험이 드러나는 한편 정부는 국산 칩의 첫 구매자로 나섰다.",
+        "title": "AI 인프라 선점과 정책 자금",
+        "summary": "공급 능력은 대형 고객이 선점하고 정부는 자금과 수요로 국내 기반을 받친다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -217498,6 +218075,35 @@
             "date": "2026-12-10",
             "file": "20261210-상용화-안-기다린다-kt-통신-인프라.md",
             "title": "상용화 안 기다린다… KT, 통신 인프라에 AI 입혀 6G 시장 선점"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-tsmc-s-november-sale.md",
+            "title": "TSMC’s November sales jump as AI chip demand stays strong"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-첨단-패키징으로-tsmc-대체-노리는.md",
+            "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-빅테크-돈으로-ai-투자하는-삼성전기.md",
+            "title": "빅테크 돈으로 AI 투자하는 삼성전기vs 성수기 재고 떠안은 LG이노텍"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+            "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+            "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218295",
+            "title": ""
           }
         ]
       },
@@ -228424,7 +229030,7 @@
       {
         "date": "2026-12-10",
         "title": "AI 사이버 위협의 국가 대응",
-        "summary": "지휘 체계 개편에 정책 자금이 더해졌지만 기업 책임론의 한계도 지적된다.",
+        "summary": "전략과 자금은 나왔지만 지휘 체계는 미정이고 대형 유출이 이어진다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -228465,58 +229071,98 @@
             "date": "2026-12-10",
             "file": "20261210-kpmg-글로벌-ceo-경영-전망-발.md",
             "title": "KPMG, 글로벌 CEO 경영 전망 발표…\"최대 리스크는 사이버 보안\""
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-뉴스줌인-국가-사이버안보-새-전략-컨.md",
+            "title": "[뉴스줌인] 국가 사이버안보 새 전략…컨트롤타워 실효성 확보 과제"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-롯데온도-개인정보-유출-불법-로그인으.md",
+            "title": "롯데온도 개인정보 유출…불법 로그인으로 탈취"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218293",
+            "title": ""
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=680937",
+            "title": ""
           }
         ]
       },
       {
         "date": "2026-12-10",
-        "title": "AI 인프라 위험 공시와 공공 수요",
-        "summary": "공급사 위험이 드러나는 한편 정부는 국산 칩의 첫 구매자로 나섰다.",
+        "title": "에이전트 상륙과 접근권 갈등",
+        "summary": "연동이 승부처가 되자 접근 허용 범위가 규제와 경쟁법의 문제로 번졌다.",
         "articles": [
           {
             "date": "2026-12-10",
-            "file": "20261210-ai-s-jevons-paradox-.md",
-            "title": "AI’s Jevons paradox may be losing steam"
+            "file": "20261210-구글-제미나이-에이전트-출시-클로드-.md",
+            "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-senator-hawley-intro.md",
-            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+            "file": "20261210-ai-코딩-에이전트-작업-1-에서-전.md",
+            "title": "AI 코딩 에이전트, 작업 1%에서 전체 오류 비용의 20% 발생"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-broadcom-beats-on-ea.md",
-            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+            "file": "20261210-ai-토큰-사용량-1년-새-25배-증.md",
+            "title": "AI 토큰 사용량 1년 새 25배 증가...에이전트가 79% 차지"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-eu-클라우드에도-빅테크-규제-첫-적.md",
-            "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정"
+            "file": "20261210-how-mazda-and-openai.md",
+            "title": "How Mazda and OpenAI are rethinking automotive design with Astra"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-nvidia-just-issued-a.md",
-            "title": "Nvidia just issued a slew of new warnings about problems with its business"
+            "file": "20261210-오픈ai-코덱스-로-위험도-9-8점-.md",
+            "title": "오픈AI, '코덱스'로 위험도 9.8점 보안 취약점 발견·대응 지원"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-공공기관이-국산-ai반도체-퍼스트-펭.md",
-            "title": "공공기관이 국산 AI반도체 '퍼스트 펭귄' 된다…2030년 100곳 도입"
+            "file": "20261210-메타-개인-ai-에이전트-뮤즈-한국-.md",
+            "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-삼성-모덱서스-m-a-심사-막히면-5.md",
-            "title": "[삼성-모덱서스 M&A]⑦ 美 심사 막히면 '5억달러' 문다…규제 리스크 떠안은 계약"
+            "file": "20261210-관세청에-ai-조사관-뜬다-기업별-탈.md",
+            "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-젠슨-황-연봉-1달러로-삭감-2490.md",
-            "title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기"
+            "file": "20261210-메타-뮤즈-상륙에-ai-비서-경쟁-본.md",
+            "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'"
           },
           {
             "date": "2026-12-10",
-            "file": "20261210-상용화-안-기다린다-kt-통신-인프라.md",
-            "title": "상용화 안 기다린다… KT, 통신 인프라에 AI 입혀 6G 시장 선점"
+            "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+            "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+            "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-피클-메타-뮤즈-상륙하자-pc버전-출.md",
+            "title": "피클, 메타 '뮤즈' 상륙하자 PC버전 출시…이용자 100만 돌파"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261210143009",
+            "title": ""
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218297",
+            "title": ""
+          },
+          {
+            "url": "https://www.etnews.com/20261210000104",
+            "title": ""
           }
         ]
       },
@@ -236825,8 +237471,8 @@
     "ai_agents": [
       {
         "date": "2026-12-10",
-        "title": "에이전트의 개방과 국내 상륙",
-        "summary": "플랫폼은 개방되고 개인용 에이전트는 국내 소비자 접점을 겨냥한다.",
+        "title": "에이전트 상륙과 접근권 갈등",
+        "summary": "연동이 승부처가 되자 접근 허용 범위가 규제와 경쟁법의 문제로 번졌다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -236862,6 +237508,34 @@
             "date": "2026-12-10",
             "file": "20261210-관세청에-ai-조사관-뜬다-기업별-탈.md",
             "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-메타-뮤즈-상륙에-ai-비서-경쟁-본.md",
+            "title": "메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-영국-메타-반독점-조사-착수-뮤즈-에.md",
+            "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-김장현의-테크와-사람-115-ai-에.md",
+            "title": "[김장현의 테크와 사람] 〈115〉AI 에이전트 시대, 위임의 규칙이 필요하다"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-피클-메타-뮤즈-상륙하자-pc버전-출.md",
+            "title": "피클, 메타 '뮤즈' 상륙하자 PC버전 출시…이용자 100만 돌파"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261210143009",
+            "title": ""
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218297",
+            "title": ""
           },
           {
             "url": "https://www.etnews.com/20261210000104",
@@ -244527,8 +245201,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-10",
-        "title": "AI 인프라 위험 공시와 공공 수요",
-        "summary": "공급사 위험이 드러나는 한편 정부는 국산 칩의 첫 구매자로 나섰다.",
+        "title": "AI 인프라 선점과 정책 자금",
+        "summary": "공급 능력은 대형 고객이 선점하고 정부는 자금과 수요로 국내 기반을 받친다.",
         "articles": [
           {
             "date": "2026-12-10",
@@ -244574,6 +245248,35 @@
             "date": "2026-12-10",
             "file": "20261210-상용화-안-기다린다-kt-통신-인프라.md",
             "title": "상용화 안 기다린다… KT, 통신 인프라에 AI 입혀 6G 시장 선점"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-tsmc-s-november-sale.md",
+            "title": "TSMC’s November sales jump as AI chip demand stays strong"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-첨단-패키징으로-tsmc-대체-노리는.md",
+            "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-빅테크-돈으로-ai-투자하는-삼성전기.md",
+            "title": "빅테크 돈으로 AI 투자하는 삼성전기vs 성수기 재고 떠안은 LG이노텍"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+            "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+            "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218295",
+            "title": ""
           }
         ]
       },
@@ -250744,6 +251447,87 @@
       }
     ],
     "physical_ai": [
+      {
+        "date": "2026-12-10",
+        "title": "AI 인프라 선점과 정책 자금",
+        "summary": "공급 능력은 대형 고객이 선점하고 정부는 자금과 수요로 국내 기반을 받친다.",
+        "articles": [
+          {
+            "date": "2026-12-10",
+            "file": "20261210-ai-s-jevons-paradox-.md",
+            "title": "AI’s Jevons paradox may be losing steam"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-senator-hawley-intro.md",
+            "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-broadcom-beats-on-ea.md",
+            "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-eu-클라우드에도-빅테크-규제-첫-적.md",
+            "title": "EU, 클라우드에도 빅테크 규제 첫 적용...MS·아마존 '게이트키퍼' 지정"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-nvidia-just-issued-a.md",
+            "title": "Nvidia just issued a slew of new warnings about problems with its business"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-공공기관이-국산-ai반도체-퍼스트-펭.md",
+            "title": "공공기관이 국산 AI반도체 '퍼스트 펭귄' 된다…2030년 100곳 도입"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-삼성-모덱서스-m-a-심사-막히면-5.md",
+            "title": "[삼성-모덱서스 M&A]⑦ 美 심사 막히면 '5억달러' 문다…규제 리스크 떠안은 계약"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-젠슨-황-연봉-1달러로-삭감-2490.md",
+            "title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-상용화-안-기다린다-kt-통신-인프라.md",
+            "title": "상용화 안 기다린다… KT, 통신 인프라에 AI 입혀 6G 시장 선점"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-tsmc-s-november-sale.md",
+            "title": "TSMC’s November sales jump as AI chip demand stays strong"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-첨단-패키징으로-tsmc-대체-노리는.md",
+            "title": "첨단 패키징으로 'TSMC 대체' 노리는 인텔…삼성 파운드리에 유탄"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-빅테크-돈으로-ai-투자하는-삼성전기.md",
+            "title": "빅테크 돈으로 AI 투자하는 삼성전기vs 성수기 재고 떠안은 LG이노텍"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-국민성장펀드-내년-40조원으로-확대-.md",
+            "title": "국민성장펀드 내년 40조원으로 확대…피지컬AI·로봇 집중 투자"
+          },
+          {
+            "date": "2026-12-10",
+            "file": "20261210-퀄컴-피지컬-ai에-날개를-단다-로보.md",
+            "title": "퀄컴, 피지컬 AI에 날개를 단다…로보틱스 생태계 구축 가속"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218295",
+            "title": ""
+          }
+        ]
+      },
       {
         "date": "2026-12-09",
         "title": "피지컬 AI 실증과 사업 영토 확장",
