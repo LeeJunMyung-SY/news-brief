@@ -1,12 +1,12 @@
 {
   "week": "2026-W50",
-  "updated_at": "2026-12-11T08:18:10.415496+09:00",
-  "run_id": "run_20261211_081810",
-  "summary_ko": "AI 통제와 보안, 접근권 규율이 굳어지는 가운데 인프라 투자에 제동이 걸렸다.",
+  "updated_at": "2026-12-11T12:16:43.386292+09:00",
+  "run_id": "run_20261211_121643",
+  "summary_ko": "AI 통제와 보안 규율이 굳어지는 가운데 인프라 투자 불안이 증시로 번졌다.",
   "issues": [
     {
       "title": "프런티어 AI 능력의 통제와 입법화",
-      "body_ko": "능력 통제가 입법과 안보 체계로 넘어갔지만 연구 제한 반발과 공개 모델이 한계를 드러낸다.",
+      "body_ko": "능력 통제가 입법과 국제 기준 경쟁으로 넘어갔지만 연구 제한 반발과 공개 모델이 한계를 드러낸다.",
       "topics": [
         "ai_policy",
         "llm_models"
@@ -66,12 +66,17 @@
           "date": "2026-12-11",
           "file": "20261211-uk-court-rules-an-ai.md",
           "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-ai-안전-규범도-주도권-경쟁-영국-.md",
+          "title": "AI 안전 규범도 주도권 경쟁…영국, 국제 기준 마련 시동"
         }
       ]
     },
     {
       "title": "AI 사이버 위협과 금융권 암호 전환",
-      "body_ko": "침해가 대기업과 보험사로 번지고 암호 전환은 디지털자산 사업자까지 넓어졌다.",
+      "body_ko": "침해가 대기업과 보험사로 번지고 암호 전환은 기한을 둔 실행 계획 단계로 넘어갔다.",
       "topics": [
         "금융회사 AI",
         "ai_policy",
@@ -132,12 +137,22 @@
           "date": "2026-12-11",
           "file": "20261211-양자컴퓨터가-노리는-출금-서명-업비트.md",
           "title": "양자컴퓨터가 노리는 ‘출금 서명’…업비트·빗썸·코인원 대비책은"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-코인베이스-양자컴퓨터-위협-선제-대응.md",
+          "title": "코인베이스, 양자컴퓨터 위협 선제 대응…내년 1월까지 비트코인 지갑 전환"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-휴네시온-한국부동산원-n2sf-구축-.md",
+          "title": "휴네시온, 한국부동산원 N2SF 구축…공공·금융시장 공략"
         }
       ]
     },
     {
       "title": "금융 AI의 조직화와 에이전트 접근 규율",
-      "body_ko": "금융권이 AI 책임자를 임원급으로 세우는 동안 에이전트 권한 관리가 표준과 규제 의제로 올랐다.",
+      "body_ko": "금융권이 AI 책임자를 세우고 특화 AI에 자본이 몰리는 동안 에이전트 권한 관리가 표준 의제로 올랐다.",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -205,13 +220,24 @@
           "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
-          "title": ""
+          "date": "2026-12-11",
+          "file": "20261211-rogo-raises-400m-for.md",
+          "title": "Rogo raises $400m for financial services AI OS"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-월-40달러에-ai-직원-12명-한컴.md",
+          "title": "월 40달러에 AI 직원 12명…한컴, '노마디안' 들고 美 시장 공략"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-엔텔스-팜스코에-ai-에이전트-구축-.md",
+          "title": "엔텔스, 팜스코에 'AI 에이전트' 구축…“제조 AX 사업 확대”"
         }
       ]
     },
     {
-      "title": "AI 인프라의 수익성 리스크와 재편",
+      "title": "AI 인프라의 수익성 리스크와 증시 충격",
       "body_ko": "수요 전제에 대한 의문이 건설 중단과 증시 급락으로 현실화돼 증설의 자금 조달이 변수가 됐다.",
       "topics": [
         "ai_compute_energy",
@@ -280,7 +306,12 @@
           "title": "Chip export control bills in peril as House fails to advance defense authorization measure"
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680958",
+          "date": "2026-12-11",
+          "file": "20261211-속보-ai-자금난-공포에-코스피-4-.md",
+          "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681071",
           "title": ""
         }
       ]
@@ -289,7 +320,6 @@
       "title": "고용 재편과 생산성의 간극",
       "body_ko": "감원과 도입은 빨라지는데 성과는 조직 재설계에 달려 있고 인사 자동화에는 규제가 붙기 시작했다.",
       "topics": [
-        "ai_workforce_training",
         "ai_industry",
         "ai_policy"
       ],
@@ -333,6 +363,11 @@
           "date": "2026-12-11",
           "file": "20261211-수십억-들여-ai-도입해도-성과가-제.md",
           "title": "수십억 들여 AI 도입해도 성과가 제자리인 이유와 해법"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-중기중앙회-중소기업-ai-전환-활성화.md",
+          "title": "중기중앙회, 중소기업 AI 전환 활성화 정책과제 15건 제안"
         }
       ]
     }

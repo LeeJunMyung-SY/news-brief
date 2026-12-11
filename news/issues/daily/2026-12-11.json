@@ -1,12 +1,12 @@
 {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11T08:18:10.415496+09:00",
-  "run_id": "run_20261211_081810",
-  "summary_ko": "인프라 투자에 제동이 걸리고 에이전트는 권한 표준을 갖추기 시작했다.",
+  "updated_at": "2026-12-11T12:16:43.386292+09:00",
+  "run_id": "run_20261211_121643",
+  "summary_ko": "인프라 자금 불안이 증시로 번진 가운데 에이전트와 금융 AI는 사업화가 이어졌다.",
   "issues": [
     {
-      "title": "AI 인프라 투자 제동",
-      "summary_ko": "공급사 자금과 낮은 금리에 기댄 증설 구조가 한계를 드러냈다.",
+      "title": "AI 인프라 투자 제동과 증시 충격",
+      "summary_ko": "증설 자금 불안이 건설 현장에서 금융시장으로 번졌다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -39,14 +39,19 @@
           "title": "오픈AI \"챗GPT 일반 질문에 TV 15초 분량 전력...평균은 2분\""
         },
         {
-          "url": "https://www.bloter.net/news/articleView.html?idxno=680958",
+          "date": "2026-12-11",
+          "file": "20261211-속보-ai-자금난-공포에-코스피-4-.md",
+          "title": "[속보] 美 AI 자금난 공포에 코스피 4%대 급락…삼전 4%·하이닉스 6% ‘뚝’"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681071",
           "title": ""
         }
       ]
     },
     {
-      "title": "에이전트 확산과 권한 표준",
-      "summary_ko": "대행 범위가 넓어지며 신원과 권한 관리가 도입 조건이 됐다.",
+      "title": "에이전트 사업화와 권한 표준",
+      "summary_ko": "상품 형태와 적용 현장이 넓어지며 권한 관리가 도입 조건이 됐다.",
       "topics": [
         "ai_agents",
         "ai_industry",
@@ -74,25 +79,28 @@
           "title": "Instinct brings its AI agent to Google Messages with RCS support"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
-          "title": ""
-        },
-        {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218312",
-          "title": ""
-        },
-        {
           "date": "2026-12-11",
           "file": "20261211-코딩-에이전트-성공률-비슷한데-비용은.md",
           "title": "코딩 에이전트, 성공률 비슷한데 비용은 5.1배…실행 도구 효율 따져야"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-월-40달러에-ai-직원-12명-한컴.md",
+          "title": "월 40달러에 AI 직원 12명…한컴, '노마디안' 들고 美 시장 공략"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-엔텔스-팜스코에-ai-에이전트-구축-.md",
+          "title": "엔텔스, 팜스코에 'AI 에이전트' 구축…“제조 AX 사업 확대”"
         }
       ]
     },
     {
-      "title": "금융권 AI 책임자와 보안 점검",
-      "summary_ko": "AI 추진은 임원급으로 올라가고 침해 대응이 함께 과제가 됐다.",
+      "title": "금융 특화 AI 투자와 보안 전환",
+      "summary_ko": "금융 AI에 자본과 책임자가 붙는 동안 보안 전환이 과제로 남았다.",
       "topics": [
         "금융회사 AI",
+        "ai_industry",
         "ai_policy"
       ],
       "articles": [
@@ -115,15 +123,29 @@
           "date": "2026-12-11",
           "file": "20261211-양자컴퓨터가-노리는-출금-서명-업비트.md",
           "title": "양자컴퓨터가 노리는 ‘출금 서명’…업비트·빗썸·코인원 대비책은"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-rogo-raises-400m-for.md",
+          "title": "Rogo raises $400m for financial services AI OS"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-코인베이스-양자컴퓨터-위협-선제-대응.md",
+          "title": "코인베이스, 양자컴퓨터 위협 선제 대응…내년 1월까지 비트코인 지갑 전환"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-휴네시온-한국부동산원-n2sf-구축-.md",
+          "title": "휴네시온, 한국부동산원 N2SF 구축…공공·금융시장 공략"
         }
       ]
     },
     {
-      "title": "권리 보호로 넓어지는 AI 규율",
-      "summary_ko": "규율의 초점이 노동과 이용자 권리, 저작권으로 넓어지고 있다.",
+      "title": "국제 규범과 권리 보호로 넓어지는 규율",
+      "summary_ko": "규율이 국제 기준 선점과 노동·이용자 권리로 넓어지고 있다.",
       "topics": [
         "ai_policy",
-        "ai_workforce_training",
         "llm_models"
       ],
       "articles": [
@@ -143,10 +165,6 @@
           "title": "암호학자들, 클로드 암호 해독 제한에 반발…“정당한 연구도 차단”"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261210180534",
-          "title": ""
-        },
-        {
           "date": "2026-12-11",
           "file": "20261211-ai-열풍에도-싸늘한-여론-52-인류.md",
           "title": "AI 열풍에도 싸늘한 美 여론…52% \"인류에 해롭다\""
@@ -155,6 +173,11 @@
           "date": "2026-12-11",
           "file": "20261211-과기정통부-lg-계열사-대상-침해사고.md",
           "title": "과기정통부, LG 계열사 대상 침해사고 조사 착수"
+        },
+        {
+          "date": "2026-12-11",
+          "file": "20261211-ai-안전-규범도-주도권-경쟁-영국-.md",
+          "title": "AI 안전 규범도 주도권 경쟁…영국, 국제 기준 마련 시동"
         }
       ]
     }
