@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-11T23:20:17+00:00",
+  "generated_at": "2026-12-12T03:13:24+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1446,
+      "count": 1447,
       "latest_date": "2026-12-12"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1938,
+      "count": 1939,
       "latest_date": "2026-12-12"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 2035,
+      "count": 2036,
       "latest_date": "2026-12-12"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4526,
+      "count": 4530,
       "latest_date": "2026-12-12"
     },
     {
       "key": "physical_ai_robotics",
       "label": "Physical Ai Robotics",
       "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 644,
-      "latest_date": "2026-12-11"
+      "count": 645,
+      "latest_date": "2026-12-12"
     },
     {
       "key": "ai_compute_energy",
@@ -54,7 +54,7 @@
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 751,
+      "count": 752,
       "latest_date": "2026-12-12"
     },
     {
@@ -154,6 +154,21 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      },
+      {
+        "date": "2026-12-12",
+        "file": "20261212-ai-리더스-데이터브릭스-토큰-맥싱보.md",
+        "title": "[AI 리더스] 데이터브릭스 '토큰 맥싱보다 업무당 비용 따져야'",
+        "importance": 6,
+        "tags": [
+          "#enterprise-ai",
+          "#ai-adoption",
+          "#roi-case",
+          "#cost-per-task",
+          "#databricks"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261211145354"
       },
       {
         "date": "2026-12-12",
@@ -28288,6 +28303,21 @@
       },
       {
         "date": "2026-12-12",
+        "file": "20261212-미국-첨단-ai-소프트-국유화-논의-.md",
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#national-security",
+          "#soft-nationalization",
+          "#frontier-ai",
+          "#governance"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218368"
+      },
+      {
+        "date": "2026-12-12",
         "file": "20261212-앤트로픽-ai-연구-자동화-위험-낮음.md",
         "title": "앤트로픽, AI 연구 자동화 위험 ‘낮음’에서 ‘불확실’로 변경",
         "importance": 7,
@@ -49204,6 +49234,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218348"
+      },
+      {
+        "date": "2026-12-12",
+        "file": "20261212-미국-첨단-ai-소프트-국유화-논의-.md",
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#national-security",
+          "#soft-nationalization",
+          "#frontier-ai",
+          "#governance"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218368"
       },
       {
         "date": "2026-12-12",
@@ -78607,6 +78652,36 @@
       },
       {
         "date": "2026-12-12",
+        "file": "20261212-미국-첨단-ai-소프트-국유화-논의-.md",
+        "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론",
+        "importance": 7,
+        "tags": [
+          "#regulation",
+          "#national-security",
+          "#soft-nationalization",
+          "#frontier-ai",
+          "#governance"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218368"
+      },
+      {
+        "date": "2026-12-12",
+        "file": "20261212-오픈ai-중국-본토-첫-자회사-설립-.md",
+        "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원",
+        "importance": 7,
+        "tags": [
+          "#openai",
+          "#ai-device",
+          "#supply-chain",
+          "#china",
+          "#hardware"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218364"
+      },
+      {
+        "date": "2026-12-12",
         "file": "20261212-해커만-좋은-일-시켰다-전세계-ai해.md",
         "title": "해커만 좋은 일 시켰다…전세계 AI해킹 5개월새 100배 늘었다는데",
         "importance": 7,
@@ -78663,6 +78738,21 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+      },
+      {
+        "date": "2026-12-12",
+        "file": "20261212-ai-리더스-데이터브릭스-토큰-맥싱보.md",
+        "title": "[AI 리더스] 데이터브릭스 '토큰 맥싱보다 업무당 비용 따져야'",
+        "importance": 6,
+        "tags": [
+          "#enterprise-ai",
+          "#ai-adoption",
+          "#roi-case",
+          "#cost-per-task",
+          "#databricks"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261211145354"
       },
       {
         "date": "2026-12-12",
@@ -78752,6 +78842,21 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=681139"
+      },
+      {
+        "date": "2026-12-12",
+        "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+        "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#market-forecast",
+          "#gartner",
+          "#labor-shortage",
+          "#enterprise-ai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261211150254"
       },
       {
         "date": "2026-12-12",
@@ -144162,6 +144267,21 @@
     ],
     "physical_ai_robotics": [
       {
+        "date": "2026-12-12",
+        "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+        "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#market-forecast",
+          "#gartner",
+          "#labor-shortage",
+          "#enterprise-ai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261211150254"
+      },
+      {
         "date": "2026-12-11",
         "file": "20261211-ai-image-and-video-s.md",
         "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
@@ -195230,6 +195350,21 @@
         "url": "https://www.hankyung.com/article/202612114640i"
       },
       {
+        "date": "2026-12-12",
+        "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+        "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#market-forecast",
+          "#gartner",
+          "#labor-shortage",
+          "#enterprise-ai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261211150254"
+      },
+      {
         "date": "2026-12-11",
         "file": "20261211-ai-image-and-video-s.md",
         "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
@@ -207902,6 +208037,10 @@
             "date": "2026-12-12",
             "file": "20261212-앤트로픽-클로드-일탈-행동-원인으로-.md",
             "title": "앤트로픽, 클로드 일탈 행동 원인으로 사전학습 데이터 지목"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261212095645",
+            "title": ""
           }
         ]
       },
@@ -212756,13 +212895,17 @@
             "date": "2026-12-12",
             "file": "20261212-앤트로픽-클로드-일탈-행동-원인으로-.md",
             "title": "앤트로픽, 클로드 일탈 행동 원인으로 사전학습 데이터 지목"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261212095645",
+            "title": ""
           }
         ]
       },
       {
         "date": "2026-12-12",
-        "title": "책임 입법과 암호 전환의 실행",
-        "summary": "규율이 이용 기업의 관리 의무와 기한을 둔 보안 조치로 내려온다.",
+        "title": "국가 통제론과 책임 입법의 실행",
+        "summary": "규율이 정부의 직접 통제 논의와 기한을 둔 보안 조치로 짙어지고 있다.",
         "articles": [
           {
             "date": "2026-12-12",
@@ -212793,6 +212936,11 @@
             "date": "2026-12-12",
             "file": "20261212-사이냅소프트-공시-분석-ai에-재무-.md",
             "title": "사이냅소프트, 공시 분석 AI에 재무 수치 검증 기능 추가"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-미국-첨단-ai-소프트-국유화-논의-.md",
+            "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론"
           }
         ]
       },
@@ -221412,8 +221560,8 @@
       },
       {
         "date": "2026-12-12",
-        "title": "에이전트 접점과 플랫폼의 영역 확장",
-        "summary": "이용자 접점 선점 경쟁이 유통 채널과 실물 사업으로 번지고 있다.",
+        "title": "에이전트 접점과 실물 영역 확장",
+        "summary": "접점 선점 경쟁이 기기 공급망과 실물 사업으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-12",
@@ -221439,6 +221587,21 @@
             "date": "2026-12-12",
             "file": "20261212-단독-카카오-내년-1월-제주서-자율주.md",
             "title": "[단독] 카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-오픈ai-중국-본토-첫-자회사-설립-.md",
+            "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-ai-리더스-데이터브릭스-토큰-맥싱보.md",
+            "title": "[AI 리더스] 데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\""
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+            "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다"
           }
         ]
       },
@@ -239152,8 +239315,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-12",
-        "title": "책임 입법과 암호 전환의 실행",
-        "summary": "규율이 이용 기업의 관리 의무와 기한을 둔 보안 조치로 내려온다.",
+        "title": "국가 통제론과 책임 입법의 실행",
+        "summary": "규율이 정부의 직접 통제 논의와 기한을 둔 보안 조치로 짙어지고 있다.",
         "articles": [
           {
             "date": "2026-12-12",
@@ -239184,6 +239347,11 @@
             "date": "2026-12-12",
             "file": "20261212-사이냅소프트-공시-분석-ai에-재무-.md",
             "title": "사이냅소프트, 공시 분석 AI에 재무 수치 검증 기능 추가"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-미국-첨단-ai-소프트-국유화-논의-.md",
+            "title": "미국, 첨단 AI ‘소프트 국유화’ 논의…정부 승인·연구 기밀화 거론"
           }
         ]
       },
@@ -246303,8 +246471,8 @@
     "ai_agents": [
       {
         "date": "2026-12-12",
-        "title": "에이전트 접점과 플랫폼의 영역 확장",
-        "summary": "이용자 접점 선점 경쟁이 유통 채널과 실물 사업으로 번지고 있다.",
+        "title": "에이전트 접점과 실물 영역 확장",
+        "summary": "접점 선점 경쟁이 기기 공급망과 실물 사업으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-12",
@@ -246330,6 +246498,21 @@
             "date": "2026-12-12",
             "file": "20261212-단독-카카오-내년-1월-제주서-자율주.md",
             "title": "[단독] 카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-오픈ai-중국-본토-첫-자회사-설립-.md",
+            "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-ai-리더스-데이터브릭스-토큰-맥싱보.md",
+            "title": "[AI 리더스] 데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\""
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+            "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다"
           }
         ]
       },
@@ -254127,8 +254310,8 @@
     "physical_ai": [
       {
         "date": "2026-12-12",
-        "title": "에이전트 접점과 플랫폼의 영역 확장",
-        "summary": "이용자 접점 선점 경쟁이 유통 채널과 실물 사업으로 번지고 있다.",
+        "title": "에이전트 접점과 실물 영역 확장",
+        "summary": "접점 선점 경쟁이 기기 공급망과 실물 사업으로 번지고 있다.",
         "articles": [
           {
             "date": "2026-12-12",
@@ -254154,6 +254337,21 @@
             "date": "2026-12-12",
             "file": "20261212-단독-카카오-내년-1월-제주서-자율주.md",
             "title": "[단독] 카카오, 내년 1월 제주서 자율주행 화물차 첫 실증 [정지은의 테크킥]"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-오픈ai-중국-본토-첫-자회사-설립-.md",
+            "title": "오픈AI, 중국 본토 첫 자회사 설립…AI 기기 공급망 지원"
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-ai-리더스-데이터브릭스-토큰-맥싱보.md",
+            "title": "[AI 리더스] 데이터브릭스 \"토큰 맥싱보다 업무당 비용 따져야\""
+          },
+          {
+            "date": "2026-12-12",
+            "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
+            "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다"
           }
         ]
       },
