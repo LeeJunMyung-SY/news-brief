@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:14:24+00:00",
+  "generated_at": "2026-12-13T07:13:36+00:00",
   "topics": [
     {
       "key": "llm_models",
@@ -12,49 +12,49 @@
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1946,
+      "count": 1948,
       "latest_date": "2026-12-13"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 2048,
+      "count": 2049,
       "latest_date": "2026-12-13"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4548,
+      "count": 4553,
       "latest_date": "2026-12-13"
     },
     {
       "key": "physical_ai_robotics",
       "label": "Physical Ai Robotics",
       "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 646,
+      "count": 647,
       "latest_date": "2026-12-13"
     },
     {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1558,
+      "count": 1560,
       "latest_date": "2026-12-13"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1324,
+      "count": 1326,
       "latest_date": "2026-12-13"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 754,
+      "count": 755,
       "latest_date": "2026-12-13"
     },
     {
@@ -154,6 +154,36 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218376"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-사회보장정보원-이음ai-로-복지시스템.md",
+        "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#roi-case",
+          "#public-sector",
+          "#coding",
+          "#in-house-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000257"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-장애-찾던-ai-이젠-직접-복구-네트.md",
+        "title": "장애 찾던 AI, 이젠 직접 복구…네트워크 자율운영 확산",
+        "importance": 7,
+        "tags": [
+          "#agent-framework",
+          "#enterprise-ai",
+          "#network-automation",
+          "#it-operations",
+          "#ai-adoption"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000260"
       },
       {
         "date": "2026-12-13",
@@ -49415,6 +49445,21 @@
     "ai_policy": [
       {
         "date": "2026-12-13",
+        "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+        "title": "英 '소수 빅테크 AI쏠림, 시스템 리스크 초래' 경고",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#regulation",
+          "#systemic-risk",
+          "#concentration-risk",
+          "#third-party-risk"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261213101641"
+      },
+      {
+        "date": "2026-12-13",
         "file": "20261213-자산관리-명가-삼성증권-계좌-비밀번호.md",
         "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
         "importance": 8,
@@ -79054,6 +79099,22 @@
       },
       {
         "date": "2026-12-13",
+        "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+        "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#finance",
+          "#data-center",
+          "#ai-infrastructure",
+          "#power-cooling",
+          "#ai-adoption"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000186"
+      },
+      {
+        "date": "2026-12-13",
         "file": "20261213-텍사스-데이터센터-투자-계획-4조달러.md",
         "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
         "importance": 8,
@@ -79096,6 +79157,21 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261211172924"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-cu-점포-운영부터-품질관리까지-현장.md",
+        "title": "CU, 점포 운영부터 품질관리까지…현장형 AX 확산",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#retail",
+          "#ocr",
+          "#process-automation",
+          "#enterprise-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000199"
       },
       {
         "date": "2026-12-13",
@@ -79144,6 +79220,36 @@
       },
       {
         "date": "2026-12-13",
+        "file": "20261213-사회보장정보원-이음ai-로-복지시스템.md",
+        "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다",
+        "importance": 7,
+        "tags": [
+          "#ai-adoption",
+          "#roi-case",
+          "#public-sector",
+          "#coding",
+          "#in-house-ai"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000257"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-삼성전자-ai-반도체-설계기업-리벨리.md",
+        "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#ai-chip",
+          "#npu",
+          "#semiconductor",
+          "#partnership"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261213000096"
+      },
+      {
+        "date": "2026-12-13",
         "file": "20261213-앤트로픽-상장-한-달-만에-나스닥10.md",
         "title": "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외",
         "importance": 7,
@@ -79171,6 +79277,21 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261211000377"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-장애-찾던-ai-이젠-직접-복구-네트.md",
+        "title": "장애 찾던 AI, 이젠 직접 복구…네트워크 자율운영 확산",
+        "importance": 7,
+        "tags": [
+          "#agent-framework",
+          "#enterprise-ai",
+          "#network-automation",
+          "#it-operations",
+          "#ai-adoption"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000260"
       },
       {
         "date": "2026-12-13",
@@ -144968,6 +145089,21 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=681119"
       },
       {
+        "date": "2026-12-13",
+        "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+        "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로",
+        "importance": 6,
+        "tags": [
+          "#physical-ai",
+          "#robotics",
+          "#actuator",
+          "#platform-business",
+          "#monetization"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000244"
+      },
+      {
         "date": "2026-12-12",
         "file": "20261212-일손-부족이-키운-기업용-로봇-시장-.md",
         "title": "일손 부족이 키운 기업용 로봇 시장…내년 71조원 규모로 큰다",
@@ -154318,6 +154454,22 @@
       },
       {
         "date": "2026-12-13",
+        "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+        "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#finance",
+          "#data-center",
+          "#ai-infrastructure",
+          "#power-cooling",
+          "#ai-adoption"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000186"
+      },
+      {
+        "date": "2026-12-13",
         "file": "20261213-텍사스-데이터센터-투자-계획-4조달러.md",
         "title": "텍사스 데이터센터 투자 계획 4조달러…사업 3건 중 2건은 고객도 없어",
         "importance": 8,
@@ -154330,6 +154482,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218378"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-삼성전자-ai-반도체-설계기업-리벨리.md",
+        "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#ai-chip",
+          "#npu",
+          "#semiconductor",
+          "#partnership"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261213000096"
       },
       {
         "date": "2026-12-13",
@@ -176778,6 +176945,37 @@
     "금융회사 AI": [
       {
         "date": "2026-12-13",
+        "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+        "title": "英 '소수 빅테크 AI쏠림, 시스템 리스크 초래' 경고",
+        "importance": 8,
+        "tags": [
+          "#finance",
+          "#regulation",
+          "#systemic-risk",
+          "#concentration-risk",
+          "#third-party-risk"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261213101641"
+      },
+      {
+        "date": "2026-12-13",
+        "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+        "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다",
+        "importance": 8,
+        "tags": [
+          "#banking",
+          "#finance",
+          "#data-center",
+          "#ai-infrastructure",
+          "#power-cooling",
+          "#ai-adoption"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000186"
+      },
+      {
+        "date": "2026-12-13",
         "file": "20261213-자산관리-명가-삼성증권-계좌-비밀번호.md",
         "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들",
         "importance": 8,
@@ -196231,6 +196429,21 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=681119"
       },
       {
+        "date": "2026-12-13",
+        "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+        "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로",
+        "importance": 6,
+        "tags": [
+          "#physical-ai",
+          "#robotics",
+          "#actuator",
+          "#platform-business",
+          "#monetization"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261211000244"
+      },
+      {
         "date": "2026-12-12",
         "file": "20261212-검색-시대는-갔다-이해진이-꺼낸-물류.md",
         "title": "검색 시대는 갔다…이해진이 꺼낸 '물류·AI팩토리' 카드",
@@ -208927,7 +209140,7 @@
       {
         "date": "2026-12-13",
         "title": "AI 수요 검증과 자본시장의 재평가",
-        "summary": "수익 근거를 묻는 압박이 상장 일정과 증시 목표치로 옮겨붙었다.",
+        "summary": "수익 근거를 묻는 압박이 상장 공모가와 증시 목표치에 반영되고 있다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -208973,13 +209186,26 @@
             "date": "2026-12-13",
             "file": "20261213-ai-서버에-2만개씩-들어가는-mlc.md",
             "title": "AI 서버에 2만개씩 들어가는 MLCC…日무라타, 증산에 8조원 쏟는다"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=681192",
+            "title": ""
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=681210",
+            "title": ""
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-삼성전자-ai-반도체-설계기업-리벨리.md",
+            "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토"
           }
         ]
       },
       {
         "date": "2026-12-13",
-        "title": "모델 경쟁의 비용 기준과 국산 AI",
-        "summary": "가격과 비용 효율이 선택 기준이 되며 국산 모델도 시험대에 오른다.",
+        "title": "비용 기준 경쟁과 현장 자동화 확산",
+        "summary": "모델 선택은 비용 효율로, 도입은 운영 권한을 넘기는 자동화로 옮겨간다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -209017,12 +209243,19 @@
             "title": "5000만 국민이 키운다…'모두의 AI' 성공 방정식"
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-장애-찾던-ai-이젠-직접-복구-네트.md",
+            "title": "장애 찾던 AI, 이젠 직접 복구…네트워크 자율운영 확산"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261213095737",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-사회보장정보원-이음ai-로-복지시스템.md",
+            "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-cu-점포-운영부터-품질관리까지-현장.md",
+            "title": "CU, 점포 운영부터 품질관리까지…현장형 AX 확산"
           }
         ]
       },
@@ -220458,7 +220691,7 @@
       {
         "date": "2026-12-13",
         "title": "AI 수요 검증과 자본시장의 재평가",
-        "summary": "수익 근거를 묻는 압박이 상장 일정과 증시 목표치로 옮겨붙었다.",
+        "summary": "수익 근거를 묻는 압박이 상장 공모가와 증시 목표치에 반영되고 있다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -220504,6 +220737,19 @@
             "date": "2026-12-13",
             "file": "20261213-ai-서버에-2만개씩-들어가는-mlc.md",
             "title": "AI 서버에 2만개씩 들어가는 MLCC…日무라타, 증산에 8조원 쏟는다"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=681192",
+            "title": ""
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=681210",
+            "title": ""
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-삼성전자-ai-반도체-설계기업-리벨리.md",
+            "title": "삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토"
           }
         ]
       },
@@ -226897,6 +227143,43 @@
             "date": "2026-12-13",
             "file": "20261213-앤트로픽-모델-내-추론을-봐서는-안-.md",
             "title": "앤트로픽 모델 \"내 추론을 봐서는 안 돼\"…자체 언어 '가베릴' 생성"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-13",
+        "title": "금융 AI 집중 리스크와 피지컬 AI 사업화",
+        "summary": "금융은 모델·설비 의존 구조가, 피지컬 AI는 수익원 확보가 과제로 떠올랐다.",
+        "articles": [
+          {
+            "date": "2026-12-13",
+            "file": "20261213-자산관리-명가-삼성증권-계좌-비밀번호.md",
+            "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-운전석-비운-무인-자율주행택시-서울-.md",
+            "title": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-현대모비스-로봇-부품-매출-발생-아틀.md",
+            "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+            "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+            "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+            "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로"
           }
         ]
       },
@@ -235617,8 +235900,8 @@
       },
       {
         "date": "2026-12-13",
-        "title": "모델 경쟁의 비용 기준과 국산 AI",
-        "summary": "가격과 비용 효율이 선택 기준이 되며 국산 모델도 시험대에 오른다.",
+        "title": "비용 기준 경쟁과 현장 자동화 확산",
+        "summary": "모델 선택은 비용 효율로, 도입은 운영 권한을 넘기는 자동화로 옮겨간다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -235656,12 +235939,19 @@
             "title": "5000만 국민이 키운다…'모두의 AI' 성공 방정식"
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-장애-찾던-ai-이젠-직접-복구-네트.md",
+            "title": "장애 찾던 AI, 이젠 직접 복구…네트워크 자율운영 확산"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261213095737",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-사회보장정보원-이음ai-로-복지시스템.md",
+            "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-cu-점포-운영부터-품질관리까지-현장.md",
+            "title": "CU, 점포 운영부터 품질관리까지…현장형 AX 확산"
           }
         ]
       },
@@ -240558,8 +240848,8 @@
       },
       {
         "date": "2026-12-13",
-        "title": "모델 경쟁의 비용 기준과 국산 AI",
-        "summary": "가격과 비용 효율이 선택 기준이 되며 국산 모델도 시험대에 오른다.",
+        "title": "비용 기준 경쟁과 현장 자동화 확산",
+        "summary": "모델 선택은 비용 효율로, 도입은 운영 권한을 넘기는 자동화로 옮겨간다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -240597,12 +240887,19 @@
             "title": "5000만 국민이 키운다…'모두의 AI' 성공 방정식"
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-장애-찾던-ai-이젠-직접-복구-네트.md",
+            "title": "장애 찾던 AI, 이젠 직접 복구…네트워크 자율운영 확산"
           },
           {
-            "url": "https://zdnet.co.kr/view/?no=20261213095737",
-            "title": ""
+            "date": "2026-12-13",
+            "file": "20261213-사회보장정보원-이음ai-로-복지시스템.md",
+            "title": "사회보장정보원 '이음AI'로 복지시스템 개발 시간 절반 줄였다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-cu-점포-운영부터-품질관리까지-현장.md",
+            "title": "CU, 점포 운영부터 품질관리까지…현장형 AX 확산"
           }
         ]
       },
@@ -248499,8 +248796,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-13",
-        "title": "금융 침해 확산과 피지컬 AI 상용화",
-        "summary": "금융은 인증정보 보호가, 피지컬 AI는 실제 운행과 매출이 과제로 떠올랐다.",
+        "title": "금융 AI 집중 리스크와 피지컬 AI 사업화",
+        "summary": "금융은 모델·설비 의존 구조가, 피지컬 AI는 수익원 확보가 과제로 떠올랐다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -248516,6 +248813,21 @@
             "date": "2026-12-13",
             "file": "20261213-현대모비스-로봇-부품-매출-발생-아틀.md",
             "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+            "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+            "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+            "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로"
           }
         ]
       },
@@ -255704,8 +256016,8 @@
     "physical_ai": [
       {
         "date": "2026-12-13",
-        "title": "금융 침해 확산과 피지컬 AI 상용화",
-        "summary": "금융은 인증정보 보호가, 피지컬 AI는 실제 운행과 매출이 과제로 떠올랐다.",
+        "title": "금융 AI 집중 리스크와 피지컬 AI 사업화",
+        "summary": "금융은 모델·설비 의존 구조가, 피지컬 AI는 수익원 확보가 과제로 떠올랐다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -255721,6 +256033,21 @@
             "date": "2026-12-13",
             "file": "20261213-현대모비스-로봇-부품-매출-발생-아틀.md",
             "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+            "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+            "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+            "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로"
           }
         ]
       },
@@ -257187,8 +257514,8 @@
     "physical_ai_robotics": [
       {
         "date": "2026-12-13",
-        "title": "금융 침해 확산과 피지컬 AI 상용화",
-        "summary": "금융은 인증정보 보호가, 피지컬 AI는 실제 운행과 매출이 과제로 떠올랐다.",
+        "title": "금융 AI 집중 리스크와 피지컬 AI 사업화",
+        "summary": "금융은 모델·설비 의존 구조가, 피지컬 AI는 수익원 확보가 과제로 떠올랐다.",
         "articles": [
           {
             "date": "2026-12-13",
@@ -257204,6 +257531,21 @@
             "date": "2026-12-13",
             "file": "20261213-현대모비스-로봇-부품-매출-발생-아틀.md",
             "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-소수-빅테크-ai쏠림-시스템-리스크-.md",
+            "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-은행권-ai센터-확보전-전력-냉각-투.md",
+            "title": "은행권, AI센터 확보전…'전력·냉각' 투자 불붙었다"
+          },
+          {
+            "date": "2026-12-13",
+            "file": "20261213-엔젤로보틱스-웨어러블-넘어-피지컬-a.md",
+            "title": "엔젤로보틱스, 웨어러블 넘어 피지컬 AI 플랫폼 기업으로"
           }
         ]
       },
