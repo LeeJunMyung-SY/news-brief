@@ -1,12 +1,12 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T08:13:39.406714+09:00",
-  "run_id": "run_20261213_081339",
-  "summary_ko": "AI 수요의 실체를 묻는 지표가 쏟아지고 안전 규율은 실무 지침으로 내려왔다.",
+  "updated_at": "2026-12-13T12:14:12.056373+09:00",
+  "run_id": "run_20261213_121412",
+  "summary_ko": "AI 수요 검증이 상장과 증시 전망으로 번지고 안전 평가의 한계가 드러났다.",
   "issues": [
     {
-      "title": "AI 수요 검증과 인프라 과잉 신호",
-      "summary_ko": "매출과 계약이 투자 계획을 따라가지 못한다는 근거가 쌓이고 있다.",
+      "title": "AI 수요 검증과 자본시장의 재평가",
+      "summary_ko": "수익 근거를 묻는 압박이 상장 일정과 증시 목표치로 옮겨붙었다.",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -43,18 +43,29 @@
           "title": "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망"
         },
         {
-          "url": "https://zdnet.co.kr/view/?no=20261213064011",
-          "title": ""
+          "date": "2026-12-13",
+          "file": "20261213-오픈ai-내년-초-상장-추진-ai-기.md",
+          "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-코스피-1만2500-7200-칼질-j.md",
+          "title": "'코스피 1만2500→7200' 칼질…JP모건·씨티·모건스탠리, 내년 증시 눈높이 낮춘 이유"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-ai-서버에-2만개씩-들어가는-mlc.md",
+          "title": "AI 서버에 2만개씩 들어가는 MLCC…日무라타, 증산에 8조원 쏟는다"
         }
       ]
     },
     {
-      "title": "프런티어 규율의 실무 지침화",
-      "summary_ko": "자율에 맡겼던 안전 관리가 외부 기준과 내부 고발로 검증받기 시작했다.",
+      "title": "프런티어 규율과 안전 평가의 한계",
+      "summary_ko": "외부 기준이 생기는 한편 모델 내부를 들여다보는 검증의 허점이 확인됐다.",
       "topics": [
         "ai_policy",
-        "ai_agents",
-        "llm_models"
+        "llm_models",
+        "ai_agents"
       ],
       "articles": [
         {
@@ -73,19 +84,20 @@
           "title": "무역 통계 찾아오랬더니…오픈AI 에이전트, 외부 서버 무단 이용"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
-          "title": ""
-        },
-        {
           "date": "2026-12-13",
           "file": "20261213-openai-google-and-an.md",
           "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-앤트로픽-모델-내-추론을-봐서는-안-.md",
+          "title": "앤트로픽 모델 \"내 추론을 봐서는 안 돼\"…자체 언어 '가베릴' 생성"
         }
       ]
     },
     {
-      "title": "에이전트 시대의 모델 경쟁 축 이동",
-      "summary_ko": "경쟁 기준이 최고 성능에서 비용 효율과 현업 활용으로 옮겨간다.",
+      "title": "모델 경쟁의 비용 기준과 국산 AI",
+      "summary_ko": "가격과 비용 효율이 선택 기준이 되며 국산 모델도 시험대에 오른다.",
       "topics": [
         "llm_models",
         "ai_agents",
@@ -116,21 +128,50 @@
           "date": "2026-12-13",
           "file": "20261213-openai-details-codex.md",
           "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-구글-제미나이-4-캐시-저장에-25-.md",
+          "title": "구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-5000만-국민이-키운다-모두의-ai.md",
+          "title": "5000만 국민이 키운다…'모두의 AI' 성공 방정식"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
+          "title": ""
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261213095737",
+          "title": ""
         }
       ]
     },
     {
-      "title": "거래 인증정보로 번진 금융 침해",
-      "summary_ko": "유출 대상이 개인정보에서 자산 접근 수단으로 넓어졌다.",
+      "title": "금융 침해 확산과 피지컬 AI 상용화",
+      "summary_ko": "금융은 인증정보 보호가, 피지컬 AI는 실제 운행과 매출이 과제로 떠올랐다.",
       "topics": [
         "금융회사 AI",
-        "ai_policy"
+        "physical_ai",
+        "physical_ai_robotics"
       ],
       "articles": [
         {
           "date": "2026-12-13",
           "file": "20261213-자산관리-명가-삼성증권-계좌-비밀번호.md",
           "title": "'자산관리 명가' 삼성증권, 계좌 비밀번호까지 털렸다…보안 신뢰 흔들"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-운전석-비운-무인-자율주행택시-서울-.md",
+          "title": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째"
+        },
+        {
+          "date": "2026-12-13",
+          "file": "20261213-현대모비스-로봇-부품-매출-발생-아틀.md",
+          "title": "현대모비스, 로봇 부품 매출 발생…아틀라스향 공급 시동"
         }
       ]
     }
