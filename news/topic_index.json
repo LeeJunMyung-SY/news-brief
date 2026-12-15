@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:10:50+00:00",
+  "generated_at": "2026-12-15T07:13:53+00:00",
   "topics": [
     {
       "key": "llm_models",
@@ -12,21 +12,21 @@
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1966,
+      "count": 1968,
       "latest_date": "2026-12-15"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 2062,
+      "count": 2066,
       "latest_date": "2026-12-15"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4569,
+      "count": 4575,
       "latest_date": "2026-12-15"
     },
     {
@@ -40,21 +40,21 @@
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1568,
+      "count": 1571,
       "latest_date": "2026-12-15"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1331,
+      "count": 1332,
       "latest_date": "2026-12-15"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 761,
+      "count": 762,
       "latest_date": "2026-12-15"
     },
     {
@@ -227,6 +227,20 @@
       },
       {
         "date": "2026-12-15",
+        "file": "20261215-이슈플러스-ai-금융시대-10년-전-.md",
+        "title": "[이슈플러스]AI 금융시대, 10년 전 인터넷은행 규제 손질해야",
+        "importance": 7,
+        "tags": [
+          "#internet-bank",
+          "#financial-regulation",
+          "#ai-liability",
+          "#agentic-finance"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000272"
+      },
+      {
+        "date": "2026-12-15",
         "file": "20261215-epi-joins-fido-allia.md",
         "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
         "importance": 6,
@@ -252,6 +266,20 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/pressarticle/111959/lmax-group-brings-institutional-market-data-to-agentic-finance?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-피클-핵심-시장-한국-에-자회사-설립.md",
+        "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표",
+        "importance": 6,
+        "tags": [
+          "#pickle",
+          "#personal-agent",
+          "#startup",
+          "#korea-market"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000312"
       },
       {
         "date": "2026-12-14",
@@ -49972,6 +50000,63 @@
         "url": "https://zdnet.co.kr/view/?no=20261215111234"
       },
       {
+        "date": "2026-12-15",
+        "file": "20261215-이슈플러스-ai-금융시대-10년-전-.md",
+        "title": "[이슈플러스]AI 금융시대, 10년 전 인터넷은행 규제 손질해야",
+        "importance": 7,
+        "tags": [
+          "#internet-bank",
+          "#financial-regulation",
+          "#ai-liability",
+          "#agentic-finance"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000272"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-텐센트-알리바바서-블랙웰-사용-흔적-.md",
+        "title": "텐센트·알리바바서 '블랙웰' 사용 흔적...중국 AI 기업 6곳으로 늘어",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#blackwell",
+          "#nvidia",
+          "#china-ai",
+          "#tencent"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218471"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-네이버클라우드-보안-ai-gpu-이어.md",
+        "title": "네이버클라우드 보안 AI, GPU 이어 데이터도 받는다 [현장+]",
+        "importance": 6,
+        "tags": [
+          "#naver-cloud",
+          "#cybersecurity",
+          "#government-support",
+          "#training-data"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681371"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-류제명-차관-모두의-ai-토큰-비용-.md",
+        "title": "류제명 차관 “모두의 AI, 토큰 비용 해외 유출 막는데 기여”",
+        "importance": 6,
+        "tags": [
+          "#sovereign-ai",
+          "#public-ai",
+          "#token-cost",
+          "#korea-policy"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000347"
+      },
+      {
         "date": "2026-12-14",
         "file": "20261214-뉴섬-퇴임-앞두고-ai-규제-강화-r.md",
         "title": "뉴섬, 퇴임 앞두고 AI 규제 강화...RSI 제한 추진·AI 해고 신고 의무화",
@@ -79724,6 +79809,20 @@
       },
       {
         "date": "2026-12-15",
+        "file": "20261215-클라우드플레어-11-5조-ai-컴퓨팅.md",
+        "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+        "importance": 8,
+        "tags": [
+          "#cloudflare",
+          "#compute-deal",
+          "#cpu-demand",
+          "#ai-infrastructure"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218477"
+      },
+      {
+        "date": "2026-12-15",
         "file": "20261215-ai-확산-이후-부산-청년-고용-부진.md",
         "title": "'AI 확산 이후 부산 청년 고용 부진…고노출 산업서 두드러져'",
         "importance": 7,
@@ -79779,6 +79878,76 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=681375"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-월가-앤트로픽-매출-1500조-간다-.md",
+        "title": "월가 “앤트로픽 매출 1500조 간다”며 내놓은 목표가는",
+        "importance": 7,
+        "tags": [
+          "#anthropic",
+          "#valuation",
+          "#wall-street",
+          "#lockup"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12234713"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-네이버클라우드-보안-ai-gpu-이어.md",
+        "title": "네이버클라우드 보안 AI, GPU 이어 데이터도 받는다 [현장+]",
+        "importance": 6,
+        "tags": [
+          "#naver-cloud",
+          "#cybersecurity",
+          "#government-support",
+          "#training-data"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681371"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-리벨리온-박성현-한국을-npu의-고향.md",
+        "title": "리벨리온 박성현 '한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아'",
+        "importance": 6,
+        "tags": [
+          "#npu",
+          "#rebellions",
+          "#ai-semiconductor",
+          "#public-sector"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261215151251"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-오라클-실적-호조에도-코스피-5000.md",
+        "title": "오라클 실적 호조에도, 코스피 5000선으로 하락",
+        "importance": 6,
+        "tags": [
+          "#kospi",
+          "#oracle",
+          "#ai-profitability",
+          "#market"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000355"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-피클-핵심-시장-한국-에-자회사-설립.md",
+        "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표",
+        "importance": 6,
+        "tags": [
+          "#pickle",
+          "#personal-agent",
+          "#startup",
+          "#korea-market"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000312"
       },
       {
         "date": "2026-12-14",
@@ -155350,6 +155519,20 @@
       },
       {
         "date": "2026-12-15",
+        "file": "20261215-클라우드플레어-11-5조-ai-컴퓨팅.md",
+        "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+        "importance": 8,
+        "tags": [
+          "#cloudflare",
+          "#compute-deal",
+          "#cpu-demand",
+          "#ai-infrastructure"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218477"
+      },
+      {
+        "date": "2026-12-15",
         "file": "20261215-sk하이닉스-tsmc-엔비디아-의존도.md",
         "title": "SK하이닉스·TSMC, '엔비디아 의존도' 낮춘다…빅테크 자체 AI칩 주목",
         "importance": 7,
@@ -155390,6 +155573,35 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218466"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-텐센트-알리바바서-블랙웰-사용-흔적-.md",
+        "title": "텐센트·알리바바서 '블랙웰' 사용 흔적...중국 AI 기업 6곳으로 늘어",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#blackwell",
+          "#nvidia",
+          "#china-ai",
+          "#tencent"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218471"
+      },
+      {
+        "date": "2026-12-15",
+        "file": "20261215-리벨리온-박성현-한국을-npu의-고향.md",
+        "title": "리벨리온 박성현 '한국을 'NPU의 고향'으로...대형 상용화 한 발짝 남아'",
+        "importance": 6,
+        "tags": [
+          "#npu",
+          "#rebellions",
+          "#ai-semiconductor",
+          "#public-sector"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261215151251"
       },
       {
         "date": "2026-12-14",
@@ -177972,6 +178184,20 @@
       },
       {
         "date": "2026-12-15",
+        "file": "20261215-이슈플러스-ai-금융시대-10년-전-.md",
+        "title": "[이슈플러스]AI 금융시대, 10년 전 인터넷은행 규제 손질해야",
+        "importance": 7,
+        "tags": [
+          "#internet-bank",
+          "#financial-regulation",
+          "#ai-liability",
+          "#agentic-finance"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000272"
+      },
+      {
+        "date": "2026-12-15",
         "file": "20261215-epi-joins-fido-allia.md",
         "title": "EPI joins Fido Alliance to help develop secure payment standards for agentic commerce",
         "importance": 6,
@@ -197554,6 +197780,20 @@
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218452"
       },
       {
+        "date": "2026-12-15",
+        "file": "20261215-카카오모빌리티-엔비디아-주최-자율주행.md",
+        "title": "카카오모빌리티, 엔비디아 주최 자율주행 AI 경진대회 우승",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#kakao-mobility",
+          "#neurips",
+          "#video-retrieval"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261215000343"
+      },
+      {
         "date": "2026-12-13",
         "file": "20261213-운전석-비운-무인-자율주행택시-서울-.md",
         "title": "운전석 비운 '무인 자율주행택시' 서울 달린다…세계 3번째",
@@ -210365,7 +210605,7 @@
       {
         "date": "2026-12-15",
         "title": "무료 AI 에이전트의 국내 동시 상륙",
-        "summary": "국산 무료 AI의 승부처가 가격에서 품질과 생활 연계로 옮겨갔다.",
+        "summary": "국산 AI의 과제가 보급에서 품질과 이용자 신뢰 확보로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -210381,6 +210621,16 @@
             "date": "2026-12-15",
             "file": "20261215-오픈ai-스카이다이브-공개-컴퓨터-제.md",
             "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-류제명-차관-모두의-ai-토큰-비용-.md",
+            "title": "류제명 차관 “모두의 AI, 토큰 비용 해외 유출 막는데 기여”"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-피클-핵심-시장-한국-에-자회사-설립.md",
+            "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표"
           }
         ]
       },
@@ -218401,7 +218651,7 @@
       {
         "date": "2026-12-15",
         "title": "무료 AI 에이전트의 국내 동시 상륙",
-        "summary": "국산 무료 AI의 승부처가 가격에서 품질과 생활 연계로 옮겨갔다.",
+        "summary": "국산 AI의 과제가 보급에서 품질과 이용자 신뢰 확보로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -218417,13 +218667,23 @@
             "date": "2026-12-15",
             "file": "20261215-오픈ai-스카이다이브-공개-컴퓨터-제.md",
             "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-류제명-차관-모두의-ai-토큰-비용-.md",
+            "title": "류제명 차관 “모두의 AI, 토큰 비용 해외 유출 막는데 기여”"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-피클-핵심-시장-한국-에-자회사-설립.md",
+            "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표"
           }
         ]
       },
       {
         "date": "2026-12-15",
         "title": "AI 투자에 커지는 현금 회수 압박",
-        "summary": "시장의 시선이 수주 규모에서 현금 회수 시점으로 옮겨갔다.",
+        "summary": "수주는 커졌지만 시장은 수익으로 이어질 시점을 묻고 있다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -218439,6 +218699,21 @@
             "date": "2026-12-15",
             "file": "20261215-기로에-선-낸드-장기-호황이라더니-몇.md",
             "title": "[기로에 선 낸드]①장기 호황이라더니…몇 달 새 뒤집힌 전망"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-클라우드플레어-11-5조-ai-컴퓨팅.md",
+            "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-월가-앤트로픽-매출-1500조-간다-.md",
+            "title": "월가 “앤트로픽 매출 1500조 간다”며 내놓은 목표가는"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-오라클-실적-호조에도-코스피-5000.md",
+            "title": "오라클 실적 호조에도, 코스피 5000선으로 하락"
           }
         ]
       },
@@ -230017,7 +230292,7 @@
       {
         "date": "2026-12-15",
         "title": "무료 AI 에이전트의 국내 동시 상륙",
-        "summary": "국산 무료 AI의 승부처가 가격에서 품질과 생활 연계로 옮겨갔다.",
+        "summary": "국산 AI의 과제가 보급에서 품질과 이용자 신뢰 확보로 옮겨갔다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -230033,13 +230308,23 @@
             "date": "2026-12-15",
             "file": "20261215-오픈ai-스카이다이브-공개-컴퓨터-제.md",
             "title": "오픈AI, '스카이다이브' 공개...컴퓨터 제어 속도 최대 26배 높여"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-류제명-차관-모두의-ai-토큰-비용-.md",
+            "title": "류제명 차관 “모두의 AI, 토큰 비용 해외 유출 막는데 기여”"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-피클-핵심-시장-한국-에-자회사-설립.md",
+            "title": "피클, 핵심 시장 '한국'에 자회사 설립…'국민 AI 비서' 목표"
           }
         ]
       },
       {
         "date": "2026-12-15",
         "title": "에이전트 금융사고의 책임 공방",
-        "summary": "실증에 앞서 고객과 은행의 배상 기준부터 정해야 한다.",
+        "summary": "영업 규제 완화와 배상 기준을 함께 설계해야 한다는 요구가 커졌다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -230050,6 +230335,11 @@
             "date": "2026-12-15",
             "file": "20261215-비대면-인터넷은행-ai-에이전트-문턱.md",
             "title": "'비대면' 인터넷은행, ‘AI 에이전트’ 문턱서 규제 벽에 섰다"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-이슈플러스-ai-금융시대-10년-전-.md",
+            "title": "[이슈플러스]AI 금융시대, 10년 전 인터넷은행 규제 손질해야"
           }
         ]
       },
@@ -238847,7 +239137,7 @@
       {
         "date": "2026-12-15",
         "title": "에이전트 금융사고의 책임 공방",
-        "summary": "실증에 앞서 고객과 은행의 배상 기준부터 정해야 한다.",
+        "summary": "영업 규제 완화와 배상 기준을 함께 설계해야 한다는 요구가 커졌다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -238858,6 +239148,11 @@
             "date": "2026-12-15",
             "file": "20261215-비대면-인터넷은행-ai-에이전트-문턱.md",
             "title": "'비대면' 인터넷은행, ‘AI 에이전트’ 문턱서 규제 벽에 섰다"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-이슈플러스-ai-금융시대-10년-전-.md",
+            "title": "[이슈플러스]AI 금융시대, 10년 전 인터넷은행 규제 손질해야"
           }
         ]
       },
@@ -251071,7 +251366,7 @@
       {
         "date": "2026-12-15",
         "title": "AI 투자에 커지는 현금 회수 압박",
-        "summary": "시장의 시선이 수주 규모에서 현금 회수 시점으로 옮겨갔다.",
+        "summary": "수주는 커졌지만 시장은 수익으로 이어질 시점을 묻고 있다.",
         "articles": [
           {
             "date": "2026-12-15",
@@ -251087,6 +251382,21 @@
             "date": "2026-12-15",
             "file": "20261215-기로에-선-낸드-장기-호황이라더니-몇.md",
             "title": "[기로에 선 낸드]①장기 호황이라더니…몇 달 새 뒤집힌 전망"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-클라우드플레어-11-5조-ai-컴퓨팅.md",
+            "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-월가-앤트로픽-매출-1500조-간다-.md",
+            "title": "월가 “앤트로픽 매출 1500조 간다”며 내놓은 목표가는"
+          },
+          {
+            "date": "2026-12-15",
+            "file": "20261215-오라클-실적-호조에도-코스피-5000.md",
+            "title": "오라클 실적 호조에도, 코스피 5000선으로 하락"
           }
         ]
       },
