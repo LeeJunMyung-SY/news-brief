@@ -74,8 +74,9 @@ export function escapeHtml(s) {
 
 // Parse a digest body into structured sections of article cards.
 // Each `## <Label> (N)` becomes a section; entries `### N. [title](href) `#tags` — [원문](url)`.
+// Tags come either one per backtick pair (finalize.py) or all inside a single pair (older digests).
 const SECTION_HEADER_RE = /^##\s+(.+?)(?:\s*\((\d+)\))?\s*$/;
-const ARTICLE_HEADER_RE = /^###\s+\d+\.\s+\[(.+?)\]\(([^)]+)\)\s*(?:`([^`]*)`)?\s*(?:—\s*\[[^\]]*\]\(([^)]+)\))?/;
+const ARTICLE_HEADER_RE = /^###\s+\d+\.\s+\[(.+?)\]\(([^)]+)\)\s*((?:`[^`]*`\s*)*)(?:—\s*\[[^\]]*\]\(([^)]+)\))?/;
 const SUMMARY_RE = /^>\s?(.*)$/;
 
 export function parseDigestBody(body) {
@@ -124,7 +125,7 @@ export function parseDigestBody(body) {
     const art = line.match(ARTICLE_HEADER_RE);
     if (art) {
       flushArticle();
-      const tagStr = (art[3] || "").trim();
+      const tagStr = art[3].replaceAll("`", " ").trim();
       const tags = tagStr ? tagStr.split(/\s+/).filter(Boolean) : [];
       pendingArticle = {
         title: art[1].trim(),

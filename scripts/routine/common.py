@@ -182,6 +182,22 @@ def load_config() -> dict:
     return cfg
 
 
+def topic_alias_map(cfg: dict) -> dict[str, str]:
+    """{과거 토픽 이름: 현재 토픽 name}. config topics[].aliases 기준."""
+    out: dict[str, str] = {}
+    for t in cfg.get("topics") or []:
+        aliases = t.get("aliases")
+        if isinstance(aliases, list):
+            for a in aliases:
+                out[str(a)] = t.get("name")
+    return out
+
+
+def canonical_topics(topics: list | None, alias_map: dict[str, str]) -> list[str]:
+    """합쳐진 토픽을 현재 name 으로 바꾸고 중복을 제거한다 (순서 유지)."""
+    return list(dict.fromkeys(alias_map.get(str(t), str(t)) for t in topics or []))
+
+
 def load_seen_urls() -> dict[str, str]:
     """returns {hash: first_seen_date}"""
     if not SEEN_URLS_PATH.exists():

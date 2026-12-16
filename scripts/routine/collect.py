@@ -15,6 +15,7 @@
 from __future__ import annotations
 import argparse
 import datetime as _dt
+import gzip
 import json
 import re
 import sys
@@ -48,7 +49,11 @@ _SSL_CTX = _make_ssl_context()
 def fetch_rss(url: str, timeout: int = 15) -> str:
     req = urllib.request.Request(url, headers={"User-Agent": "AI-News-Brief/1.0"})
     with urllib.request.urlopen(req, timeout=timeout, context=_SSL_CTX) as resp:
-        return resp.read().decode("utf-8", errors="replace")
+        data = resp.read()
+    # 요청하지 않아도 gzip 으로 응답하는 서버 대응 (deepmind.google)
+    if data[:2] == b"\x1f\x8b":
+        data = gzip.decompress(data)
+    return data.decode("utf-8", errors="replace")
 
 
 def parse_rss(xml_content: str, source_name: str, lang: str) -> list[dict]:

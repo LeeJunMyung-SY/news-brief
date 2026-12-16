@@ -185,7 +185,9 @@ def collect_daily() -> list[dict]:
 
 
 def collect_topics() -> list[dict]:
-    """config.yaml 의 topics 섹션에서 [{key, label, description}] 추출.
+    """config.yaml 의 topics 섹션에서 [{key, label, description, aliases?}] 추출.
+
+    aliases 는 이 토픽에 합쳐진 과거 토픽의 name·label. 과거 digest·기사를 현재 토픽으로 연결한다.
 
     visualizer 의 토픽 사이드바·필터·라벨이 hardcode 가 아닌 manifest 기반으로
     동작하도록 한다. description 은 토픽 탭의 '토픽 설명' 표시용으로 노출
@@ -205,11 +207,14 @@ def collect_topics() -> list[dict]:
         key = t.get("name") or t.get("key")
         if not key:
             continue
-        out.append({
+        item = {
             "key": str(key),
             "label": str(t.get("label") or key),
             "description": str(t.get("description") or "").strip(),
-        })
+        }
+        if isinstance(t.get("aliases"), list):
+            item["aliases"] = [str(a) for a in t["aliases"]]
+        out.append(item)
     return out
 
 
@@ -225,6 +230,11 @@ def collect_topic_index(topics: list[dict]) -> dict:
     비고: config 에 없는 과거 토픽 key(기사 frontmatter 에만 남은 것)도 뒤에 포함해
     아카이브 열람이 끊기지 않게 한다. description 은 기존 방침대로 비노출.
     """
+    alias_map = {a: t["key"] for t in topics for a in t.get("aliases", [])}
+
+    def canonical(keys) -> list[str]:
+        return list(dict.fromkeys(alias_map.get(str(k), str(k)) for k in keys or []))
+
     articles_by_topic: dict[str, list[dict]] = {}
     for entry in sorted(NEWS_DIR.iterdir()):
         if not entry.is_dir() or not DATE_DIR_RE.match(entry.name):
@@ -250,8 +260,7 @@ def collect_topic_index(topics: list[dict]) -> dict:
                 "source": meta.get("source"),
                 "url": meta.get("url"),
             }
-            for t in user_topics:
-                key = str(t)
+            for key in canonical(user_topics):
                 if key:
                     articles_by_topic.setdefault(key, []).append(item)
 
@@ -273,8 +282,8 @@ def collect_topic_index(topics: list[dict]) -> dict:
             date = data.get("date") or path.stem
             for issue in data.get("issues", []) or []:
                 summary = issue.get("summary_ko") or issue.get("one_line") or ""
-                for t in issue.get("topics", []) or []:
-                    daily_issues_by_topic.setdefault(str(t), []).append({
+                for t in canonical(issue.get("topics")):
+                    daily_issues_by_topic.setdefault(t, []).append({
                         "date": date,
                         "title": issue.get("title", ""),
                         "summary": summary,

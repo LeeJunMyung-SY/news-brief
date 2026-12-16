@@ -78,6 +78,8 @@ def backfill(iso_week_str: str) -> bool:
             break
 
     # 토픽 카운트 재계산
+    cfg = C.load_config()
+    amap = C.topic_alias_map(cfg)
     topic_counts: dict[str, int] = {}
     for d in _week_dates_from_runs(runs_included):
         adir = C.NEWS_DIR / d / "articles"
@@ -87,11 +89,10 @@ def backfill(iso_week_str: str) -> bool:
                     fm = _parse_article_frontmatter(af.read_text(encoding="utf-8"))
                 except Exception:
                     continue
-                for t in fm.get("user_topics", []) or []:
+                for t in C.canonical_topics(fm.get("user_topics"), amap):
                     topic_counts[t] = topic_counts.get(t, 0) + 1
     total_this_week = sum(topic_counts.values())
 
-    cfg = C.load_config()
     articles_8plus = _gather_week_articles_8plus(runs_included)
     topic_section_lines = _build_topic_sections(articles_8plus, cfg)
 

@@ -68,6 +68,29 @@ def topic_label(cfg: dict, name: str) -> str:
     return name
 
 
+def canonicalize_evaluations(data: dict, cfg: dict) -> None:
+    """평가 결과에 합쳐진 토픽의 과거 이름이 있으면 현재 name 으로 바꾼다 (in-place)."""
+    amap = C.topic_alias_map(cfg)
+    if not amap:
+        return
+    for ev in data.get("articles", []) or []:
+        scores: dict[str, int] = {}
+        for t, s in (ev.get("topic_scores") or {}).items():
+            key = amap.get(t, t)
+            scores[key] = max(int(s), scores.get(key, 0))
+        ev["topic_scores"] = scores
+        if ev.get("user_topics"):
+            ev["user_topics"] = C.canonical_topics(ev["user_topics"], amap)
+    for k in ("key_issues_daily", "key_issues_weekly"):
+        for it in (data.get(k) or {}).get("issues", []) or []:
+            if isinstance(it, dict) and it.get("topics"):
+                it["topics"] = C.canonical_topics(it["topics"], amap)
+    briefs = data.get("topic_briefs") or {}
+    for old in [b for b in briefs if b in amap]:
+        text = briefs.pop(old)
+        briefs.setdefault(amap[old], text)
+
+
 def write_article_md(article: dict, eval_: dict, run_id: str, scraped_at: str, out_dir: Path) -> Path:
     """단일 기사 markdown 작성. 반환: 작성된 경로."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -474,9 +497,10 @@ def _gather_week_articles_8plus(runs_included: list[str]) -> list[tuple[str, str
 
 def _build_topic_sections(articles_8plus: list[tuple[str, str, dict]], cfg: dict) -> list[str]:
     """토픽별로 그룹화한 weekly 본문 라인 생성 (8+ 없으면 빈 리스트)."""
+    amap = C.topic_alias_map(cfg)
     by_topic: dict[str, list[tuple[str, str, dict]]] = {}
     for d, slug, fm in articles_8plus:
-        for t in fm.get("user_topics", []) or []:
+        for t in C.canonical_topics(fm.get("user_topics"), amap):
             by_topic.setdefault(t, []).append((d, slug, fm))
     if not by_topic:
         return []
@@ -558,6 +582,8 @@ def update_weekly_md(date_kst: _dt.datetime, run_id: str, selected: list[tuple[d
     runs_included = list(dict.fromkeys(existing_runs + [run_id]))
 
     # 토픽 카운트 (frontmatter용) — 전체 주간 article 기준 재계산
+    cfg = C.load_config()
+    amap = C.topic_alias_map(cfg)
     topic_counts: dict[str, int] = {}
     for d in _week_dates_from_runs(runs_included):
         adir = C.NEWS_DIR / d / "articles"
@@ -567,11 +593,10 @@ def update_weekly_md(date_kst: _dt.datetime, run_id: str, selected: list[tuple[d
                     fm = _parse_article_frontmatter(af.read_text(encoding="utf-8"))
                 except Exception:
                     continue
-                for t in fm.get("user_topics", []) or []:
+                for t in C.canonical_topics(fm.get("user_topics"), amap):
                     topic_counts[t] = topic_counts.get(t, 0) + 1
     total_this_week = sum(topic_counts.values())
 
-    cfg = C.load_config()
     articles_8plus = _gather_week_articles_8plus(runs_included)
     topic_section_lines = _build_topic_sections(articles_8plus, cfg)
 
@@ -654,13 +679,15 @@ def update_topic_briefs(topic_briefs: dict, run_id: str, now_kst: _dt.datetime, 
 
 
 def update_key_issues(evaluations_data: dict, selected: list[tuple[dict, dict]],
-                      run_id: str, now_kst: _dt.datetime, date_str: str) -> tuple[int, int]:
+                      run_id: str, now_kst: _dt.datetime, date_str: str,
+                      candidates: list[dict] | None = None) -> tuple[int, int]:
     """agent 의 key_issues_daily / key_issues_weekly → news/issues/{daily,weekly}/*.json.
 
     기사 참조는 두 형식 허용:
       - "article_urls": 이번 회차 selected 기사 url → {date, file, title} 로 해석.
-        selected 에 없으면(중복 제거 탈락 등) {url} 만 보존 — 뷰어가 외부 링크로 처리.
-      - "articles": 기존 이슈에서 승계된 {date, file, title} 항목 그대로.
+        selected 에 없으면(중복 제거 탈락 등) {url, title} 만 보존 — 뷰어가 외부 링크로 처리.
+        title 은 candidates 에서 찾는다.
+      - "articles": 기존 이슈에서 승계된 {date, file, title} 또는 {url, title} 항목 그대로.
 
     파일은 매 회차 전체 교체 — agent 가 issues_context 를 보고 통합본을 생성하는 설계.
     스키마 누락 시 (0, 0) 반환하고 기존 파일은 건드리지 않는다.
@@ -679,18 +706,23 @@ def update_key_issues(evaluations_data: dict, selected: list[tuple[dict, dict]],
             "date": date_str, "file": f"{ymd}-{slug}.md", "title": a.get("title", ""),
         }
 
+    title_by_url = {str(a.get("url", "")): str(a.get("title", "") or "") for a in candidates or []}
+
     def resolve_articles(issue: dict) -> list[dict]:
         out: list[dict] = []
         for ref in issue.get("articles", []) or []:
             if isinstance(ref, dict) and ref.get("file"):
                 out.append({"date": ref.get("date", date_str),
                             "file": ref["file"], "title": ref.get("title", "")})
+            elif isinstance(ref, dict) and ref.get("url"):
+                u = str(ref["url"])
+                out.append({"url": u, "title": str(ref.get("title") or title_by_url.get(u, ""))})
         for u in issue.get("article_urls", []) or []:
             m = url_map.get(str(u))
             if m:
                 out.append(dict(m))
             else:
-                out.append({"url": str(u), "title": ""})
+                out.append({"url": str(u), "title": title_by_url.get(str(u), "")})
         seen: set[str] = set()
         deduped: list[dict] = []
         for r in out:
@@ -870,6 +902,7 @@ def main() -> int:
     if evaluations_data is None:
         print("❌ tmp/state/evaluations.json (또는 evaluations_batch_*.json) 없음 — agent가 평가 단계를 수행했는지 확인")
         return 1
+    canonicalize_evaluations(evaluations_data, cfg)
     evaluations: list[dict] = evaluations_data.get("articles", [])
     emerging: list[dict] = evaluations_data.get("emerging_topics", [])
 
@@ -948,7 +981,7 @@ def main() -> int:
 
     # key issues (일자/주간 핵심이슈 — agent key_issues_daily/weekly)
     n_issues_daily, n_issues_weekly = update_key_issues(
-        evaluations_data, selected, run_id, now_kst, date_str)
+        evaluations_data, selected, run_id, now_kst, date_str, candidates)
     if n_issues_daily or n_issues_weekly:
         print(f"   key issues: daily {n_issues_daily} / weekly {n_issues_weekly} → news/issues/")
 
