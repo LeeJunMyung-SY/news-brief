@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-16T05:29:34+00:00",
+  "generated_at": "2026-12-16T07:13:37+00:00",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 1475,
+      "count": 1476,
       "latest_date": "2026-12-16"
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 1980,
+      "count": 1982,
       "latest_date": "2026-12-16"
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 2078,
+      "count": 2082,
       "latest_date": "2026-12-16"
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 4595,
+      "count": 4600,
       "latest_date": "2026-12-16"
     },
     {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 1581,
+      "count": 1584,
       "latest_date": "2026-12-16"
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 1341,
+      "count": 1343,
       "latest_date": "2026-12-16"
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
       "description": "로봇, 휴머노이드, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환",
-      "count": 867,
+      "count": 870,
       "latest_date": "2026-12-16"
     },
     {
@@ -133,6 +133,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-ai가-건-전화-피클-뮤즈가-저지른-.md",
+        "title": "[AI가 건 전화] 피클·뮤즈가 저지른 실수, 책임은 이용자가",
+        "importance": 7,
+        "tags": [
+          "#agent-liability",
+          "#terms-of-service",
+          "#consumer-protection",
+          "#meta-muse"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681537"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-네이버-ai-에이전트-버드-출시-생태.md",
         "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전",
         "importance": 7,
@@ -158,6 +172,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261216000018"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-카카오-사업자용-ai-에이전트-플랫폼.md",
+        "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",
+        "importance": 7,
+        "tags": [
+          "#kakao",
+          "#agentic-commerce",
+          "#agent-platform",
+          "#korea"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218508"
       },
       {
         "date": "2026-12-16",
@@ -28923,6 +28951,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-구글-음악-ai-리리아-4-공개-곡-.md",
+        "title": "구글, 음악 AI '리리아 4' 공개...곡 전체 먼저 설계하고 부분 수정",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#music-generation",
+          "#multimodal",
+          "#google-deepmind"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218517"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-클로드-오픈-모델의-유해-요청-거부-.md",
         "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS '새로운 방어 필요'",
         "importance": 7,
@@ -50231,6 +50273,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-ai-안보-자산화-우려-독과점-이후-.md",
+        "title": "李, AI 안보 자산화 우려…“독과점 이후 과도한 이용료 어찌하나”",
+        "importance": 7,
+        "tags": [
+          "#sovereign-ai",
+          "#national-security",
+          "#korea",
+          "#ai-education"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261216000365"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-ai-해킹-잇따르자-전자금융업자-20.md",
         "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제",
         "importance": 7,
@@ -50245,6 +50301,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-ai가-건-전화-피클-뮤즈가-저지른-.md",
+        "title": "[AI가 건 전화] 피클·뮤즈가 저지른 실수, 책임은 이용자가",
+        "importance": 7,
+        "tags": [
+          "#agent-liability",
+          "#terms-of-service",
+          "#consumer-protection",
+          "#meta-muse"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681537"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-goodfire-one-of-open.md",
         "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
         "importance": 7,
@@ -50256,6 +50326,20 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-금감원-디지털금융보안국-포용금융실-신.md",
+        "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길",
+        "importance": 7,
+        "tags": [
+          "#financial-security",
+          "#fss",
+          "#cybersecurity",
+          "#korea"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261216132700002"
       },
       {
         "date": "2026-12-16",
@@ -50312,6 +50396,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=681483"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-테슬라-fsd-eu-27개국-출시-길.md",
+        "title": "테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인",
+        "importance": 7,
+        "tags": [
+          "#autonomous-driving",
+          "#tesla",
+          "#eu",
+          "#regulation"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218514"
       },
       {
         "date": "2026-12-16",
@@ -80252,6 +80350,21 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-오픈ai-스타게이트-1호-데이터센터-.md",
+        "title": "오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모",
+        "importance": 8,
+        "tags": [
+          "#stargate",
+          "#data-center",
+          "#gpu",
+          "#openai",
+          "#oracle"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218512"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-ai-고속도로-코어위브-43억-달러-.md",
         "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다",
         "importance": 7,
@@ -80380,6 +80493,21 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-브룩필드-네이버-데이터센터-국내-첫-.md",
+        "title": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
+        "importance": 7,
+        "tags": [
+          "#gpu-financing",
+          "#data-center",
+          "#naver",
+          "#brookfield",
+          "#investment"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12235607"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-삼성-lg전자-그룹사-생산라인서-검증.md",
         "title": "삼성·LG전자, 그룹사 생산라인서 검증 마치고 中 추격 준비",
         "importance": 7,
@@ -80423,6 +80551,34 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-옴디아-d램-가격-2028년부터-하락.md",
+        "title": "옴디아 'D램 가격 2028년부터 하락...공급이 수요 추월'",
+        "importance": 7,
+        "tags": [
+          "#memory",
+          "#dram",
+          "#semiconductor",
+          "#market-forecast"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218518"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-카카오-사업자용-ai-에이전트-플랫폼.md",
+        "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",
+        "importance": 7,
+        "tags": [
+          "#kakao",
+          "#agentic-commerce",
+          "#agent-platform",
+          "#korea"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218508"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-카카오페이로-결제할까요-메타-ai-비.md",
         "title": "'카카오페이로 결제할까요'… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
         "importance": 7,
@@ -80448,6 +80604,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=681483"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-테슬라-fsd-eu-27개국-출시-길.md",
+        "title": "테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인",
+        "importance": 7,
+        "tags": [
+          "#autonomous-driving",
+          "#tesla",
+          "#eu",
+          "#regulation"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218514"
       },
       {
         "date": "2026-12-16",
@@ -146855,6 +147025,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-테슬라-fsd-eu-27개국-출시-길.md",
+        "title": "테슬라 'FSD', EU 27개국 출시 길 열려...내년 1월 최종 승인",
+        "importance": 7,
+        "tags": [
+          "#autonomous-driving",
+          "#tesla",
+          "#eu",
+          "#regulation"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218514"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-ai-taught-robots-to-.md",
         "title": "AI taught robots to think. Now they need to learn to move.",
         "importance": 6,
@@ -146866,6 +147050,34 @@
         ],
         "source": "MIT Technology Review",
         "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-투모로-로보틱스-피지컬-ai-통합-플.md",
+        "title": "투모로 로보틱스, 피지컬 AI 통합 플랫폼 '하빌리스 콘솔' 공개",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#physical-ai",
+          "#developer-platform",
+          "#korea"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218513"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-포토-서울대학교-휴머노이드-ai-로봇.md",
+        "title": "[포토] 서울대학교 휴머노이드 AI 로봇 센터 개소식",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#robotics",
+          "#research-center",
+          "#korea"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261216000357"
       },
       {
         "date": "2026-12-15",
@@ -159362,6 +159574,21 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-오픈ai-스타게이트-1호-데이터센터-.md",
+        "title": "오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모",
+        "importance": 8,
+        "tags": [
+          "#stargate",
+          "#data-center",
+          "#gpu",
+          "#openai",
+          "#oracle"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218512"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-ai-고속도로-코어위브-43억-달러-.md",
         "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다",
         "importance": 7,
@@ -159434,6 +159661,21 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-브룩필드-네이버-데이터센터-국내-첫-.md",
+        "title": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞",
+        "importance": 7,
+        "tags": [
+          "#gpu-financing",
+          "#data-center",
+          "#naver",
+          "#brookfield",
+          "#investment"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12235607"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-올-세계-반도체-장비-매출-244조원.md",
         "title": "'올 세계 반도체 장비 매출 244조원'…역대 최대치 경신",
         "importance": 7,
@@ -159445,6 +159687,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261215163052"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-옴디아-d램-가격-2028년부터-하락.md",
+        "title": "옴디아 'D램 가격 2028년부터 하락...공급이 수요 추월'",
+        "importance": 7,
+        "tags": [
+          "#memory",
+          "#dram",
+          "#semiconductor",
+          "#market-forecast"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218518"
       },
       {
         "date": "2026-12-16",
@@ -182167,6 +182423,20 @@
       },
       {
         "date": "2026-12-16",
+        "file": "20261216-금감원-디지털금융보안국-포용금융실-신.md",
+        "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길",
+        "importance": 7,
+        "tags": [
+          "#financial-security",
+          "#fss",
+          "#cybersecurity",
+          "#korea"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261216132700002"
+      },
+      {
+        "date": "2026-12-16",
         "file": "20261216-카카오페이로-결제할까요-메타-ai-비.md",
         "title": "'카카오페이로 결제할까요'… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
         "importance": 7,
@@ -182178,6 +182448,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261215172102"
+      },
+      {
+        "date": "2026-12-16",
+        "file": "20261216-2026-올해의-cio상-올해의-ca.md",
+        "title": "[2026 올해의 CIO상] 올해의 CAIO-김관식 한국투자증권 상무",
+        "importance": 6,
+        "tags": [
+          "#securities",
+          "#open-api",
+          "#ai-transformation",
+          "#caio"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261216000164"
       },
       {
         "date": "2026-12-16",
@@ -203751,8 +204035,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-16",
-        "title": "금융권 피해로 번진 AI 공격",
-        "summary": "AI 공격이 현실화해 모델 밖의 통제와 공동 방어가 필요해졌다.",
+        "title": "금융 감독을 바꾸는 AI 공격",
+        "summary": "AI 공격이 현실화해 공동 방어와 전담 감독이 필요해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -203788,13 +204072,18 @@
             "date": "2026-12-16",
             "file": "20261216-해커보다-먼저-허점-찾아라-은행권-화.md",
             "title": "해커보다 먼저 허점 찾아라…은행권, 화이트해커 확보 총력"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-금감원-디지털금융보안국-포용금융실-신.md",
+            "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길"
           }
         ]
       },
       {
         "date": "2026-12-16",
-        "title": "네이버 가세로 달아오른 에이전트 경쟁",
-        "summary": "모델 성능보다 서비스 연결과 유통 통로가 승부를 가르게 됐다.",
+        "title": "판매자와 결제로 넓어진 에이전트 경쟁",
+        "summary": "서비스 연결이 늘어난 만큼 거래 실수의 책임 기준이 시급해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -203824,6 +204113,16 @@
             "date": "2026-12-16",
             "file": "20261216-ai-시대-대비해-원앱-키운다지만-정.md",
             "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-카카오-사업자용-ai-에이전트-플랫폼.md",
+            "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-ai가-건-전화-피클-뮤즈가-저지른-.md",
+            "title": "[AI가 건 전화] 피클·뮤즈가 저지른 실수, 책임은 이용자가"
           }
         ]
       },
@@ -211088,8 +211387,8 @@
     "ai_agents": [
       {
         "date": "2026-12-16",
-        "title": "금융권 피해로 번진 AI 공격",
-        "summary": "AI 공격이 현실화해 모델 밖의 통제와 공동 방어가 필요해졌다.",
+        "title": "금융 감독을 바꾸는 AI 공격",
+        "summary": "AI 공격이 현실화해 공동 방어와 전담 감독이 필요해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -211125,13 +211424,18 @@
             "date": "2026-12-16",
             "file": "20261216-해커보다-먼저-허점-찾아라-은행권-화.md",
             "title": "해커보다 먼저 허점 찾아라…은행권, 화이트해커 확보 총력"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-금감원-디지털금융보안국-포용금융실-신.md",
+            "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길"
           }
         ]
       },
       {
         "date": "2026-12-16",
-        "title": "네이버 가세로 달아오른 에이전트 경쟁",
-        "summary": "모델 성능보다 서비스 연결과 유통 통로가 승부를 가르게 됐다.",
+        "title": "판매자와 결제로 넓어진 에이전트 경쟁",
+        "summary": "서비스 연결이 늘어난 만큼 거래 실수의 책임 기준이 시급해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -211161,6 +211465,16 @@
             "date": "2026-12-16",
             "file": "20261216-ai-시대-대비해-원앱-키운다지만-정.md",
             "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-카카오-사업자용-ai-에이전트-플랫폼.md",
+            "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-ai가-건-전화-피클-뮤즈가-저지른-.md",
+            "title": "[AI가 건 전화] 피클·뮤즈가 저지른 실수, 책임은 이용자가"
           }
         ]
       },
@@ -219212,8 +219526,8 @@
     "llm_models": [
       {
         "date": "2026-12-16",
-        "title": "금융권 피해로 번진 AI 공격",
-        "summary": "AI 공격이 현실화해 모델 밖의 통제와 공동 방어가 필요해졌다.",
+        "title": "금융 감독을 바꾸는 AI 공격",
+        "summary": "AI 공격이 현실화해 공동 방어와 전담 감독이 필요해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -219249,6 +219563,11 @@
             "date": "2026-12-16",
             "file": "20261216-해커보다-먼저-허점-찾아라-은행권-화.md",
             "title": "해커보다 먼저 허점 찾아라…은행권, 화이트해커 확보 총력"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-금감원-디지털금융보안국-포용금융실-신.md",
+            "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길"
           }
         ]
       },
@@ -224224,8 +224543,8 @@
     "ai_policy": [
       {
         "date": "2026-12-16",
-        "title": "미·중으로 넓어진 AI 감독 논의",
-        "summary": "감독 논의가 국제 협의로 넓어졌지만 공개 절차는 아직 비어 있다.",
+        "title": "안보와 독과점으로 번진 AI 감독",
+        "summary": "감독 논의가 안전을 넘어 모델 접근권과 이용료 문제로 넓어졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -224249,6 +224568,15 @@
             "date": "2026-12-16",
             "file": "20261216-goodfire-one-of-open.md",
             "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-ai-안보-자산화-우려-독과점-이후-.md",
+            "title": "李, AI 안보 자산화 우려…“독과점 이후 과도한 이용료 어찌하나”"
+          },
+          {
+            "url": "https://www.etnews.com/20261216000359",
+            "title": "AI 규제 우려에…코스피, 5000선 턱걸이 마감"
           }
         ]
       },
@@ -233099,8 +233427,8 @@
     "ai_industry": [
       {
         "date": "2026-12-16",
-        "title": "미·중으로 넓어진 AI 감독 논의",
-        "summary": "감독 논의가 국제 협의로 넓어졌지만 공개 절차는 아직 비어 있다.",
+        "title": "안보와 독과점으로 번진 AI 감독",
+        "summary": "감독 논의가 안전을 넘어 모델 접근권과 이용료 문제로 넓어졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -233124,13 +233452,22 @@
             "date": "2026-12-16",
             "file": "20261216-goodfire-one-of-open.md",
             "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-ai-안보-자산화-우려-독과점-이후-.md",
+            "title": "李, AI 안보 자산화 우려…“독과점 이후 과도한 이용료 어찌하나”"
+          },
+          {
+            "url": "https://www.etnews.com/20261216000359",
+            "title": "AI 규제 우려에…코스피, 5000선 턱걸이 마감"
           }
         ]
       },
       {
         "date": "2026-12-16",
-        "title": "네이버 가세로 달아오른 에이전트 경쟁",
-        "summary": "모델 성능보다 서비스 연결과 유통 통로가 승부를 가르게 됐다.",
+        "title": "판매자와 결제로 넓어진 에이전트 경쟁",
+        "summary": "서비스 연결이 늘어난 만큼 거래 실수의 책임 기준이 시급해졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -233160,13 +233497,23 @@
             "date": "2026-12-16",
             "file": "20261216-ai-시대-대비해-원앱-키운다지만-정.md",
             "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-카카오-사업자용-ai-에이전트-플랫폼.md",
+            "title": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-ai가-건-전화-피클-뮤즈가-저지른-.md",
+            "title": "[AI가 건 전화] 피클·뮤즈가 저지른 실수, 책임은 이용자가"
           }
         ]
       },
       {
         "date": "2026-12-16",
-        "title": "약정과 보증으로 떠받친 AI 증설",
-        "summary": "증설 자금이 대형 고객의 지급 능력에 기대는 구조가 뚜렷해졌다.",
+        "title": "속도 내는 증설과 엇갈린 수요 전망",
+        "summary": "자금과 시설은 빠르게 늘지만 수요가 이어질 기간에는 의문이 커졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -233202,6 +233549,25 @@
             "date": "2026-12-16",
             "file": "20261216-기로에-선-낸드-ai-데이터센터-늘어.md",
             "title": "[기로에 선 낸드]②AI 데이터센터 늘어도 웃지 못하는 이유"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-오픈ai-스타게이트-1호-데이터센터-.md",
+            "title": "오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-브룩필드-네이버-데이터센터-국내-첫-.md",
+            "title": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-옴디아-d램-가격-2028년부터-하락.md",
+            "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\""
+          },
+          {
+            "url": "https://www.yna.co.kr/view/AKR20261216124500008",
+            "title": "토스증권 \"내년 AI투자 증가세 둔화…기업간 성과 차별화\""
           }
         ]
       },
@@ -244848,8 +245214,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-16",
-        "title": "약정과 보증으로 떠받친 AI 증설",
-        "summary": "증설 자금이 대형 고객의 지급 능력에 기대는 구조가 뚜렷해졌다.",
+        "title": "속도 내는 증설과 엇갈린 수요 전망",
+        "summary": "자금과 시설은 빠르게 늘지만 수요가 이어질 기간에는 의문이 커졌다.",
         "articles": [
           {
             "date": "2026-12-16",
@@ -244885,6 +245251,25 @@
             "date": "2026-12-16",
             "file": "20261216-기로에-선-낸드-ai-데이터센터-늘어.md",
             "title": "[기로에 선 낸드]②AI 데이터센터 늘어도 웃지 못하는 이유"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-오픈ai-스타게이트-1호-데이터센터-.md",
+            "title": "오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-브룩필드-네이버-데이터센터-국내-첫-.md",
+            "title": "브룩필드·네이버 데이터센터, 국내 첫 GPU 파이낸싱 약정 눈앞"
+          },
+          {
+            "date": "2026-12-16",
+            "file": "20261216-옴디아-d램-가격-2028년부터-하락.md",
+            "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\""
+          },
+          {
+            "url": "https://www.yna.co.kr/view/AKR20261216124500008",
+            "title": "토스증권 \"내년 AI투자 증가세 둔화…기업간 성과 차별화\""
           }
         ]
       },
