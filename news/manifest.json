@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T23:16:32+00:00",
+  "generated_at": "2026-12-16T00:57:02+00:00",
   "latest_date": "2026-12-16",
   "topics": [
     {
@@ -27,12 +27,6 @@
       "count": 4586
     },
     {
-      "key": "physical_ai_robotics",
-      "label": "Physical Ai Robotics",
-      "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 654
-    },
-    {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
@@ -47,8 +41,12 @@
     {
       "key": "physical_ai",
       "label": "Physical Ai",
-      "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 766
+      "description": "로봇, 휴머노이드, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환",
+      "aliases": [
+        "physical_ai_robotics",
+        "Physical Ai Robotics"
+      ],
+      "count": 866
     }
   ],
   "daily": [

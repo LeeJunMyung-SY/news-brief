@@ -27,9 +27,18 @@ const SHORT_LABEL_OVERRIDES = {
   "AI Agents and Autonomous Systems": "AI Agents",
   "AI Policy, Regulation and Safety": "AI Policy",
   "AI Industry and Business": "AI Industry",
-  "Physical Ai Robotics": "Physical AI",
   "Ai Compute Energy": "AI Compute",
 };
+
+// 저장된 라벨("Ai Compute Energy", 미등록 토픽 키 "ai_workforce_training")을 화면용으로 다듬는다.
+// 표시 전용 — 섹션↔토픽 매칭은 원래 라벨로 한다.
+function displayTopicLabel(label) {
+  let s = String(label || "");
+  if (/^[a-z0-9]+(_[a-z0-9]+)*$/.test(s)) {
+    s = s.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+  }
+  return s.replace(/\bAi\b/g, "AI");
+}
 
 function shortenTopicLabel(label) {
   if (!label) return label;
@@ -40,6 +49,18 @@ function shortenTopicLabel(label) {
     return words.slice(0, 2).join(" ");
   }
   return label;
+}
+
+// 합쳐진 토픽의 과거 이름 → 현재 토픽. manifest.topics[].aliases 로 채움.
+const TOPIC_ALIASES = {};          // 과거 key → 현재 key
+const SECTION_LABEL_ALIASES = {};  // 과거 라벨(소문자) → 현재 라벨
+
+function canonicalTopicKey(key) {
+  return TOPIC_ALIASES[key] || key;
+}
+
+function canonicalSectionLabel(label) {
+  return SECTION_LABEL_ALIASES[label.trim().toLowerCase()] || label;
 }
 
 function applyTopicsFromManifest(manifest) {
@@ -53,9 +74,13 @@ function applyTopicsFromManifest(manifest) {
     if (!t || !t.key) continue;
     const label = t.label || t.key;
     TOPIC_ORDER.push(t.key);
-    TOPIC_LABELS[t.key] = shortenTopicLabel(label);
-    TOPIC_LONG_LABELS[t.key] = label;
+    TOPIC_LABELS[t.key] = displayTopicLabel(shortenTopicLabel(label));
+    TOPIC_LONG_LABELS[t.key] = displayTopicLabel(label);
     SECTION_LABEL_TO_TOPIC[String(label).toLowerCase()] = t.key;
+    for (const alias of t.aliases || []) {
+      TOPIC_ALIASES[alias] = t.key;
+      SECTION_LABEL_ALIASES[alias.toLowerCase()] = label;
+    }
   }
 }
 
@@ -179,7 +204,7 @@ function syncFiltersToHash() {
 
 function readFiltersFromHash() {
   const { params } = parseHash();
-  state.selectedTopics = new Set((params.get("topic") || "").split(",").filter(Boolean));
+  state.selectedTopics = new Set((params.get("topic") || "").split(",").filter(Boolean).map(canonicalTopicKey));
   state.activeTags = new Set((params.get("tag") || "").split(",").filter(Boolean));
 }
 
@@ -310,7 +335,7 @@ function renderHeader() {
     : state.view === "topics"
     ? "토픽"
     : state.view === "topic"
-    ? (TOPIC_LABELS[state.topicKey] || state.topicKey || "토픽")
+    ? (TOPIC_LABELS[state.topicKey] || displayTopicLabel(state.topicKey) || "토픽")
     : (state.date || "—");
   setText(bind("current-date"), dateLabel);
   const sub = bind("current-run");
@@ -468,7 +493,7 @@ function clearFilters() {
 }
 
 function countArticlesByTopic() {
-  const counts = { llm_models: 0, ai_agents: 0, ai_policy: 0, ai_industry: 0 };
+  const counts = Object.fromEntries(TOPIC_ORDER.map((k) => [k, 0]));
   if (state.view === "topics" || state.view === "topic") {
     (state.topicIndex?.topics || []).forEach((t) => { counts[t.key] = t.count; });
     return counts;
@@ -546,6 +571,11 @@ async function loadAndRenderDaily() {
 // 구성 원칙 (2026-08-07 v3): ① 맨 위 큰 흐름 요약 → ② 이슈 타이틀 + 의미요약 →
 // ③ 해당 뉴스 링크 한 줄 나열 (헤드라인이 곧 개별 뉴스 내용 — 본문에서 반복하지 않음).
 // 개별 뉴스의 '내용 정리 카드'는 두지 않는다.
+function issueLinkHost(url) {
+  // 제목이 저장되지 않은 과거 항목은 긴 주소 대신 사이트 이름으로 표시.
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return url; }
+}
+
 function issueLinksLineHtml(articles) {
   return (articles || [])
     .map((a) => {
@@ -554,7 +584,7 @@ function issueLinksLineHtml(articles) {
           `${a.date ? ` data-article-date="${escapeHtml(a.date)}"` : ""}>${escapeHtml(a.title || a.file)}</a>`;
       }
       if (a.url) {
-        return `<a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || a.url)} ↗</a>`;
+        return `<a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || issueLinkHost(a.url))} ↗</a>`;
       }
       return "";
     })
@@ -564,7 +594,7 @@ function issueLinksLineHtml(articles) {
 
 function issuePassesTopicFilter(it) {
   if (!state.selectedTopics.size) return true;
-  return (it.topics || []).some((t) => state.selectedTopics.has(t));
+  return (it.topics || []).some((t) => state.selectedTopics.has(canonicalTopicKey(t)));
 }
 
 function issuesListHtml(issues, bodyKey) {
@@ -616,7 +646,7 @@ function mergedSections() {
     d.sections.forEach((sec) => {
       // 같은 카테고리는 다른 회차여도 한 섹션으로 합친다.
       // 라벨에 (N) 카운트가 회차마다 다르므로 stripCount 결과를 키로 사용.
-      const labelKey = stripCount(sec.label);
+      const labelKey = canonicalSectionLabel(stripCount(sec.label));
       let merged = labelMap.get(labelKey);
       if (!merged) {
         merged = { label: labelKey, articles: [] };
@@ -699,7 +729,7 @@ function renderMain() {
       setTopicColor(sectionEl, topicKey);
       const head = document.createElement("div");
       head.className = "section-head";
-      head.innerHTML = `<h2>${escapeHtml(stripCount(sec.label))}</h2><span class="count">${sec.articles.length}</span>`;
+      head.innerHTML = `<h2>${escapeHtml(displayTopicLabel(stripCount(sec.label)))}</h2><span class="count">${sec.articles.length}</span>`;
       sectionEl.appendChild(head);
       const list = document.createElement("div");
       list.className = "card-list";
@@ -1071,9 +1101,10 @@ function parseWeeklyBodyToSections(body) {
       const sourceUrl = urlM ? urlM[1] : null;
 
       // 토픽 키 추정: 섹션 라벨이 우선이고, 라벨이 모호하면 H2 라벨을 본다.
+      const topicLabel = canonicalSectionLabel(current.label);
       const topicKey =
-        topicForLabel(current.label) ||
-        topicForLabelLoose(current.label);
+        topicForLabel(topicLabel) ||
+        topicForLabelLoose(topicLabel);
 
       // 날짜 배지: MM-DD 형식.
       const dateBadge = articleDate ? articleDate.slice(5) : "";
@@ -1105,8 +1136,25 @@ function parseWeeklyBodyToSections(body) {
   }
   flushArticle();
 
+  // 합쳐진 토픽의 과거 섹션은 현재 토픽 섹션에 합친다 (두 섹션에 모두 실린 기사는 한 번만).
+  const merged = [];
+  const byLabel = new Map();
+  sections.forEach((s) => {
+    const label = canonicalSectionLabel(s.label);
+    const target = byLabel.get(label);
+    if (!target || (label === s.label && !target.hasAlias)) {
+      const sec = { ...s, label, hasAlias: label !== s.label };
+      merged.push(sec);
+      byLabel.set(label, sec);
+      return;
+    }
+    const files = new Set(target.articles.map((a) => a.articleFile));
+    target.articles.push(...s.articles.filter((a) => !files.has(a.articleFile)));
+    target.hasAlias = true;
+  });
+
   // 카드 0개인 섹션은 제거.
-  return sections.filter((s) => s.articles.length > 0);
+  return merged.filter((s) => s.articles.length > 0);
 }
 
 function topicForLabelLoose(label) {
@@ -1118,6 +1166,12 @@ function topicForLabelLoose(label) {
   if (norm.includes("policy") || norm.includes("safety") || norm.includes("regulation")) return "ai_policy";
   if (norm.includes("industry") || norm.includes("business")) return "ai_industry";
   return null;
+}
+
+// 과거 주간 파일은 합치기 전 토픽별로 집계돼 있다. 두 토픽의 기사가 거의 겹치므로 더하지 않고 큰 값을 쓴다.
+function weeklyTopicCount(counts, key) {
+  const keys = [key, ...Object.keys(TOPIC_ALIASES).filter((a) => TOPIC_ALIASES[a] === key)];
+  return Math.max(...keys.map((k) => counts?.[k] ?? 0));
 }
 
 function renderWeekly() {
@@ -1134,7 +1188,7 @@ function renderWeekly() {
   // 메타: 주차 범위 + 총 기사 수 + 토픽별 카운트 한 줄.
   const totalCount = fm.total_selected_this_week ?? Object.values(fm.topic_counts || {}).reduce((a, b) => a + b, 0);
   const tcText = TOPIC_ORDER
-    .map((k) => `${TOPIC_LABELS[k]} ${fm.topic_counts?.[k] ?? 0}`)
+    .map((k) => `${TOPIC_LABELS[k]} ${weeklyTopicCount(fm.topic_counts, k)}`)
     .join(" · ");
   const meta = document.createElement("section");
   meta.className = "meta-card";
@@ -1174,7 +1228,7 @@ function renderWeekly() {
       setTopicColor(sectionEl, topicKey);
       const head = document.createElement("div");
       head.className = "section-head";
-      head.innerHTML = `<h2>${escapeHtml(sec.label)}</h2><span class="count">${sec.articles.length}</span>`;
+      head.innerHTML = `<h2>${escapeHtml(displayTopicLabel(sec.label))}</h2><span class="count">${sec.articles.length}</span>`;
       sectionEl.appendChild(head);
       const list = document.createElement("div");
       list.className = "card-list";
@@ -1273,7 +1327,7 @@ function renderTopicsList() {
     card.href = `#/topic/${encodeURIComponent(t.key)}`;
     card.innerHTML = `
       <div class="card-head">
-        <h3 class="card-title">${escapeHtml(TOPIC_LONG_LABELS[t.key] || t.label || t.key)}</h3>
+        <h3 class="card-title">${escapeHtml(TOPIC_LONG_LABELS[t.key] || displayTopicLabel(t.label || t.key))}</h3>
       </div>
       <div class="topic-card-stats">
         <span class="count">${t.count}</span>
@@ -1285,7 +1339,8 @@ function renderTopicsList() {
   root.appendChild(grid);
 }
 
-async function openTopicDetail(key) {
+async function openTopicDetail(rawKey) {
+  const key = canonicalTopicKey(rawKey);
   showSkeleton();
   try {
     if (!state.topicIndex) state.topicIndex = await loadTopicIndex();
@@ -1318,7 +1373,7 @@ function renderTopicDetail() {
   const items = state.topicIndex?.articles?.[key] || [];
   root.innerHTML = "";
 
-  const label = TOPIC_LONG_LABELS[key] || entry?.label || key;
+  const label = TOPIC_LONG_LABELS[key] || displayTopicLabel(entry?.label || key);
   const oldest = items.length ? items[items.length - 1].date : null;
   const meta = document.createElement("section");
   meta.className = "meta-card";
@@ -1485,7 +1540,7 @@ async function openArticleModal(date, file) {
 
 function renderArticleInto(root, article) {
   const fm = article.frontmatter || {};
-  const topics = (fm.user_topics || []).map((t) => TOPIC_LABELS[t] || t).join(", ");
+  const topics = [...new Set((fm.user_topics || []).map(canonicalTopicKey))].map((t) => TOPIC_LABELS[t] || displayTopicLabel(t)).join(", ");
   const importance = importanceVisual(fm.importance_score);
   root.innerHTML = `
     <header>
