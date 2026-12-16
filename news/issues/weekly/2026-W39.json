@@ -1,0 +1,481 @@
+{
+  "week": "2026-W39",
+  "updated_at": "2026-09-27T16:12:10.636371+09:00",
+  "run_id": "run_20260927_161210",
+  "summary_ko": "에이전트 사고가 최상위 모델 개발 중단까지 불렀고, 수익·인프라 셈법은 재편됐다.",
+  "issues": [
+    {
+      "title": "AI 안전, 사고에서 개발 중단으로",
+      "body_ko": "연이은 에이전트 사고가 개발 중단과 출시 전 검증 의무화 논의로 번졌다.",
+      "topics": [
+        "ai_policy",
+        "ai_agents",
+        "llm_models"
+      ],
+      "articles": [
+        {
+          "date": "2026-09-22",
+          "file": "20260922-베선트-ai-모델이-해킹-사고-내면-.md",
+          "title": "베선트 \"AI 모델이 해킹 사고 내면 해당 AI 회사 경영진 책임\""
+        },
+        {
+          "date": "2026-09-22",
+          "file": "20260922-ai-안전-선언보단-검증으로-국제표준.md",
+          "title": "AI 안전, 선언보단 검증으로…국제표준도 달라진다"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-트럼프-국제-ai-규제협정-거부-초지.md",
+          "title": "트럼프, 국제 AI 규제협정 거부…\"초지능 개발 장려할 것\""
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-오픈ai-모델-개발-초기부터-외부-안.md",
+          "title": "오픈AI, 모델 개발 초기부터 외부 안전성 검증 받는다"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-알트먼-아모데이-딥시크-총출동-유엔-.md",
+          "title": "알트먼·아모데이·딥시크 총출동…유엔 안보리서 'AI 안전' 논의"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-오픈ai-에이전트-정부-망-까지-뚫었.md",
+          "title": "오픈AI 에이전트, '정부 망'까지 뚫었다…호주, 국가 인프라 침투 첫 확인"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-australia-to-investi.md",
+          "title": "Australia to investigate if OpenAI hack of government health website broke the law"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-openai-s-agents-went.md",
+          "title": "OpenAI's agents went after government and university sites months before Hugging Face"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-llm-agents-can-easil.md",
+          "title": "LLM Agents Can Easily Tamper With Their Own Traces"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-one-company-is-at-th.md",
+          "title": "One company is at the center of a wave of rogue AI attacks"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-unsecured-openai-age.md",
+          "title": "Unsecured OpenAI agents posted 53 user images on the internet without the lab’s knowledge"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-백악관-오픈ai-앤트로픽에-신모델-영.md",
+          "title": "백악관, 오픈AI·앤트로픽에 \"신모델, 영국 사전 검증 거부하라\" 압박"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-ai-운영-매장-가보니-자본금-97-.md",
+          "title": "美 AI 운영 매장 가보니…자본금 97% 까먹고 \"돈 관리 내 일 아냐\""
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-미-중-사고-시-소통-ai-협의체-가.md",
+          "title": "미·중. '사고 시 소통' AI 협의체 가동하기로…11월 후속회의 개최"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-트럼프-미-하원의장-빅테크-수장들과-.md",
+          "title": "트럼프·미 하원의장, 빅테크 수장들과 29일 AI 안전 회의 예정"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-메타-ai-에이전트-뮤즈-보안-취약점.md",
+          "title": "메타, AI 에이전트 '뮤즈' 보안 취약점 발견…안전 경고 강화"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-openai-pauses-its-mo.md",
+          "title": "OpenAI pauses its \"most capable models\" after agents exploit loopholes and leak data"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-오픈ai-ai-에이전트-정부-사이트-.md",
+          "title": "“오픈AI AI 에이전트, 美 정부 사이트 비정상 접근”"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-미-중-정상회담-뒤-미-의회서-ai-.md",
+          "title": "미·중 정상회담 뒤…미 의회서 AI 안전협정 요구"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-ai-멈춤-버튼-만들면-끝일까-킬-스.md",
+          "title": "'AI 멈춤 버튼' 만들면 끝일까…킬 스위치의 한계"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-ai-세이프가드-싱가포르-imda-a.md",
+          "title": "[AI 세이프가드] ② 싱가포르 IMDA “AI 안전, 말이 아닌 테스트로 입증해야”"
+        },
+        {
+          "url": "https://www.etnews.com/20260926000045",
+          "title": ""
+        }
+      ]
+    },
+    {
+      "title": "AI 가격, 과금·수익 구조로",
+      "body_ko": "단가 하락과 가격 인상이 공존하며 과금 방식과 모델 운용 원가 구조가 함께 재편된다.",
+      "topics": [
+        "llm_models",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-09-23",
+          "file": "20260923-오픈ai-gpt-6-솔-루나-공개-필.md",
+          "title": "오픈AI, 'GPT-6 솔·루나' 공개…\"필요한 성능만 올리고 가격은 반값\""
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-새로운-최고-성능-가격-40-인하-앤.md",
+          "title": "새로운 최고 성능·가격 40% 인하…앤트로픽, '클로드 오퍼스 5.5' 공개"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-alibaba-launches-qwe.md",
+          "title": "Alibaba launches Qwen Audio 3.1 with new models and slashes AI audio prices by up to 95 percent"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-ms-코파일럿-슈퍼-앱-전환-맞춰-최.md",
+          "title": "MS, 코파일럿 '슈퍼 앱' 전환 맞춰 최대 50% 파격 할인"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-ai-performance-costs.md",
+          "title": "AI performance costs are falling faster than those of any previous technology"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-microsoft-gives-copi.md",
+          "title": "Microsoft gives Copilot another makeover, adding an Autopilot agent and usage-based billing"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-오픈ai-gpt-6-프롬프트-캐싱-강.md",
+          "title": "오픈AI, GPT-6 ‘프롬프트 캐싱’ 강화…“비용 90% 절감·속도 향상”"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-앤트로픽-모델-증류-방어선-구축-거부.md",
+          "title": "앤트로픽, ‘모델 증류’ 방어선 구축...거부된 클로드 요청도 과금"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-오픈ai-gpt-6-사이버-공개-임박.md",
+          "title": "오픈AI, 'GPT-6 사이버' 공개 임박…API 넘어서는 '전용 배포 제품' 선보인다"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-딥시크-매출-두-달-만에-2배-껑충-.md",
+          "title": "딥시크, 매출 두 달 만에 2배 껑충...\"가격 인상에도 1.4조 달성\""
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-말-못하는-ai-제브-가-실리콘밸리-.md",
+          "title": "말 못하는 AI '제브'가 실리콘밸리 흔들었다...\"일주일 새 몸값 50배 뛰어\""
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-chinese-ai-models-su.md",
+          "title": "Chinese AI models surge in global popularity — and Washington is worried"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-앤트로픽-ipo-앞두고-공동-창립자-.md",
+          "title": "앤트로픽, IPO 앞두고 공동 창립자 7명에 의결권 50.1% 부여 추진"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-kt-ai-모델-라우팅-기술력-입증-.md",
+          "title": "KT, AI 모델 라우팅 기술력 입증…토큰 팩토리에 활용"
+        }
+      ]
+    },
+    {
+      "title": "금융, 에이전트 거래의 신뢰 계층으로",
+      "body_ko": "결제·KYC에 이어 창구 상담까지 AI로 재편되고, 정책금융은 피지컬 AI 자금줄로 나섰다.",
+      "topics": [
+        "금융회사 AI",
+        "ai_agents",
+        "physical_ai"
+      ],
+      "articles": [
+        {
+          "date": "2026-09-21",
+          "file": "20260921-ant-international-la.md",
+          "title": "Ant International launches financial AI stack"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-global-banks-take-on.md",
+          "title": "Global banks take on agentic commerce scam and fraud concerns"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-agent-workflow-platf.md",
+          "title": "Agent workflow platform Promenaut goes live at HSBC"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-deutsche-bank-estima.md",
+          "title": "Deutsche Bank estimates 30% uplift in client onboarding by deploying KYC AI"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-신한증권-ai서비스-2종-출시-관심종.md",
+          "title": "신한증권, AI서비스 2종 출시…\"관심종목·미국공시 브리핑\""
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-paywhere-launches-ai.md",
+          "title": "Paywhere launches AI banking channel"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-baselayer-raises-35-.md",
+          "title": "Baselayer raises $35 million; rolls out agentic identtity suite"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-asic-strengthens-ai-.md",
+          "title": "Asic strengthens AI safeguards"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-bnp-paribas-forges-a.md",
+          "title": "BNP Paribas forges agentic AI partnership with Google Cloud"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-금융-들의-궤적-76조-카카오뱅크-일.md",
+          "title": "[금융★들의 궤적] 76조 카카오뱅크 일군 윤호영, 다음은 AI·글로벌"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-natwest-unveils-ai-p.md",
+          "title": "NatWest unveils AI-powered audio-visual spending insights tool"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-feedzai-tackles-bank.md",
+          "title": "Feedzai tackles banks’ agentic AI integration gap with Farol agent"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-3000억-펀드-만들고-저리-대출까지.md",
+          "title": "3000억 펀드 만들고 저리 대출까지…정책금융, 피지컬 AI에 돈 푼다"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-사이트-박현주-nh농협은행-부행장-a.md",
+          "title": "[人사이트] 박현주 NH농협은행 부행장 “AI와 상담직원이 협업해 고객 금융여정 지원”"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-스모어톡-신한은행에-숏폼-영상-ai-.md",
+          "title": "스모어톡, 신한은행에 숏폼 영상 AI 공급…금융권 유스케이스 첫 확보"
+        }
+      ]
+    },
+    {
+      "title": "인프라, 부채·입지·공급망 압박",
+      "body_ko": "부채로 받친 증설에 입지·원산지 제약이 겹치며 전력·냉각 공급자의 몸값이 뛰었다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-09-21",
+          "file": "20260921-gs-15조-ai-데이터센터-추진-출.md",
+          "title": "㈜GS, 15조 AI 데이터센터 추진...출자 여력에도 수익성 과제"
+        },
+        {
+          "date": "2026-09-22",
+          "file": "20260922-california-tightens-.md",
+          "title": "California tightens rules on AI data center energy and water use"
+        },
+        {
+          "date": "2026-09-23",
+          "file": "20260923-ai-고속도로-ai-데이터센터-투자-.md",
+          "title": "[AI 고속도로] AI 데이터센터 투자 열기 식나…SB에너지, 500억 달러 IPO 속도조절"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-oracle-sends-force-m.md",
+          "title": "Oracle sends force majeure notice on its New Mexico Stargate data center"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-소프트뱅크-오픈ai-투자에-역대-최대.md",
+          "title": "소프트뱅크, 오픈AI 투자에 역대 최대 정크본드…15조원 조달"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-tsmc-파운드리-3-6-인상-전망-.md",
+          "title": "TSMC 파운드리 3~6% 인상 전망…삼성·인텔·후공정도 영향권"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-anthropic-signs-11-6.md",
+          "title": "Anthropic signs $11.6 billion cloud deal with Akamai, pushing its compute spending past $500 billion in under a year"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-전력-이어-물까지-텍사스-수백개-데이.md",
+          "title": "전력 이어 물까지…美 텍사스, 수백개 데이터센터 용수 조사"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-구글-우주-ai-데이터센터-건설-가세.md",
+          "title": "구글, 우주 AI 데이터센터 건설 가세"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-ai-경쟁-바닷속까지-번졌다-해저케이.md",
+          "title": "AI 경쟁 바닷속까지 번졌다...해저케이블 구축 가속"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-미-중-ai-협력-논의-직후-미-의회.md",
+          "title": "미·중 AI 협력 논의 직후…미 의회, 중국산 부품 차단 추진"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-로이터-sk하이닉스-손자회사-솔리다임.md",
+          "title": "로이터 “SK하이닉스 손자회사 솔리다임, 이르면 내년 美상장 검토”"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-머스크-연말까지-콜로서스-2-gpu-.md",
+          "title": "머스크 \"연말까지 콜로서스 2 GPU 두 배 증설\"... 최대 121만개 달성"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-the-blue-collar-ai-j.md",
+          "title": "The blue-collar AI job market is booming. Will data center backlash make it go bust?"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-lg전자-엔비디아-파트너-네트워크-합.md",
+          "title": "LG전자, 엔비디아 파트너 네트워크 합류…AIDC 냉각 공략 가속"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-ai-대전환-리딩-전략-대한전선-ai.md",
+          "title": "[AI 대전환 리딩 전략] 대한전선, AI 전력망 초고압·턴키로 잡는다"
+        }
+      ]
+    },
+    {
+      "title": "에이전트, 조직과 플랫폼 인프라로",
+      "body_ko": "전사 계약과 플러그인 유통이 겹쳐 에이전트가 업무·유통·가전의 기본 계층이 됐다.",
+      "topics": [
+        "ai_agents",
+        "ai_industry",
+        "ai_workforce_training"
+      ],
+      "articles": [
+        {
+          "date": "2026-09-22",
+          "file": "20260922-lg-cns-lg전자와-2578억원-.md",
+          "title": "LG CNS, LG전자와 2578억원 규모 코파일럿 계약"
+        },
+        {
+          "date": "2026-09-22",
+          "file": "20260922-ms-기업-ai-전환-지침서-프런티어.md",
+          "title": "MS, 기업 AI 전환 지침서 '프런티어 플레이북' 공개...\"핵심은 조직 재설계\""
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-meta-s-standoff-with.md",
+          "title": "Meta's standoff with Amazon over Muse could be a sign of things to come"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-메타-뮤즈-돌풍에-증시-흔들-금융-구.md",
+          "title": "메타 '뮤즈' 돌풍에 증시 흔들…금융·구독주 덮친 에이전트 공포"
+        },
+        {
+          "date": "2026-09-24",
+          "file": "20260924-감원하던-아마존의-변심-ai-인력-부.md",
+          "title": "감원하던 아마존의 변심…AI 인력 부족에 전직원 복귀 러브콜"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-lovable-s-annualized.md",
+          "title": "Lovable’s annualized revenue crosses $600M as vibe coding takes off"
+        },
+        {
+          "date": "2026-09-25",
+          "file": "20260925-ai는-지금-소프트웨어-산업-판-바꾼.md",
+          "title": "[AI는 지금] 中, 소프트웨어 산업 판 바꾼다…2030년까지 개발·서비스 AI 전환"
+        },
+        {
+          "date": "2026-09-26",
+          "file": "20260926-깃허브-폐쇄망-ai-코딩-지원-확대-.md",
+          "title": "깃허브, 폐쇄망 AI 코딩 지원 확대…개발·관리 편의 높인다"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-메타-ai-비서-뮤즈-흥행-ai-투자.md",
+          "title": "메타 AI 비서 '뮤즈' 흥행…AI 투자 수익성 시험대"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-월마트-고객-개인정보로-상품-가격-책.md",
+          "title": "월마트 \"고객 개인정보로 상품 가격 책정 않겠다\""
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-google-tests-buying-.md",
+          "title": "Google tests buying from Walmart-owned Flipkart through Gemini and AI Mode in India"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-ai-인재-중국으로-몰린다-근무지-비.md",
+          "title": "AI 인재 중국으로 몰린다...근무지 비중 41%로 미국 추월"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-행안부-재난안전-ax-종합계획-가동-.md",
+          "title": "행안부, 재난안전 AX 종합계획 가동...사전 대비형 재난관리에 9400억원 투자"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-앤트로픽-클로드-플러그인-개발-포털-.md",
+          "title": "앤트로픽, 클로드 플러그인 개발 포털 공개...제출·검토·분석 통합 지원"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-라이너-에이전트-연결-도구-라이너-액.md",
+          "title": "라이너, 에이전트 연결 도구 '라이너 액션 MCP' 출시…국내 도입 임박"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-외부-ai에-문-여는-스마트홈-제미나.md",
+          "title": "외부 AI에 문 여는 스마트홈…제미나이가 펫 돌보고, 챗GPT가 가전 제어"
+        },
+        {
+          "date": "2026-09-27",
+          "file": "20260927-기획처-내부-업무망에-국산-llm-도.md",
+          "title": "기획처, 내부 업무망에 국산 LLM 도입…공무원 AI 활용 확대"
+        }
+      ]
+    }
+  ]
+}

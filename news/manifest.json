@@ -1,57 +1,2754 @@
 {
-  "generated_at": "2026-08-11T07:19:20+00:00",
-  "latest_date": "2026-08-11",
+  "generated_at": "2026-12-16T00:57:02+00:00",
+  "latest_date": "2026-12-16",
   "topics": [
     {
       "key": "llm_models",
       "label": "Large Language Models and Foundation Models",
       "description": "신규 모델 출시, 벤치마크, 아키텍처 혁신, 스케일링 법칙, 파인튜닝",
-      "count": 578
+      "count": 1471
     },
     {
       "key": "ai_agents",
       "label": "AI Agents and Autonomous Systems",
       "description": "에이전트 AI, 도구 사용(tool use), 멀티에이전트, 자율 코딩, MCP",
-      "count": 641
+      "count": 1976
     },
     {
       "key": "ai_policy",
       "label": "AI Policy, Regulation and Safety",
       "description": "각국 AI 규제·입법, AI 안전 연구, 정렬(alignment), 윤리, 거버넌스",
-      "count": 659
+      "count": 2073
     },
     {
       "key": "ai_industry",
       "label": "AI Industry and Business",
       "description": "주요 투자·인수합병, 기업 AI 전략, 주요 파트너십, 상용화 동향",
-      "count": 1524
-    },
-    {
-      "key": "physical_ai_robotics",
-      "label": "Physical Ai Robotics",
-      "description": "로봇, 휴머노이드, 피지컬AI,",
-      "count": 263
+      "count": 4586
     },
     {
       "key": "ai_compute_energy",
       "label": "Ai Compute Energy",
       "description": "AI 데이터센터 전력·GPU 인프라 확보, 컴퓨트와 기후 목표 충돌, 배터리·재생에너지 결합, 전력망, 발전소, 발전 터빈",
-      "count": 403
+      "count": 1577
     },
     {
       "key": "금융회사 AI",
       "label": "국내외 금융회사 AI",
       "description": "증권사, 은행, 투자자문, 운용사, 금융기관, 로보어드바이저",
-      "count": 251
+      "count": 1336
     },
     {
       "key": "physical_ai",
       "label": "Physical Ai",
-      "description": "휴머노이드 로봇, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환 — 등장 기사: https://zdnet.co.kr/view/?no=20260601091601, https://www.bloter.net/news/articleView.html?idxno=665395, https://www.etnews.com/20260615000199",
-      "count": 190
+      "description": "로봇, 휴머노이드, 자율주행, 다크팩토리 등 물리 세계로 확장되는 AI와 제조 현장 AI 전환",
+      "aliases": [
+        "physical_ai_robotics",
+        "Physical Ai Robotics"
+      ],
+      "count": 866
     }
   ],
   "daily": [
+    {
+      "date": "2026-12-16",
+      "runs": [
+        {
+          "time": "08:16",
+          "file": "digest_0816.md",
+          "selected": 24,
+          "new": 960
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "runs": [
+        {
+          "time": "15:10",
+          "file": "digest_1510.md",
+          "selected": 24,
+          "new": 1907
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 10,
+          "new": 67
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "runs": [
+        {
+          "time": "08:12",
+          "file": "digest_0812.md",
+          "selected": 16,
+          "new": 87
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 17,
+          "new": 60
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 8,
+          "new": 70
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 7,
+          "new": 54
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "runs": [
+        {
+          "time": "08:20",
+          "file": "digest_0820.md",
+          "selected": 22,
+          "new": 150
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 4,
+          "new": 61
+        },
+        {
+          "time": "16:10",
+          "file": "digest_1610.md",
+          "selected": 7,
+          "new": 18
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 22,
+          "new": 192
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 12,
+          "new": 105
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 12,
+          "new": 460
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "runs": [
+        {
+          "time": "08:20",
+          "file": "digest_0820.md",
+          "selected": 22,
+          "new": 174
+        },
+        {
+          "time": "12:17",
+          "file": "digest_1217.md",
+          "selected": 17,
+          "new": 127
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 18,
+          "new": 452
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "runs": [
+        {
+          "time": "08:22",
+          "file": "digest_0822.md",
+          "selected": 18,
+          "new": 953
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 14,
+          "new": 125
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 15,
+          "new": 526
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 19,
+          "new": 140
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 16,
+          "new": 115
+        },
+        {
+          "time": "16:16",
+          "file": "digest_1616.md",
+          "selected": 18,
+          "new": 111
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 15,
+          "new": 81
+        },
+        {
+          "time": "13:20",
+          "file": "digest_1320.md",
+          "selected": 13,
+          "new": 126
+        },
+        {
+          "time": "16:57",
+          "file": "digest_1657.md",
+          "selected": 19,
+          "new": 404
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 11,
+          "new": 72
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 8,
+          "new": 65
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 7,
+          "new": 146
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 15,
+          "new": 145
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 9,
+          "new": 70
+        },
+        {
+          "time": "16:11",
+          "file": "digest_1611.md",
+          "selected": 6,
+          "new": 44
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 19,
+          "new": 181
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 13,
+          "new": 118
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 13,
+          "new": 446
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "runs": [
+        {
+          "time": "09:40",
+          "file": "digest_0940.md",
+          "selected": 17,
+          "new": 181
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 11,
+          "new": 100
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 13,
+          "new": 440
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "runs": [
+        {
+          "time": "08:38",
+          "file": "digest_0838.md",
+          "selected": 20,
+          "new": 947
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 8,
+          "new": 129
+        },
+        {
+          "time": "16:16",
+          "file": "digest_1616.md",
+          "selected": 10,
+          "new": 589
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 16,
+          "new": 727
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 10,
+          "new": 113
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 10,
+          "new": 118
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 12,
+          "new": 87
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 17,
+          "new": 109
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 12,
+          "new": 108
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "runs": [
+        {
+          "time": "08:12",
+          "file": "digest_0812.md",
+          "selected": 14,
+          "new": 77
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 7,
+          "new": 75
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 9,
+          "new": 69
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 10,
+          "new": 115
+        },
+        {
+          "time": "12:10",
+          "file": "digest_1210.md",
+          "selected": 4,
+          "new": 40
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 2,
+          "new": 29
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "runs": [
+        {
+          "time": "08:11",
+          "file": "digest_0811.md",
+          "selected": 17,
+          "new": 137
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 6,
+          "new": 106
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 12,
+          "new": 119
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 17,
+          "new": 166
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 10,
+          "new": 120
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 13,
+          "new": 446
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 18,
+          "new": 801
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 9,
+          "new": 113
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 9,
+          "new": 499
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 17,
+          "new": 193
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 12,
+          "new": 123
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 15,
+          "new": 139
+        }
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "runs": [
+        {
+          "time": "09:14",
+          "file": "digest_0914.md",
+          "selected": 18,
+          "new": 160
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 10,
+          "new": 120
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 13,
+          "new": 386
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "runs": [
+        {
+          "time": "08:21",
+          "file": "digest_0821.md",
+          "selected": 6,
+          "new": 71
+        }
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 15,
+          "new": 146
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 9,
+          "new": 67
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 1,
+          "new": 32
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "runs": [
+        {
+          "time": "08:20",
+          "file": "digest_0820.md",
+          "selected": 22,
+          "new": 194
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 14,
+          "new": 140
+        },
+        {
+          "time": "16:26",
+          "file": "digest_1626.md",
+          "selected": 18,
+          "new": 422
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "runs": [
+        {
+          "time": "08:21",
+          "file": "digest_0821.md",
+          "selected": 21,
+          "new": 196
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 13,
+          "new": 119
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 12,
+          "new": 424
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 19,
+          "new": 801
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 11,
+          "new": 129
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 12,
+          "new": 442
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "runs": [
+        {
+          "time": "08:20",
+          "file": "digest_0820.md",
+          "selected": 14,
+          "new": 210
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 12,
+          "new": 139
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 9,
+          "new": 107
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 11,
+          "new": 90
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 12,
+          "new": 125
+        },
+        {
+          "time": "16:16",
+          "file": "digest_1616.md",
+          "selected": 13,
+          "new": 340
+        }
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "runs": [
+        {
+          "time": "08:12",
+          "file": "digest_0812.md",
+          "selected": 12,
+          "new": 84
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 9,
+          "new": 75
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 7,
+          "new": 77
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 16,
+          "new": 595
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 8,
+          "new": 60
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 2,
+          "new": 23
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 15,
+          "new": 191
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 11,
+          "new": 109
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 11,
+          "new": 97
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 17,
+          "new": 173
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 10,
+          "new": 110
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 12,
+          "new": 120
+        }
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 18,
+          "new": 959
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 8,
+          "new": 118
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 12,
+          "new": 446
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "runs": [
+        {
+          "time": "08:28",
+          "file": "digest_0828.md",
+          "selected": 16,
+          "new": 195
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 12,
+          "new": 128
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 11,
+          "new": 116
+        }
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 9,
+          "new": 77
+        },
+        {
+          "time": "13:22",
+          "file": "digest_1322.md",
+          "selected": 9,
+          "new": 118
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 12,
+          "new": 449
+        }
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 11,
+          "new": 53
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 6,
+          "new": 84
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 7,
+          "new": 70
+        }
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 18,
+          "new": 171
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 11,
+          "new": 63
+        },
+        {
+          "time": "16:10",
+          "file": "digest_1610.md",
+          "selected": 2,
+          "new": 34
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 21,
+          "new": 176
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 10,
+          "new": 126
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 9,
+          "new": 412
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 18,
+          "new": 191
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 16,
+          "new": 126
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 18,
+          "new": 426
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 23,
+          "new": 912
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 13,
+          "new": 131
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 19,
+          "new": 443
+        }
+      ]
+    },
+    {
+      "date": "2026-11-03",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 21,
+          "new": 149
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 11,
+          "new": 140
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 14,
+          "new": 103
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 17,
+          "new": 86
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 10,
+          "new": 107
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 13,
+          "new": 349
+        }
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "runs": [
+        {
+          "time": "08:11",
+          "file": "digest_0811.md",
+          "selected": 9,
+          "new": 69
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 10,
+          "new": 87
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 9,
+          "new": 60
+        }
+      ]
+    },
+    {
+      "date": "2026-10-31",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 11,
+          "new": 141
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 6,
+          "new": 61
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 3,
+          "new": 32
+        }
+      ]
+    },
+    {
+      "date": "2026-10-30",
+      "runs": [
+        {
+          "time": "08:20",
+          "file": "digest_0820.md",
+          "selected": 21,
+          "new": 207
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 8,
+          "new": 131
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 6,
+          "new": 634
+        }
+      ]
+    },
+    {
+      "date": "2026-10-29",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 18,
+          "new": 182
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 8,
+          "new": 108
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 9,
+          "new": 102
+        }
+      ]
+    },
+    {
+      "date": "2026-10-28",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 21,
+          "new": 191
+        },
+        {
+          "time": "12:17",
+          "file": "digest_1217.md",
+          "selected": 11,
+          "new": 712
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 7,
+          "new": 449
+        }
+      ]
+    },
+    {
+      "date": "2026-10-27",
+      "runs": [
+        {
+          "time": "08:16",
+          "file": "digest_0816.md",
+          "selected": 23,
+          "new": 188
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 5,
+          "new": 118
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 7,
+          "new": 124
+        }
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 11,
+          "new": 88
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 10,
+          "new": 116
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 10,
+          "new": 387
+        }
+      ]
+    },
+    {
+      "date": "2026-10-25",
+      "runs": [
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 11,
+          "new": 114
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 4,
+          "new": 99
+        }
+      ]
+    },
+    {
+      "date": "2026-10-24",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 13,
+          "new": 149
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 4,
+          "new": 37
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 1,
+          "new": 933
+        }
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "runs": [
+        {
+          "time": "08:27",
+          "file": "digest_0827.md",
+          "selected": 20,
+          "new": 182
+        },
+        {
+          "time": "12:21",
+          "file": "digest_1221.md",
+          "selected": 7,
+          "new": 108
+        },
+        {
+          "time": "16:26",
+          "file": "digest_1626.md",
+          "selected": 12,
+          "new": 407
+        }
+      ]
+    },
+    {
+      "date": "2026-10-22",
+      "runs": [
+        {
+          "time": "08:27",
+          "file": "digest_0827.md",
+          "selected": 17,
+          "new": 190
+        },
+        {
+          "time": "12:20",
+          "file": "digest_1220.md",
+          "selected": 8,
+          "new": 114
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 8,
+          "new": 410
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "runs": [
+        {
+          "time": "08:16",
+          "file": "digest_0816.md",
+          "selected": 18,
+          "new": 197
+        },
+        {
+          "time": "12:21",
+          "file": "digest_1221.md",
+          "selected": 6,
+          "new": 113
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 12,
+          "new": 505
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 16,
+          "new": 167
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 10,
+          "new": 125
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 10,
+          "new": 764
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 14,
+          "new": 89
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 7,
+          "new": 105
+        },
+        {
+          "time": "16:14",
+          "file": "digest_1614.md",
+          "selected": 7,
+          "new": 116
+        }
+      ]
+    },
+    {
+      "date": "2026-10-18",
+      "runs": [
+        {
+          "time": "08:12",
+          "file": "digest_0812.md",
+          "selected": 13,
+          "new": 63
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 5,
+          "new": 76
+        },
+        {
+          "time": "16:11",
+          "file": "digest_1611.md",
+          "selected": 2,
+          "new": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 13,
+          "new": 141
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 6,
+          "new": 48
+        },
+        {
+          "time": "16:10",
+          "file": "digest_1610.md",
+          "selected": 3,
+          "new": 22
+        }
+      ]
+    },
+    {
+      "date": "2026-10-16",
+      "runs": [
+        {
+          "time": "08:25",
+          "file": "digest_0825.md",
+          "selected": 20,
+          "new": 178
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 6,
+          "new": 459
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 6,
+          "new": 466
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "runs": [
+        {
+          "time": "08:34",
+          "file": "digest_0834.md",
+          "selected": 17,
+          "new": 179
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 6,
+          "new": 111
+        },
+        {
+          "time": "16:20",
+          "file": "digest_1620.md",
+          "selected": 12,
+          "new": 132
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "runs": [
+        {
+          "time": "08:22",
+          "file": "digest_0822.md",
+          "selected": 14,
+          "new": 112
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 7,
+          "new": 85
+        },
+        {
+          "time": "16:21",
+          "file": "digest_1621.md",
+          "selected": 14,
+          "new": 1307
+        }
+      ]
+    },
+    {
+      "date": "2026-10-13",
+      "runs": [
+        {
+          "time": "19:20",
+          "file": "digest_1920.md",
+          "selected": 19,
+          "new": 268
+        }
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 13,
+          "new": 83
+        },
+        {
+          "time": "12:17",
+          "file": "digest_1217.md",
+          "selected": 7,
+          "new": 71
+        }
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 9,
+          "new": 51
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 6,
+          "new": 82
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 4,
+          "new": 63
+        }
+      ]
+    },
+    {
+      "date": "2026-10-10",
+      "runs": [
+        {
+          "time": "08:14",
+          "file": "digest_0814.md",
+          "selected": 11,
+          "new": 145
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 7,
+          "new": 45
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 4,
+          "new": 27
+        }
+      ]
+    },
+    {
+      "date": "2026-10-09",
+      "runs": [
+        {
+          "time": "08:13",
+          "file": "digest_0813.md",
+          "selected": 17,
+          "new": 154
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 2,
+          "new": 48
+        },
+        {
+          "time": "16:10",
+          "file": "digest_1610.md",
+          "selected": 1,
+          "new": 427
+        }
+      ]
+    },
+    {
+      "date": "2026-10-08",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 13,
+          "new": 175
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 7,
+          "new": 551
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 13,
+          "new": 474
+        }
+      ]
+    },
+    {
+      "date": "2026-10-07",
+      "runs": [
+        {
+          "time": "08:29",
+          "file": "digest_0829.md",
+          "selected": 14,
+          "new": 187
+        },
+        {
+          "time": "12:20",
+          "file": "digest_1220.md",
+          "selected": 14,
+          "new": 129
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 6,
+          "new": 118
+        }
+      ]
+    },
+    {
+      "date": "2026-10-06",
+      "runs": [
+        {
+          "time": "08:25",
+          "file": "digest_0825.md",
+          "selected": 18,
+          "new": 680
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 9,
+          "new": 175
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 16,
+          "new": 854
+        }
+      ]
+    },
+    {
+      "date": "2026-10-02",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 18,
+          "new": 169
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 14,
+          "new": 94
+        }
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "runs": [
+        {
+          "time": "08:21",
+          "file": "digest_0821.md",
+          "selected": 18,
+          "new": 180
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 9,
+          "new": 114
+        },
+        {
+          "time": "16:18",
+          "file": "digest_1618.md",
+          "selected": 13,
+          "new": 609
+        }
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 19,
+          "new": 180
+        },
+        {
+          "time": "12:17",
+          "file": "digest_1217.md",
+          "selected": 13,
+          "new": 116
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 20,
+          "new": 714
+        }
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "runs": [
+        {
+          "time": "08:27",
+          "file": "digest_0827.md",
+          "selected": 14,
+          "new": 177
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 6,
+          "new": 111
+        },
+        {
+          "time": "16:15",
+          "file": "digest_1615.md",
+          "selected": 9,
+          "new": 1397
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "runs": [
+        {
+          "time": "08:12",
+          "file": "digest_0812.md",
+          "selected": 12,
+          "new": 73
+        },
+        {
+          "time": "15:43",
+          "file": "digest_1543.md",
+          "selected": 18,
+          "new": 416
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 1,
+          "new": 33
+        }
+      ]
+    },
+    {
+      "date": "2026-09-27",
+      "runs": [
+        {
+          "time": "08:11",
+          "file": "digest_0811.md",
+          "selected": 10,
+          "new": 66
+        },
+        {
+          "time": "12:13",
+          "file": "digest_1213.md",
+          "selected": 8,
+          "new": 73
+        },
+        {
+          "time": "16:12",
+          "file": "digest_1612.md",
+          "selected": 7,
+          "new": 66
+        }
+      ]
+    },
+    {
+      "date": "2026-09-26",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 16,
+          "new": 95
+        },
+        {
+          "time": "12:10",
+          "file": "digest_1210.md",
+          "selected": 7,
+          "new": 63
+        },
+        {
+          "time": "16:10",
+          "file": "digest_1610.md",
+          "selected": 9,
+          "new": 36
+        }
+      ]
+    },
+    {
+      "date": "2026-09-25",
+      "runs": [
+        {
+          "time": "08:16",
+          "file": "digest_0816.md",
+          "selected": 14,
+          "new": 105
+        },
+        {
+          "time": "12:11",
+          "file": "digest_1211.md",
+          "selected": 6,
+          "new": 289
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 7,
+          "new": 343
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 14,
+          "new": 139
+        },
+        {
+          "time": "12:12",
+          "file": "digest_1212.md",
+          "selected": 7,
+          "new": 86
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 4,
+          "new": 29
+        }
+      ]
+    },
+    {
+      "date": "2026-09-23",
+      "runs": [
+        {
+          "time": "08:15",
+          "file": "digest_0815.md",
+          "selected": 14,
+          "new": 178
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 8,
+          "new": 609
+        },
+        {
+          "time": "16:16",
+          "file": "digest_1616.md",
+          "selected": 15,
+          "new": 417
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 24,
+          "new": 180
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 15,
+          "new": 115
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 22,
+          "new": 115
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 21,
+          "new": 93
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 21,
+          "new": 108
+        },
+        {
+          "time": "16:20",
+          "file": "digest_1620.md",
+          "selected": 20,
+          "new": 271
+        }
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "runs": [
+        {
+          "time": "08:50",
+          "file": "digest_0850.md",
+          "selected": 13,
+          "new": 70
+        },
+        {
+          "time": "12:08",
+          "file": "digest_1208.md",
+          "selected": 13,
+          "new": 85
+        },
+        {
+          "time": "16:56",
+          "file": "digest_1656.md",
+          "selected": 12,
+          "new": 54
+        }
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "runs": [
+        {
+          "time": "15:05",
+          "file": "digest_1505.md",
+          "selected": 18,
+          "new": 169
+        },
+        {
+          "time": "16:09",
+          "file": "digest_1609.md",
+          "selected": 0,
+          "new": 34
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "runs": [
+        {
+          "time": "08:26",
+          "file": "digest_0826.md",
+          "selected": 25,
+          "new": 186
+        },
+        {
+          "time": "12:14",
+          "file": "digest_1214.md",
+          "selected": 3,
+          "new": 96
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 10,
+          "new": 400
+        }
+      ]
+    },
+    {
+      "date": "2026-09-17",
+      "runs": [
+        {
+          "time": "08:25",
+          "file": "digest_0825.md",
+          "selected": 18,
+          "new": 175
+        },
+        {
+          "time": "12:25",
+          "file": "digest_1225.md",
+          "selected": 14,
+          "new": 373
+        },
+        {
+          "time": "16:27",
+          "file": "digest_1627.md",
+          "selected": 24,
+          "new": 328
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "runs": [
+        {
+          "time": "08:27",
+          "file": "digest_0827.md",
+          "selected": 17,
+          "new": 868
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 14,
+          "new": 103
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 18,
+          "new": 111
+        }
+      ]
+    },
+    {
+      "date": "2026-09-14",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 10,
+          "new": 81
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 10,
+          "new": 113
+        },
+        {
+          "time": "16:19",
+          "file": "digest_1619.md",
+          "selected": 8,
+          "new": 327
+        }
+      ]
+    },
+    {
+      "date": "2026-09-13",
+      "runs": [
+        {
+          "time": "08:17",
+          "file": "digest_0817.md",
+          "selected": 10,
+          "new": 62
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 9,
+          "new": 89
+        },
+        {
+          "time": "16:16",
+          "file": "digest_1616.md",
+          "selected": 1,
+          "new": 59
+        }
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 13,
+          "new": 151
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 4,
+          "new": 44
+        },
+        {
+          "time": "16:18",
+          "file": "digest_1618.md",
+          "selected": 14,
+          "new": 252
+        }
+      ]
+    },
+    {
+      "date": "2026-09-11",
+      "runs": [
+        {
+          "time": "08:30",
+          "file": "digest_0830.md",
+          "selected": 23,
+          "new": 170
+        },
+        {
+          "time": "12:25",
+          "file": "digest_1225.md",
+          "selected": 8,
+          "new": 110
+        },
+        {
+          "time": "16:21",
+          "file": "digest_1621.md",
+          "selected": 10,
+          "new": 100
+        }
+      ]
+    },
+    {
+      "date": "2026-09-10",
+      "runs": [
+        {
+          "time": "08:23",
+          "file": "digest_0823.md",
+          "selected": 18,
+          "new": 183
+        },
+        {
+          "time": "12:21",
+          "file": "digest_1221.md",
+          "selected": 12,
+          "new": 88
+        },
+        {
+          "time": "16:26",
+          "file": "digest_1626.md",
+          "selected": 15,
+          "new": 310
+        }
+      ]
+    },
+    {
+      "date": "2026-09-09",
+      "runs": [
+        {
+          "time": "08:25",
+          "file": "digest_0825.md",
+          "selected": 18,
+          "new": 165
+        },
+        {
+          "time": "12:19",
+          "file": "digest_1219.md",
+          "selected": 10,
+          "new": 92
+        },
+        {
+          "time": "16:21",
+          "file": "digest_1621.md",
+          "selected": 15,
+          "new": 845
+        }
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "runs": [
+        {
+          "time": "08:26",
+          "file": "digest_0826.md",
+          "selected": 17,
+          "new": 168
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 18,
+          "new": 102
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 19,
+          "new": 115
+        }
+      ]
+    },
+    {
+      "date": "2026-09-07",
+      "runs": [
+        {
+          "time": "08:21",
+          "file": "digest_0821.md",
+          "selected": 18,
+          "new": 82
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 17,
+          "new": 117
+        },
+        {
+          "time": "16:21",
+          "file": "digest_1621.md",
+          "selected": 18,
+          "new": 376
+        }
+      ]
+    },
+    {
+      "date": "2026-09-06",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 8,
+          "new": 60
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 17,
+          "new": 87
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 8,
+          "new": 46
+        }
+      ]
+    },
+    {
+      "date": "2026-09-05",
+      "runs": [
+        {
+          "time": "08:22",
+          "file": "digest_0822.md",
+          "selected": 18,
+          "new": 128
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 5,
+          "new": 46
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 9,
+          "new": 51
+        }
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "runs": [
+        {
+          "time": "08:28",
+          "file": "digest_0828.md",
+          "selected": 19,
+          "new": 155
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 10,
+          "new": 110
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 16,
+          "new": 343
+        }
+      ]
+    },
+    {
+      "date": "2026-09-03",
+      "runs": [
+        {
+          "time": "08:29",
+          "file": "digest_0829.md",
+          "selected": 19,
+          "new": 168
+        },
+        {
+          "time": "12:19",
+          "file": "digest_1219.md",
+          "selected": 17,
+          "new": 124
+        },
+        {
+          "time": "16:26",
+          "file": "digest_1626.md",
+          "selected": 28,
+          "new": 339
+        }
+      ]
+    },
+    {
+      "date": "2026-09-02",
+      "runs": [
+        {
+          "time": "09:13",
+          "file": "digest_0913.md",
+          "selected": 18,
+          "new": 179
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 14,
+          "new": 767
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 24,
+          "new": 502
+        }
+      ]
+    },
+    {
+      "date": "2026-09-01",
+      "runs": [
+        {
+          "time": "08:26",
+          "file": "digest_0826.md",
+          "selected": 18,
+          "new": 132
+        },
+        {
+          "time": "12:25",
+          "file": "digest_1225.md",
+          "selected": 14,
+          "new": 132
+        },
+        {
+          "time": "16:41",
+          "file": "digest_1641.md",
+          "selected": 21,
+          "new": 121
+        }
+      ]
+    },
+    {
+      "date": "2026-08-31",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 18,
+          "new": 78
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 18,
+          "new": 108
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 18,
+          "new": 369
+        }
+      ]
+    },
+    {
+      "date": "2026-08-30",
+      "runs": [
+        {
+          "time": "08:19",
+          "file": "digest_0819.md",
+          "selected": 15,
+          "new": 62
+        },
+        {
+          "time": "12:20",
+          "file": "digest_1220.md",
+          "selected": 7,
+          "new": 67
+        },
+        {
+          "time": "16:17",
+          "file": "digest_1617.md",
+          "selected": 8,
+          "new": 78
+        }
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 22,
+          "new": 132
+        },
+        {
+          "time": "12:16",
+          "file": "digest_1216.md",
+          "selected": 7,
+          "new": 54
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 4,
+          "new": 18
+        }
+      ]
+    },
+    {
+      "date": "2026-08-28",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 19,
+          "new": 198
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 9,
+          "new": 408
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 15,
+          "new": 357
+        }
+      ]
+    },
+    {
+      "date": "2026-08-27",
+      "runs": [
+        {
+          "time": "08:23",
+          "file": "digest_0823.md",
+          "selected": 21,
+          "new": 186
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 16,
+          "new": 112
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 10,
+          "new": 104
+        }
+      ]
+    },
+    {
+      "date": "2026-08-26",
+      "runs": [
+        {
+          "time": "08:26",
+          "file": "digest_0826.md",
+          "selected": 16,
+          "new": 157
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 12,
+          "new": 124
+        },
+        {
+          "time": "16:25",
+          "file": "digest_1625.md",
+          "selected": 16,
+          "new": 397
+        }
+      ]
+    },
+    {
+      "date": "2026-08-25",
+      "runs": [
+        {
+          "time": "10:21",
+          "file": "digest_1021.md",
+          "selected": 20,
+          "new": 164
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 9,
+          "new": 111
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 15,
+          "new": 617
+        }
+      ]
+    },
+    {
+      "date": "2026-08-24",
+      "runs": [
+        {
+          "time": "08:33",
+          "file": "digest_0833.md",
+          "selected": 18,
+          "new": 236
+        },
+        {
+          "time": "12:21",
+          "file": "digest_1221.md",
+          "selected": 10,
+          "new": 1019
+        },
+        {
+          "time": "16:50",
+          "file": "digest_1650.md",
+          "selected": 19,
+          "new": 441
+        }
+      ]
+    },
+    {
+      "date": "2026-08-21",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 21,
+          "new": 445
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 10,
+          "new": 103
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 17,
+          "new": 105
+        }
+      ]
+    },
+    {
+      "date": "2026-08-20",
+      "runs": [
+        {
+          "time": "08:29",
+          "file": "digest_0829.md",
+          "selected": 18,
+          "new": 161
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 13,
+          "new": 104
+        }
+      ]
+    },
+    {
+      "date": "2026-08-19",
+      "runs": [
+        {
+          "time": "08:29",
+          "file": "digest_0829.md",
+          "selected": 21,
+          "new": 176
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 14,
+          "new": 99
+        },
+        {
+          "time": "16:37",
+          "file": "digest_1637.md",
+          "selected": 11,
+          "new": 326
+        }
+      ]
+    },
+    {
+      "date": "2026-08-18",
+      "runs": [
+        {
+          "time": "08:58",
+          "file": "digest_0858.md",
+          "selected": 20,
+          "new": 124
+        },
+        {
+          "time": "12:25",
+          "file": "digest_1225.md",
+          "selected": 11,
+          "new": 111
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 15,
+          "new": 716
+        }
+      ]
+    },
+    {
+      "date": "2026-08-17",
+      "runs": [
+        {
+          "time": "08:16",
+          "file": "digest_0816.md",
+          "selected": 12,
+          "new": 51
+        },
+        {
+          "time": "12:18",
+          "file": "digest_1218.md",
+          "selected": 8,
+          "new": 67
+        },
+        {
+          "time": "16:36",
+          "file": "digest_1636.md",
+          "selected": 17,
+          "new": 294
+        }
+      ]
+    },
+    {
+      "date": "2026-08-16",
+      "runs": [
+        {
+          "time": "08:18",
+          "file": "digest_0818.md",
+          "selected": 10,
+          "new": 52
+        },
+        {
+          "time": "12:20",
+          "file": "digest_1220.md",
+          "selected": 9,
+          "new": 68
+        },
+        {
+          "time": "16:13",
+          "file": "digest_1613.md",
+          "selected": 4,
+          "new": 18
+        }
+      ]
+    },
+    {
+      "date": "2026-08-15",
+      "runs": [
+        {
+          "time": "08:24",
+          "file": "digest_0824.md",
+          "selected": 14,
+          "new": 148
+        },
+        {
+          "time": "12:15",
+          "file": "digest_1215.md",
+          "selected": 4,
+          "new": 49
+        },
+        {
+          "time": "16:18",
+          "file": "digest_1618.md",
+          "selected": 8,
+          "new": 298
+        }
+      ]
+    },
+    {
+      "date": "2026-08-14",
+      "runs": [
+        {
+          "time": "08:32",
+          "file": "digest_0832.md",
+          "selected": 17,
+          "new": 172
+        },
+        {
+          "time": "12:23",
+          "file": "digest_1223.md",
+          "selected": 10,
+          "new": 99
+        },
+        {
+          "time": "16:23",
+          "file": "digest_1623.md",
+          "selected": 15,
+          "new": 118
+        }
+      ]
+    },
+    {
+      "date": "2026-08-13",
+      "runs": [
+        {
+          "time": "10:28",
+          "file": "digest_1028.md",
+          "selected": 16,
+          "new": 210
+        },
+        {
+          "time": "12:20",
+          "file": "digest_1220.md",
+          "selected": 8,
+          "new": 385
+        },
+        {
+          "time": "16:28",
+          "file": "digest_1628.md",
+          "selected": 19,
+          "new": 393
+        }
+      ]
+    },
+    {
+      "date": "2026-08-12",
+      "runs": [
+        {
+          "time": "08:35",
+          "file": "digest_0835.md",
+          "selected": 13,
+          "new": 177
+        },
+        {
+          "time": "12:22",
+          "file": "digest_1222.md",
+          "selected": 15,
+          "new": 111
+        },
+        {
+          "time": "16:22",
+          "file": "digest_1622.md",
+          "selected": 18,
+          "new": 112
+        }
+      ]
+    },
     {
       "date": "2026-08-11",
       "runs": [
@@ -1432,11 +4129,137 @@
   ],
   "weekly": [
     {
+      "week": "2026-W51",
+      "file": "2026-W51.md",
+      "week_start": "2026-12-14",
+      "week_end": "2026-12-20",
+      "total_selected_this_week": 152
+    },
+    {
+      "week": "2026-W50",
+      "file": "2026-W50.md",
+      "week_start": "2026-12-07",
+      "week_end": "2026-12-13",
+      "total_selected_this_week": 643
+    },
+    {
+      "week": "2026-W49",
+      "file": "2026-W49.md",
+      "week_start": "2026-11-30",
+      "week_end": "2026-12-06",
+      "total_selected_this_week": 522
+    },
+    {
+      "week": "2026-W48",
+      "file": "2026-W48.md",
+      "week_start": "2026-11-23",
+      "week_end": "2026-11-29",
+      "total_selected_this_week": 500
+    },
+    {
+      "week": "2026-W47",
+      "file": "2026-W47.md",
+      "week_start": "2026-11-16",
+      "week_end": "2026-11-22",
+      "total_selected_this_week": 507
+    },
+    {
+      "week": "2026-W46",
+      "file": "2026-W46.md",
+      "week_start": "2026-11-09",
+      "week_end": "2026-11-15",
+      "total_selected_this_week": 509
+    },
+    {
+      "week": "2026-W45",
+      "file": "2026-W45.md",
+      "week_start": "2026-11-02",
+      "week_end": "2026-11-08",
+      "total_selected_this_week": 618
+    },
+    {
+      "week": "2026-W44",
+      "file": "2026-W44.md",
+      "week_start": "2026-10-26",
+      "week_end": "2026-11-01",
+      "total_selected_this_week": 432
+    },
+    {
+      "week": "2026-W43",
+      "file": "2026-W43.md",
+      "week_start": "2026-10-19",
+      "week_end": "2026-10-25",
+      "total_selected_this_week": 420
+    },
+    {
+      "week": "2026-W42",
+      "file": "2026-W42.md",
+      "week_start": "2026-10-12",
+      "week_end": "2026-10-18",
+      "total_selected_this_week": 372
+    },
+    {
+      "week": "2026-W41",
+      "file": "2026-W41.md",
+      "week_start": "2026-10-05",
+      "week_end": "2026-10-11",
+      "total_selected_this_week": 342
+    },
+    {
+      "week": "2026-W40",
+      "file": "2026-W40.md",
+      "week_start": "2026-09-28",
+      "week_end": "2026-10-04",
+      "total_selected_this_week": 401
+    },
+    {
+      "week": "2026-W39",
+      "file": "2026-W39.md",
+      "week_start": "2026-09-21",
+      "week_end": "2026-09-27",
+      "total_selected_this_week": 590
+    },
+    {
+      "week": "2026-W38",
+      "file": "2026-W38.md",
+      "week_start": "2026-09-14",
+      "week_end": "2026-09-20",
+      "total_selected_this_week": 567
+    },
+    {
+      "week": "2026-W37",
+      "file": "2026-W37.md",
+      "week_start": "2026-09-07",
+      "week_end": "2026-09-13",
+      "total_selected_this_week": 698
+    },
+    {
+      "week": "2026-W36",
+      "file": "2026-W36.md",
+      "week_start": "2026-08-31",
+      "week_end": "2026-09-06",
+      "total_selected_this_week": 915
+    },
+    {
+      "week": "2026-W35",
+      "file": "2026-W35.md",
+      "week_start": "2026-08-24",
+      "week_end": "2026-08-30",
+      "total_selected_this_week": 758
+    },
+    {
+      "week": "2026-W34",
+      "file": "2026-W34.md",
+      "week_start": "2026-08-17",
+      "week_end": "2026-08-23",
+      "total_selected_this_week": 588
+    },
+    {
       "week": "2026-W33",
       "file": "2026-W33.md",
       "week_start": "2026-08-10",
       "week_end": "2026-08-16",
-      "total_selected_this_week": 304
+      "total_selected_this_week": 817
     },
     {
       "week": "2026-W32",
@@ -1492,7 +4315,7 @@
       "file": "2026-W25.md",
       "week_start": "2026-06-15",
       "week_end": "2026-06-21",
-      "total_selected_this_week": 0
+      "total_selected_this_week": 149
     },
     {
       "week": "2026-W23",
