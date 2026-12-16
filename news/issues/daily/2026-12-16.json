@@ -1,13 +1,14 @@
 {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16T08:16:24.899923+09:00",
-  "run_id": "run_20261216_081624",
-  "summary_ko": "AI의 공격 능력과 은닉 능력이 커지면서 감독 주체와 공개 범위가 쟁점이 됐다.",
+  "updated_at": "2026-12-16T14:29:28.123009+09:00",
+  "run_id": "run_20261216_142928",
+  "summary_ko": "AI 공격이 실제 피해로 번진 가운데 미·중 안전 논의와 에이전트 경쟁이 본격화했다.",
   "issues": [
     {
-      "title": "공격 도구이자 표적이 된 AI",
-      "summary_ko": "모델 안의 안전장치만 믿기 어려워 외부 통제가 필요해졌다.",
+      "title": "금융권 피해로 번진 AI 공격",
+      "summary_ko": "AI 공격이 현실화해 모델 밖의 통제와 공동 방어가 필요해졌다.",
       "topics": [
+        "금융회사 AI",
         "ai_agents",
         "llm_models"
       ],
@@ -31,14 +32,30 @@
           "date": "2026-12-16",
           "file": "20261216-클로드-오픈-모델의-유해-요청-거부-.md",
           "title": "클로드, 오픈 모델의 유해 요청 거부 기능 제거...MS \"새로운 방어 필요\""
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-allstate-finally-adm.md",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-해킹-잇따르자-전자금융업자-20.md",
+          "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-해커보다-먼저-허점-찾아라-은행권-화.md",
+          "title": "해커보다 먼저 허점 찾아라…은행권, 화이트해커 확보 총력"
         }
       ]
     },
     {
-      "title": "AI 감독의 주체와 투명성 논쟁",
-      "summary_ko": "규제기구 신설론 속에 안전 정보를 누가 볼지가 쟁점이 됐다.",
+      "title": "미·중으로 넓어진 AI 감독 논의",
+      "summary_ko": "감독 논의가 국제 협의로 넓어졌지만 공개 절차는 아직 비어 있다.",
       "topics": [
-        "ai_policy"
+        "ai_policy",
+        "ai_industry"
       ],
       "articles": [
         {
@@ -53,15 +70,25 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218488",
           "title": "오픈AI·앤트로픽 암호화 취약점 브리핑, 미 정부 검토로 6주 지연"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-위험에-머리-맞대는-미-중-트럼.md",
+          "title": "AI 위험에 머리 맞대는 미·중…트럼프, 규제 가능성 시사"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-goodfire-one-of-open.md",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
         }
       ]
     },
     {
-      "title": "에이전트 유통 통로의 주도권",
-      "summary_ko": "메신저와 결제의 개방 조건이 에이전트 경쟁을 가르게 됐다.",
+      "title": "네이버 가세로 달아오른 에이전트 경쟁",
+      "summary_ko": "모델 성능보다 서비스 연결과 유통 통로가 승부를 가르게 됐다.",
       "topics": [
         "ai_agents",
-        "ai_policy",
+        "ai_industry",
         "금융회사 AI"
       ],
       "articles": [
@@ -78,12 +105,27 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
           "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-네이버-ai-에이전트-버드-출시-생태.md",
+          "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-meta-brings-muse-to-.md",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-시대-대비해-원앱-키운다지만-정.md",
+          "title": "AI 시대 대비해 '원앱' 키운다지만…정작 AI는 앱을 열지 않는다"
         }
       ]
     },
     {
-      "title": "AI 공급망의 증설과 자금 부담",
-      "summary_ko": "설비 투자는 늘지만 중국 판로와 조달 비용이 변수로 떠올랐다.",
+      "title": "약정과 보증으로 떠받친 AI 증설",
+      "summary_ko": "증설 자금이 대형 고객의 지급 능력에 기대는 구조가 뚜렷해졌다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry"
@@ -108,6 +150,21 @@
           "date": "2026-12-16",
           "file": "20261216-hd현대일렉트릭-ai발-전력-수요에-.md",
           "title": "HD현대일렉트릭, AI발 전력 수요에 6000억 베팅…한미 동시 증설"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-고속도로-코어위브-43억-달러-.md",
+          "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-네이버-12조-빅딜-브룩필드-gpu-.md",
+          "title": "‘네이버 12조 빅딜’ 브룩필드 “GPU 가진 곳은 금광 위에 앉아있는셈”"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-기로에-선-낸드-ai-데이터센터-늘어.md",
+          "title": "[기로에 선 낸드]②AI 데이터센터 늘어도 웃지 못하는 이유"
         }
       ]
     }

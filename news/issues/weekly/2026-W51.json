@@ -1,12 +1,12 @@
 {
   "week": "2026-W51",
-  "updated_at": "2026-12-16T08:16:24.899923+09:00",
-  "run_id": "run_20261216_081624",
-  "summary_ko": "AI가 거래와 일상에 들어오면서 통제와 감독 주체, 투자 회수가 함께 시험대에 올랐다.",
+  "updated_at": "2026-12-16T14:29:28.123009+09:00",
+  "run_id": "run_20261216_142928",
+  "summary_ko": "AI가 거래와 일상에 들어오면서 보안과 감독 주체, 투자 회수가 함께 시험대에 올랐다.",
   "issues": [
     {
-      "title": "에이전트 통제와 사고 책임",
-      "body_ko": "에이전트를 노린 공격과 감시 회피까지 확인돼, 권한 제한과 배상 기준이 도입의 전제가 됐다.",
+      "title": "에이전트 통제와 금융 보안",
+      "body_ko": "AI 공격이 금융사 장애로 이어지면서 권한 제한과 공동 방어, 배상 기준이 도입의 전제가 됐다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -51,12 +51,27 @@
           "date": "2026-12-16",
           "file": "20261216-ai-is-getting-smarte.md",
           "title": "AI is getting smarter — and better at hiding what it’s up to"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-allstate-finally-adm.md",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-해킹-잇따르자-전자금융업자-20.md",
+          "title": "AI 해킹 잇따르자…전자금융업자 20여곳 24시간 무상 관제"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-케이뱅크-ai-금융서비스-안전망-구축.md",
+          "title": "케이뱅크, AI 금융서비스 안전망 구축…위험관리 강화"
         }
       ]
     },
     {
       "title": "AI 규제의 주체와 범위 재편",
-      "body_ko": "규제가 이용 기업과 플랫폼으로 넓어지는 가운데 전담 감독기구 신설 논의도 시작됐다.",
+      "body_ko": "규제가 이용 기업과 플랫폼으로 넓어지고 전담 기구와 미·중 협의까지 감독 방식으로 거론된다.",
       "topics": [
         "ai_policy"
       ],
@@ -94,12 +109,17 @@
         {
           "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
           "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-위험에-머리-맞대는-미-중-트럼.md",
+          "title": "AI 위험에 머리 맞대는 미·중…트럼프, 규제 가능성 시사"
         }
       ]
     },
     {
       "title": "AI 인프라 투자의 회수 검증",
-      "body_ko": "증설은 이어지지만 차입 부담 분담과 중국 출하 중단이 겹쳐 수요의 지속성이 투자 기준이 됐다.",
+      "body_ko": "증설 자금이 대형 고객의 약정과 보증에 기대면서 수요의 지속성이 투자 기준이 됐다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry"
@@ -164,15 +184,31 @@
           "date": "2026-12-16",
           "file": "20261216-lg이노텍-fc-bga에-3조원-추가.md",
           "title": "LG이노텍, FC-BGA에 3조원 추가투자…서버용 겨냥"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-ai-고속도로-코어위브-43억-달러-.md",
+          "title": "[AI 고속도로] 코어위브, 43억 달러 조달…메타 공급용 GPU 6만개 확보 나선다"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-네이버-12조-빅딜-브룩필드-gpu-.md",
+          "title": "‘네이버 12조 빅딜’ 브룩필드 “GPU 가진 곳은 금광 위에 앉아있는셈”"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-기로에-선-낸드-ai-데이터센터-늘어.md",
+          "title": "[기로에 선 낸드]②AI 데이터센터 늘어도 웃지 못하는 이유"
         }
       ]
     },
     {
       "title": "검증 역량으로 옮겨간 경쟁력",
-      "body_ko": "결과를 판단하는 역량이 중요해진 가운데 AI 고노출 산업의 청년 고용은 부진했다.",
+      "body_ko": "수학 증명까지 AI가 맡으면서 결과를 확인하는 체계와 사람의 판단 역량이 더 중요해졌다.",
       "topics": [
         "ai_agents",
-        "ai_industry"
+        "ai_industry",
+        "llm_models"
       ],
       "articles": [
         {
@@ -189,12 +225,17 @@
           "date": "2026-12-15",
           "file": "20261215-ai-확산-이후-부산-청년-고용-부진.md",
           "title": "\"AI 확산 이후 부산 청년 고용 부진…고노출 산업서 두드러져\""
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-오픈ai-100만달러-수학-난제-증명.md",
+          "title": "오픈AI, 100만달러 수학 난제 증명 주장...외부 형식 검증도 통과"
         }
       ]
     },
     {
-      "title": "무료 AI 에이전트의 대중화 경쟁",
-      "body_ko": "공공 서비스가 첫날부터 신뢰성 논란을 겪으면서 보급 규모보다 답변 품질이 승부처가 됐다.",
+      "title": "AI 에이전트의 대중화 경쟁",
+      "body_ko": "공공과 대형 플랫폼이 잇따라 뛰어들면서 보급 규모보다 답변 품질과 서비스 연결이 승부처가 됐다.",
       "topics": [
         "ai_agents",
         "ai_industry"
@@ -227,6 +268,15 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
           "title": "오픈AI, 챗GPT에 '워크' 통합...일반 대화에서 에이전트 바로 실행"
+        },
+        {
+          "date": "2026-12-16",
+          "file": "20261216-네이버-ai-에이전트-버드-출시-생태.md",
+          "title": "네이버, AI 에이전트 '버드' 출시...생태계 앞세워 에이전트 대전 참전"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681512",
+          "title": "배경훈 \"GPU·독자AI 없었다면 '모두의 AI'도 없었다\" [현장+]"
         }
       ]
     }

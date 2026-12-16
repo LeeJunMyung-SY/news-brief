@@ -5,8 +5,13 @@ runs_today:
     file: "digest_0816.md"
     selected: 24
     new: 960
+  - time: "14:29"
+    file: "digest_1429.md"
+    selected: 19
+    new: 148
 ---
 
 # 2026-12-16 다이제스트 인덱스
 
 - [08:16 회차](digest_0816.md) — 24개 선별 / 960개 신규
+- [14:29 회차](digest_1429.md) — 19개 선별 / 148개 신규
