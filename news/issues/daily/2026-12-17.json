@@ -1,8 +1,8 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T12:18:38.145749+09:00",
-  "run_id": "run_20261217_121838",
-  "summary_ko": "AI 안전과 인프라 자금이 법정과 의회를 넘어 금융 감독의 문제로 커졌다.",
+  "updated_at": "2026-12-17T16:19:48.932370+09:00",
+  "run_id": "run_20261217_161948",
+  "summary_ko": "AI 해킹이 은행 유출로 번지고 인프라 자금과 에이전트 표준 경쟁이 함께 달아올랐다.",
   "issues": [
     {
       "title": "자율 약속과 강제 검증이 맞선 AI 안전",
@@ -43,12 +43,16 @@
           "date": "2026-12-17",
           "file": "20261217-former-ai-researcher.md",
           "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218544",
+          "title": "구글, 제미나이가 10대 소녀에 가출 권유해 피소"
         }
       ]
     },
     {
       "title": "금융안정 위험으로 떠오른 AI 투자",
-      "summary_ko": "증설은 이어지지만 빚의 투명성과 상환 능력이 시험대에 올랐다.",
+      "summary_ko": "증설은 이어지지만 빚을 대는 조건과 상환 능력이 시험대에 올랐다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry"
@@ -98,15 +102,39 @@
           "date": "2026-12-17",
           "file": "20261217-gov-abbott-looks-to-.md",
           "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-wall-street-is-growi.md",
+          "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-네이버클라우드-ai-팩토리-중심-조직.md",
+          "title": "네이버클라우드, AI 팩토리 중심 조직 개편…내년 수익화 본격 추진"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-엔비디아-칩만-쓰겠다더니-스페이스x도.md",
+          "title": "엔비디아 칩만 쓰겠다더니...스페이스X도 자체 AI 칩 개발 나서"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-스틱-이온에-700억-투자-케이스케일.md",
+          "title": "스틱, 이온에 700억 투자…케이스케일업 펀드 '첫 집행'"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681635",
+          "title": "[기로에 선 낸드]③쌓을수록 늘어나는 공급…中 공세까지"
         }
       ]
     },
     {
-      "title": "스스로 적응하는 AI 해킹과 금융 불안",
-      "summary_ko": "방어용 모델이 나와도 공격 우려만으로 예금이 움직이는 단계가 됐다.",
+      "title": "은행 유출로 번진 AI 해킹 불안",
+      "summary_ko": "우려가 실제 유출로 이어져 방어용 AI와 보안 인재가 급해졌다.",
       "topics": [
-        "llm_models",
         "금융회사 AI",
+        "llm_models",
         "ai_policy"
       ],
       "articles": [
@@ -129,16 +157,31 @@
           "date": "2026-12-17",
           "file": "20261217-brits-flock-to-withd.md",
           "title": "Brits flock to withdraw cash as Burnham warns of AI-led attack on banks"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-우리은행도-해킹-4대-은행-모두-외부.md",
+          "title": "우리은행도 해킹…4대 은행 모두 '외부시스템' 뚫렸다"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-오픈ai-금융권-ai-보안-도입-촉구.md",
+          "title": "오픈AI, 금융권 AI 보안 도입 촉구…전문 인재 1000명 키운다"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-중국-연구원-아스트라로-타원곡선-암호.md",
+          "title": "중국 연구원, 아스트라로 타원곡선 암호 공격법 발견...\"암호 전환 서둘러야\""
         }
       ]
     },
     {
-      "title": "대리 권한을 넓히는 개인용 에이전트",
-      "summary_ko": "구매까지 맡게 되면서 이용자의 의도를 확인하는 장치가 필수가 됐다.",
+      "title": "기기와 표준으로 넓어지는 개인용 에이전트",
+      "summary_ko": "연결 규격 경쟁이 붙으며 이용자 의도 확인 장치가 필수가 됐다.",
       "topics": [
         "ai_agents",
         "ai_industry",
-        "금융회사 AI"
+        "physical_ai"
       ],
       "articles": [
         {
@@ -173,6 +216,21 @@
           "date": "2026-12-17",
           "file": "20261217-meta-s-muse-can-now-.md",
           "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-앤트로픽-arm-ai-하드웨어-연결-.md",
+          "title": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-대한항공-lgu-카뱅-등-20여-곳-.md",
+          "title": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 '포피' 합류"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-메타-ai-안경에-에이전트-뮤즈-탑재.md",
+          "title": "메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행"
         }
       ]
     }
