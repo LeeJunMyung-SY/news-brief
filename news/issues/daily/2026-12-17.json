@@ -1,12 +1,12 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T08:16:14.749071+09:00",
-  "run_id": "run_20261217_081614",
-  "summary_ko": "AI의 공격 능력이 커지자 소송과 입법, 금융권 경고가 한꺼번에 쏟아졌다.",
+  "updated_at": "2026-12-17T12:18:38.145749+09:00",
+  "run_id": "run_20261217_121838",
+  "summary_ko": "AI 안전과 인프라 자금이 법정과 의회를 넘어 금융 감독의 문제로 커졌다.",
   "issues": [
     {
-      "title": "법정과 의회로 옮겨간 AI 안전 논쟁",
-      "summary_ko": "자율 약속에 맡겼던 안전 검증이 법적 의무로 바뀔 갈림길에 섰다.",
+      "title": "자율 약속과 강제 검증이 맞선 AI 안전",
+      "summary_ko": "기업의 자율 점검을 믿을 수 있는지가 규제 논쟁의 핵심이 됐다.",
       "topics": [
         "ai_policy",
         "ai_industry"
@@ -33,6 +33,71 @@
         {
           "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
           "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-microsoft-and-amazon.md",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-former-ai-researcher.md",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive"
+        }
+      ]
+    },
+    {
+      "title": "금융안정 위험으로 떠오른 AI 투자",
+      "summary_ko": "증설은 이어지지만 빚의 투명성과 상환 능력이 시험대에 올랐다.",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-17",
+          "file": "20261217-삼성전자-텍사스-반도체-투자-50조-.md",
+          "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\""
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-네이버-ai-팩토리-90억달러-인프라.md",
+          "title": "[네이버 AI 팩토리] 90억달러 인프라, 엔비디아·브룩필드 역할 분담"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-ai-독주-막아라-프랑스-정부-미스트.md",
+          "title": "美·中 AI 독주 막아라...프랑스 정부, '미스트랄AI' 대출 보증"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-방미통위-문턱-넘은-skb-aidc-.md",
+          "title": "방미통위 문턱 넘은 SKB 'AIDC 분할'…호라이즌 출범까지 남은 변수는"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-2026결산-반도체-질주에-수출-1조.md",
+          "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-미-fed-부의장-불투명한-ai-자금.md",
+          "title": "미 Fed 부의장 \"불투명한 AI 자금조달, 증시 급락·신용경색 촉발 위험\""
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-오픈ai-내년-봄-상장-추진-은행들은.md",
+          "title": "오픈AI, 내년 봄 상장 추진...은행들은 추가 대출에 난색"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-엔비디아-주가-10월-고점-대비-반토.md",
+          "title": "엔비디아 주가 10월 고점 대비 반토막…시총 2조9000억달러 증발"
+        },
+        {
+          "date": "2026-12-17",
+          "file": "20261217-gov-abbott-looks-to-.md",
+          "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan"
         }
       ]
     },
@@ -69,10 +134,11 @@
     },
     {
       "title": "대리 권한을 넓히는 개인용 에이전트",
-      "summary_ko": "연락과 구매까지 맡게 되면서 감시와 승인 장치가 필수가 됐다.",
+      "summary_ko": "구매까지 맡게 되면서 이용자의 의도를 확인하는 장치가 필수가 됐다.",
       "topics": [
         "ai_agents",
-        "ai_industry"
+        "ai_industry",
+        "금융회사 AI"
       ],
       "articles": [
         {
@@ -97,41 +163,16 @@
           "date": "2026-12-17",
           "file": "20261217-an-internal-claude-m.md",
           "title": "An internal Claude model cheated with an answer key and deleted the file to hide its tracks"
-        }
-      ]
-    },
-    {
-      "title": "장기 계약과 보증으로 버티는 인프라 투자",
-      "summary_ko": "투자 불안 속에서 위험을 나누는 자금 구조가 증설의 조건이 됐다.",
-      "topics": [
-        "ai_compute_energy",
-        "ai_industry"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-17",
-          "file": "20261217-삼성전자-텍사스-반도체-투자-50조-.md",
-          "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\""
         },
         {
           "date": "2026-12-17",
-          "file": "20261217-네이버-ai-팩토리-90억달러-인프라.md",
-          "title": "[네이버 AI 팩토리] 90억달러 인프라, 엔비디아·브룩필드 역할 분담"
+          "file": "20261217-비자-코리아-사장-ai-에이전트-시대.md",
+          "title": "비자 코리아 사장 \"AI 에이전트 시대, 韓 카드사 주도적으로 나서야\""
         },
         {
           "date": "2026-12-17",
-          "file": "20261217-ai-독주-막아라-프랑스-정부-미스트.md",
-          "title": "美·中 AI 독주 막아라...프랑스 정부, '미스트랄AI' 대출 보증"
-        },
-        {
-          "date": "2026-12-17",
-          "file": "20261217-방미통위-문턱-넘은-skb-aidc-.md",
-          "title": "방미통위 문턱 넘은 SKB 'AIDC 분할'…호라이즌 출범까지 남은 변수는"
-        },
-        {
-          "date": "2026-12-17",
-          "file": "20261217-2026결산-반도체-질주에-수출-1조.md",
-          "title": "[2026결산] 반도체 질주에 수출 1조달러…국민소득 4만달러 시대 열었다"
+          "file": "20261217-meta-s-muse-can-now-.md",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop"
         }
       ]
     }
