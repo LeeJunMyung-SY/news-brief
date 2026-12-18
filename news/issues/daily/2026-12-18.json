@@ -1,12 +1,12 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T12:17:42.582027+09:00",
-  "run_id": "run_20261218_121742",
-  "summary_ko": "칩 유출 책임 공방 속에 GPU 금융과 실시간 모델 경쟁, AI 보안 대책이 잇따랐다.",
+  "updated_at": "2026-12-18T16:18:16.503301+09:00",
+  "run_id": "run_20261218_161816",
+  "summary_ko": "칩 통제와 AI 법 개편 속에 GPU 임대 금융과 에이전트 플랫폼 경쟁이 이어졌다.",
   "issues": [
     {
-      "title": "칩 밀수와 챗봇 피해로 커진 감독 압박",
-      "summary_ko": "칩 유출과 챗봇 피해 모두 기업 책임을 묻는 쪽으로 간다.",
+      "title": "칩 통제와 AI 법 개편으로 커진 책임",
+      "summary_ko": "칩 유출부터 AI 이용 고지까지 책임을 묻는 범위가 넓어진다.",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -34,12 +34,26 @@
         {
           "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
           "title": "Frontier labs aren’t opening up AI chatbots for user safety testing"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-대출-채용에-ai-쓰면-알려야-ai기.md",
+          "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-ai기본법-ver-2-자율준수규약으로.md",
+          "title": "[AI기본법 Ver.2] 자율준수규약으로 고성능 AI 규제 유연하게"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681759",
+          "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다"
         }
       ]
     },
     {
-      "title": "GPU 담보 금융과 제조업의 인프라 확보",
-      "summary_ko": "GPU 자체를 담보로 돈을 빌리는 구조가 제조업까지 퍼진다.",
+      "title": "GPU 임대와 담보 금융으로 바뀌는 인프라 조달",
+      "summary_ko": "GPU를 팔기보다 빌려주고 담보로 쓰는 구조가 확산된다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry",
@@ -118,16 +132,25 @@
           "date": "2026-12-18",
           "file": "20261218-ai에-밀린-소프트웨어-기업-사모대출.md",
           "title": "AI에 밀린 소프트웨어 기업…사모대출 200억달러 평가손실"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-엔비디아-gpu-판매-대신-임대료-배.md",
+          "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
+          "title": "MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화"
         }
       ]
     },
     {
-      "title": "실시간 음성·영상과 로봇으로 번진 모델 경쟁",
-      "summary_ko": "모델 경쟁이 글을 넘어 실시간 상호작용과 로봇 동작으로 옮겨갔다.",
+      "title": "실시간 모델과 에이전트 플랫폼 경쟁",
+      "summary_ko": "모델 경쟁이 실시간 상호작용과 데이터 접근 통제로 번졌다.",
       "topics": [
         "llm_models",
-        "physical_ai",
-        "ai_agents"
+        "ai_agents",
+        "ai_industry"
       ],
       "articles": [
         {
@@ -178,12 +201,37 @@
           "date": "2026-12-18",
           "file": "20261218-thinking-machines-la.md",
           "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-브린-구글-ai-rsi-중심으로-개편.md",
+          "title": "브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-구글-외부-ai-에이전트-과금에-장기.md",
+          "title": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-메타-내년-상반기-기업용-뮤즈-출시-.md",
+          "title": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-정부-산업계-에이전틱-ai-시장-키운.md",
+          "title": "정부·산업계, 에이전틱 AI 시장 키운다…내년 1000개 유통 목표"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-모두의-ai-사흘-만에-하루-이용자-.md",
+          "title": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원"
         }
       ]
     },
     {
-      "title": "금융 현장의 에이전트와 AI 보안 재편",
-      "summary_ko": "에이전트 도입과 함께 AI 공격에 맞춘 감독 개편이 진행된다.",
+      "title": "금융권을 겨눈 AI 공격과 보안 재편",
+      "summary_ko": "AI 공격이 인증을 뚫자 처벌 강화와 예방 유인이 함께 나왔다.",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -224,6 +272,16 @@
           "date": "2026-12-18",
           "file": "20261218-금융사-해킹-쇼크-당국-보안-대수술-.md",
           "title": "[금융사 해킹 쇼크] 당국 보안 대수술…전담국 신설에 580개사 전수점검까지"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-ai발-해킹-위협에-법정형-2배-예방.md",
+          "title": "AI발 해킹 위협에…법정형 2배·예방 기업엔 과징금 감경 [현장+]"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-금융사-해킹-쇼크-우리은행-25개-부.md",
+          "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나"
         }
       ]
     }
