@@ -1,8 +1,8 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18T08:21:33.926366+09:00",
-  "run_id": "run_20261218_082133",
-  "summary_ko": "칩 유출 책임 공방 속에 메모리 호황과 음성·영상 모델 경쟁이 달아올랐다.",
+  "updated_at": "2026-12-18T12:17:42.582027+09:00",
+  "run_id": "run_20261218_121742",
+  "summary_ko": "칩 유출 책임 공방 속에 GPU 금융과 실시간 모델 경쟁, AI 보안 대책이 잇따랐다.",
   "issues": [
     {
       "title": "칩 밀수와 챗봇 피해로 커진 감독 압박",
@@ -38,11 +38,12 @@
       ]
     },
     {
-      "title": "메모리 호황과 우회 조달로 버티는 인프라",
-      "summary_ko": "공급 부족이 이어지며 빌리고 보증하는 자금 구조가 퍼진다.",
+      "title": "GPU 담보 금융과 제조업의 인프라 확보",
+      "summary_ko": "GPU 자체를 담보로 돈을 빌리는 구조가 제조업까지 퍼진다.",
       "topics": [
         "ai_compute_energy",
-        "ai_industry"
+        "ai_industry",
+        "금융회사 AI"
       ],
       "articles": [
         {
@@ -92,6 +93,31 @@
         {
           "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
           "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-현대차그룹-새만금-ai-데이터센터에-.md",
+          "title": "현대차그룹, 새만금 AI 데이터센터에 10조원 투입…내년 3월 착공"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-산은-현대차-국내-첫-2-2조-gpu.md",
+          "title": "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\""
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-기로에-선-낸드-80조-베팅한-sk하.md",
+          "title": "[기로에 선 낸드]④80조 베팅한 SK하이닉스…삼성도 깊어지는 고민"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-광주서-패키징-송도서-테스트-앰코-a.md",
+          "title": "광주서 패키징·송도서 테스트…앰코, AI 반도체 후공정 생산체계 구축"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-ai에-밀린-소프트웨어-기업-사모대출.md",
+          "title": "AI에 밀린 소프트웨어 기업…사모대출 200억달러 평가손실"
         }
       ]
     },
@@ -142,16 +168,26 @@
           "date": "2026-12-18",
           "file": "20261218-anthropic-publishes-.md",
           "title": "Anthropic publishes hundreds of AI-generated biology hypotheses"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-앤트로픽-클로드-실시간-통역-도입-퀵.md",
+          "title": "앤트로픽, 클로드 실시간 통역 도입…'퀵 라이트' 기능도"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-thinking-machines-la.md",
+          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it"
         }
       ]
     },
     {
-      "title": "금융 현장에 들어온 에이전트와 AI 공격",
-      "summary_ko": "에이전트 도입과 AI 공격 대비가 금융권에서 함께 진행된다.",
+      "title": "금융 현장의 에이전트와 AI 보안 재편",
+      "summary_ko": "에이전트 도입과 함께 AI 공격에 맞춘 감독 개편이 진행된다.",
       "topics": [
         "금융회사 AI",
         "ai_agents",
-        "ai_workforce_training"
+        "ai_policy"
       ],
       "articles": [
         {
@@ -178,6 +214,16 @@
           "date": "2026-12-18",
           "file": "20261218-ai에-대한-불안감-더-깊어진다.md",
           "title": "AI에 대한 불안감 더 깊어진다"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-ai-해킹에-ai로-맞선다-정부-보안.md",
+          "title": "AI 해킹에 AI로 맞선다…정부 보안 특파모 내년 1월 가동"
+        },
+        {
+          "date": "2026-12-18",
+          "file": "20261218-금융사-해킹-쇼크-당국-보안-대수술-.md",
+          "title": "[금융사 해킹 쇼크] 당국 보안 대수술…전담국 신설에 580개사 전수점검까지"
         }
       ]
     }
