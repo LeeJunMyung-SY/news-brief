@@ -1,12 +1,12 @@
 {
   "week": "2026-W51",
-  "updated_at": "2026-12-18T16:18:16.503301+09:00",
-  "run_id": "run_20261218_161816",
-  "summary_ko": "AI 공격과 칩 유출 책임 공방 속에 AI 법 개편과 인프라 금융 실험이 이어졌다.",
+  "updated_at": "2026-12-19T08:22:36.607523+09:00",
+  "run_id": "run_20261219_082236",
+  "summary_ko": "AI 공격과 칩 통제 책임 공방 속에 저가 모델 경쟁과 인프라 자금 검증이 이어졌다.",
   "issues": [
     {
       "title": "에이전트 통제와 금융 보안",
-      "body_ko": "AI 공격이 은행 인증을 뚫고 유출로 번지자 정부가 처벌 강화와 전담 감독으로 대응에 나섰다.",
+      "body_ko": "AI 공격이 은행과 공공 플랫폼을 뚫자 처벌 강화와 에이전트 접근 차단이 잇따랐다.",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -161,12 +161,36 @@
           "date": "2026-12-18",
           "file": "20261218-금융사-해킹-쇼크-우리은행-25개-부.md",
           "title": "[금융사 해킹 쇼크] 우리은행, 25개 부서 머리 맞댔는데…왜 뚫렸나"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-google-will-ban-ai-a.md",
+          "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027"
+        },
+        {
+          "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+          "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-staying-in-the-loop-.md",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-ai-정부-실험실-해킹에-개발과제-6.md",
+          "title": "'AI 정부 실험실' 해킹에 개발과제 69개 유출…행안부 “보안 관리 강화”"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-microsoft-moves-up-i.md",
+          "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
         }
       ]
     },
     {
       "title": "AI 규제의 주체와 범위 재편",
-      "body_ko": "소송과 칩 통제 청문회에 국내 AI기본법 개편까지 겹치며 이용 기업으로 책임이 넓어졌다.",
+      "body_ko": "칩 우회 제재가 클라우드로 번지고 AI기본법 개편은 이해관계 충돌에 부딪혔다.",
       "topics": [
         "ai_policy"
       ],
@@ -288,12 +312,36 @@
         {
           "url": "https://www.bloter.net/news/articleView.html?idxno=681759",
           "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-commerce-blacklists-.md",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-nvidia-is-making-ai-.md",
+          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show"
+        },
+        {
+          "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+          "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-ai-기본법-개정-놓고-산업계-시민사.md",
+          "title": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-구글-메타-삼성-만난-개인정보위-ai.md",
+          "title": "구글·메타·삼성 만난 개인정보위…AI 안경 촬영 표시 권고 [현장+]"
         }
       ]
     },
     {
       "title": "AI 인프라 투자의 회수 검증",
-      "body_ko": "부채 경고 속에 GPU 담보·임대 같은 우회 조달이 늘고 유료 전환 둔화로 수익화 의문이 커졌다.",
+      "body_ko": "연구소 가치는 치솟았지만 GPU 임대 사업자 자금난과 대안 칩 확산이 수익성을 시험한다.",
       "topics": [
         "ai_compute_energy",
         "ai_industry"
@@ -552,12 +600,48 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
           "title": "MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-anthropic-soars-12-t.md",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+        },
+        {
+          "url": "https://www.hankyung.com/article/2026121895541",
+          "title": "'자금난' 네오클라우드, AI 생태계 약한 고리 됐다"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-엔비디아-칩-너무-비싸-빅테크-자체-.md",
+          "title": "\"엔비디아 칩 너무 비싸\"…빅테크, 자체 가성비칩 쏟아낸다"
+        },
+        {
+          "url": "https://www.hankyung.com/article/2026121895551",
+          "title": "엔비디아 '빈틈' 파고드는 韓NPU"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-메모리-없어서-못판다-역대급-실적-마.md",
+          "title": "“메모리 없어서 못판다” 역대급 실적 마이크론의 자신감…“삼전닉스도 끄떡 없다”"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-엔비디아가-찾은-삼성전기-세종사업장서.md",
+          "title": "'엔비디아가 찾은' 삼성전기, 세종사업장서 '루빈'용 패키지 기판 샘플 투입 개시"
+        },
+        {
+          "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+          "title": "The shocking methane math of the data center boom"
         }
       ]
     },
     {
       "title": "검증 역량으로 옮겨간 경쟁력",
-      "body_ko": "AI 성과를 전문가가 검증하고 AI 인재 보상이 오르며 결과를 확인하는 역량이 중요해졌다.",
+      "body_ko": "AI 성과를 전문가가 검증하고 사료 분석까지 넓어지며 결과를 확인하는 역량이 중요해졌다.",
       "topics": [
         "ai_agents",
         "ai_workforce_training",
@@ -627,12 +711,16 @@
           "date": "2026-12-18",
           "file": "20261218-채용-한파에도-ai-엔지니어-몸값-상.md",
           "title": "채용 한파에도 AI 엔지니어 몸값 상승...미국 중위 연봉 20만달러 돌파"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+          "title": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정"
         }
       ]
     },
     {
       "title": "AI 에이전트의 대중화 경쟁",
-      "body_ko": "무료 개방과 기업용 확장에 데이터 접근 과금까지 더해지며 플랫폼 통제권이 승부처가 됐다.",
+      "body_ko": "저가 고성능 모델과 실시간 음성·영상이 더해지며 에이전트 보급 경쟁이 비용 싸움으로 번졌다.",
       "topics": [
         "ai_agents",
         "ai_industry",
@@ -787,6 +875,45 @@
           "date": "2026-12-18",
           "file": "20261218-브린-구글-ai-rsi-중심으로-개편.md",
           "title": "브린, 구글 AI 'RSI' 중심으로 개편...핵심 연구진 잇따라 이탈"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-google-launches-gemi.md",
+          "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-mistral-5-flash-scor.md",
+          "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-introducing-gpt-live.md",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-meta-s-new-voice-mod.md",
+          "title": "Meta's new voice model keeps talking while a text model does the heavy lifting"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-perplexity-wades-int.md",
+          "title": "Perplexity wades into the AI coding wars with model-agnostic agents"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681864",
+          "title": "AI 에이전트 '위임근육' 키우자는 피클…\"인프라 구축 과제\""
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-모두의-ai-일평균-활성-이용자-63.md",
+          "title": "모두의 AI, 일평균 활성 이용자 63만명…120만 다운로드"
+        },
+        {
+          "date": "2026-12-19",
+          "file": "20261219-오픈ai-첫-ai-스피커-출시-내년-.md",
+          "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진"
         }
       ]
     }
