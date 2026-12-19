@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T03:17:24+00:00",
+  "generated_at": "2026-12-19T07:13:33+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2012,
+      "count": 2013,
       "latest_date": "2026-12-19"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4658,
+      "count": 4659,
       "latest_date": "2026-12-19"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2119,
+      "count": 2120,
       "latest_date": "2026-12-19"
     },
     {
@@ -68,7 +68,7 @@
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 783,
+      "count": 784,
       "latest_date": "2026-12-19"
     },
     {
@@ -165,6 +165,21 @@
         ],
         "source": "The Decoder WebFetch fallback",
         "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/"
+      },
+      {
+        "date": "2026-12-19",
+        "file": "20261219-고객이-쓸수록-비용-늘어나는-ai-s.md",
+        "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마",
+        "importance": 6,
+        "tags": [
+          "#pricing",
+          "#saas",
+          "#business-model",
+          "#ai-agents",
+          "#inference-cost"
+        ],
+        "source": "블로터 WebFetch fallback",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681702"
       },
       {
         "date": "2026-12-19",
@@ -51079,6 +51094,21 @@
       },
       {
         "date": "2026-12-19",
+        "file": "20261219-개보위-스마트-글래스-개인정보-보호-.md",
+        "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간",
+        "importance": 6,
+        "tags": [
+          "#privacy",
+          "#regulation",
+          "#smart-glasses",
+          "#ai-device",
+          "#korea"
+        ],
+        "source": "ZDNet Korea WebFetch fallback",
+        "url": "https://zdnet.co.kr/view/?no=20261219144744"
+      },
+      {
+        "date": "2026-12-19",
         "file": "20261219-구글-메타-삼성-만난-개인정보위-ai.md",
         "title": "구글·메타·삼성 만난 개인정보위…AI 안경 촬영 표시 권고 [현장+]",
         "importance": 6,
@@ -81684,6 +81714,21 @@
         ],
         "source": "AI타임스 WebFetch fallback",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218635"
+      },
+      {
+        "date": "2026-12-19",
+        "file": "20261219-고객이-쓸수록-비용-늘어나는-ai-s.md",
+        "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마",
+        "importance": 6,
+        "tags": [
+          "#pricing",
+          "#saas",
+          "#business-model",
+          "#ai-agents",
+          "#inference-cost"
+        ],
+        "source": "블로터 WebFetch fallback",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681702"
       },
       {
         "date": "2026-12-19",
@@ -201810,6 +201855,21 @@
     "physical_ai": [
       {
         "date": "2026-12-19",
+        "file": "20261219-개보위-스마트-글래스-개인정보-보호-.md",
+        "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간",
+        "importance": 6,
+        "tags": [
+          "#privacy",
+          "#regulation",
+          "#smart-glasses",
+          "#ai-device",
+          "#korea"
+        ],
+        "source": "ZDNet Korea WebFetch fallback",
+        "url": "https://zdnet.co.kr/view/?no=20261219144744"
+      },
+      {
+        "date": "2026-12-19",
         "file": "20261219-구글-메타-삼성-만난-개인정보위-ai.md",
         "title": "구글·메타·삼성 만난 개인정보위…AI 안경 촬영 표시 권고 [현장+]",
         "importance": 6,
@@ -228808,7 +228868,7 @@
       {
         "date": "2026-12-19",
         "title": "칩·보안 통제와 연구소 안전 책임",
-        "summary": "칩 감시와 보안 대비 속에 연구소의 안전·공익 책임 요구도 커졌다.",
+        "summary": "칩 감시와 AI 기기 기준 속에 연구소의 안전 책임 요구도 커졌다.",
         "articles": [
           {
             "date": "2026-12-19",
@@ -228853,13 +228913,18 @@
             "date": "2026-12-19",
             "file": "20261219-오픈ai-공익법인-전환-후-첫-공익-.md",
             "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개"
+          },
+          {
+            "date": "2026-12-19",
+            "file": "20261219-개보위-스마트-글래스-개인정보-보호-.md",
+            "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간"
           }
         ]
       },
       {
         "date": "2026-12-19",
         "title": "가치 급등과 자금난이 공존하는 인프라",
-        "summary": "연구소 가치는 치솟지만 인프라 사업자의 자금 부담은 커졌다.",
+        "summary": "연구소 가치는 치솟지만 인프라와 SW 기업의 비용 부담은 커졌다.",
         "articles": [
           {
             "date": "2026-12-19",
@@ -228901,6 +228966,11 @@
             "date": "2026-12-19",
             "file": "20261219-오픈ai-첫-ai-스피커-출시-내년-.md",
             "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진"
+          },
+          {
+            "date": "2026-12-19",
+            "file": "20261219-고객이-쓸수록-비용-늘어나는-ai-s.md",
+            "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마"
           }
         ]
       },
@@ -241038,7 +241108,7 @@
       {
         "date": "2026-12-19",
         "title": "칩·보안 통제와 연구소 안전 책임",
-        "summary": "칩 감시와 보안 대비 속에 연구소의 안전·공익 책임 요구도 커졌다.",
+        "summary": "칩 감시와 AI 기기 기준 속에 연구소의 안전 책임 요구도 커졌다.",
         "articles": [
           {
             "date": "2026-12-19",
@@ -241083,6 +241153,11 @@
             "date": "2026-12-19",
             "file": "20261219-오픈ai-공익법인-전환-후-첫-공익-.md",
             "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개"
+          },
+          {
+            "date": "2026-12-19",
+            "file": "20261219-개보위-스마트-글래스-개인정보-보호-.md",
+            "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간"
           }
         ]
       },
@@ -250154,7 +250229,7 @@
       {
         "date": "2026-12-19",
         "title": "칩·보안 통제와 연구소 안전 책임",
-        "summary": "칩 감시와 보안 대비 속에 연구소의 안전·공익 책임 요구도 커졌다.",
+        "summary": "칩 감시와 AI 기기 기준 속에 연구소의 안전 책임 요구도 커졌다.",
         "articles": [
           {
             "date": "2026-12-19",
@@ -250199,13 +250274,18 @@
             "date": "2026-12-19",
             "file": "20261219-오픈ai-공익법인-전환-후-첫-공익-.md",
             "title": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개"
+          },
+          {
+            "date": "2026-12-19",
+            "file": "20261219-개보위-스마트-글래스-개인정보-보호-.md",
+            "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간"
           }
         ]
       },
       {
         "date": "2026-12-19",
         "title": "가치 급등과 자금난이 공존하는 인프라",
-        "summary": "연구소 가치는 치솟지만 인프라 사업자의 자금 부담은 커졌다.",
+        "summary": "연구소 가치는 치솟지만 인프라와 SW 기업의 비용 부담은 커졌다.",
         "articles": [
           {
             "date": "2026-12-19",
@@ -250247,6 +250327,11 @@
             "date": "2026-12-19",
             "file": "20261219-오픈ai-첫-ai-스피커-출시-내년-.md",
             "title": "오픈AI, 첫 AI 스피커 출시 내년 3~4월로 연기...기업용 기능도 추진"
+          },
+          {
+            "date": "2026-12-19",
+            "file": "20261219-고객이-쓸수록-비용-늘어나는-ai-s.md",
+            "title": "고객이 쓸수록 비용 늘어나는 AI…SW기업의 딜레마"
           }
         ]
       },
