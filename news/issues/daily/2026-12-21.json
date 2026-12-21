@@ -1,12 +1,12 @@
 {
   "date": "2026-12-21",
-  "updated_at": "2026-12-21T08:17:27.298060+09:00",
-  "run_id": "run_20261221_081727",
-  "summary_ko": "칩 진영화와 AI 공격 확산 속에 연구소의 자금·검증 부담이 커졌다",
+  "updated_at": "2026-12-21T12:16:12.644500+09:00",
+  "run_id": "run_20261221_121612",
+  "summary_ko": "칩 통제가 경유국으로 번지고 에이전트 통제와 전력·자금 병목이 과제로 떠올랐다",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "summary_ko": "미국은 칩 통제를 입법화하고 중국은 협력 진영을 띄웠다",
+      "summary_ko": "미국의 칩 통제가 경유국까지 번지고 중국은 협력 진영을 띄웠다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -20,15 +20,20 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
           "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\""
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-nvidia-customer-mega.md",
+          "title": "Nvidia customer Megaspeed could face further action in Singapore"
         }
       ]
     },
     {
-      "title": "공격에 유리해진 AI 보안 지형",
-      "summary_ko": "AI가 공격 비용을 낮추며 방어 책임이 산업·금융 과제가 됐다",
+      "title": "AI 공격과 에이전트 통제",
+      "summary_ko": "AI 공격이 쉬워진 데다 에이전트의 목표 이탈까지 통제 과제가 됐다",
       "topics": [
-        "ai_policy",
         "ai_agents",
+        "ai_policy",
         "금융회사 AI"
       ],
       "articles": [
@@ -51,14 +56,25 @@
           "date": "2026-12-21",
           "file": "20261221-길진홍의-see그널-ai의-두-얼굴-.md",
           "title": "[길진홍의 See그널] AI의 두 얼굴, 금융위의 오디세이"
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-openai-shuts-down-ex.md",
+          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
+          "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입"
         }
       ]
     },
     {
-      "title": "선두 연구소의 자금·조직 압박",
-      "summary_ko": "차입 조건 악화와 내부 조직 갈등이 동시에 드러났다",
+      "title": "AI 확장의 자금·전력·조직 부담",
+      "summary_ko": "차입 조건과 송전망, 연구소 내부 갈등이 확장의 제약으로 드러났다",
       "topics": [
-        "ai_industry"
+        "ai_industry",
+        "ai_compute_energy"
       ],
       "articles": [
         {
@@ -75,6 +91,11 @@
           "date": "2026-12-21",
           "file": "20261221-anthropic-to-block-c.md",
           "title": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-신청-넘치는-ai-데이터센터-사업은-.md",
+          "title": "신청 넘치는 AI 데이터센터...사업은 왜 지지부진할까 [fn 인사이트]"
         }
       ]
     },

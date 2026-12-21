@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T23:17:28+00:00",
+  "generated_at": "2026-12-21T03:16:13+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2028,
+      "count": 2030,
       "latest_date": "2026-12-21"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1618,
+      "count": 1620,
       "latest_date": "2026-12-21"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4669,
+      "count": 4670,
       "latest_date": "2026-12-21"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2136,
+      "count": 2138,
       "latest_date": "2026-12-21"
     },
     {
@@ -54,22 +54,22 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 136,
-      "latest_date": "2026-12-20"
+      "count": 137,
+      "latest_date": "2026-12-21"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1512,
+      "count": 1514,
       "latest_date": "2026-12-21"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 788,
-      "latest_date": "2026-12-20"
+      "count": 791,
+      "latest_date": "2026-12-21"
     },
     {
       "key": "physical_ai_robotics",
@@ -95,6 +95,20 @@
   ],
   "articles": {
     "ai_agents": [
+      {
+        "date": "2026-12-21",
+        "file": "20261221-openai-shuts-down-ex.md",
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#ai-agents",
+          "#alignment",
+          "#openai"
+        ],
+        "source": "CNBC Technology WebFetch fallback",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+      },
       {
         "date": "2026-12-21",
         "file": "20261221-ai-모델-신작-퍼플렉시티의-다중-에.md",
@@ -183,6 +197,20 @@
         ],
         "source": "The Decoder WebFetch fallback",
         "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
+        "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#ai-agents",
+          "#security-operations",
+          "#korea"
+        ],
+        "source": "블로터 WebFetch fallback",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=681946"
       },
       {
         "date": "2026-12-20",
@@ -29536,6 +29564,20 @@
     "llm_models": [
       {
         "date": "2026-12-21",
+        "file": "20261221-openai-shuts-down-ex.md",
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#ai-agents",
+          "#alignment",
+          "#openai"
+        ],
+        "source": "CNBC Technology WebFetch fallback",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
+      },
+      {
+        "date": "2026-12-21",
         "file": "20261221-ai-모델-신작-퍼플렉시티의-다중-에.md",
         "title": "[AI 모델 신작] 퍼플렉시티의 다중 에이전트 연구 AI 등 5종",
         "importance": 7,
@@ -29607,6 +29649,20 @@
         ],
         "source": "AI타임스 WebFetch fallback",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218665"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-코난테크놀로지-ai-검색용-1-55b.md",
+        "title": "코난테크놀로지, AI 검색용 1.55B 경량 임베딩 모델 공개",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#embedding",
+          "#multimodal",
+          "#open-weights"
+        ],
+        "source": "AI타임스 WebFetch fallback",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218672"
       },
       {
         "date": "2026-12-20",
@@ -51431,6 +51487,34 @@
         ],
         "source": "The Decoder WebFetch fallback",
         "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-nvidia-customer-mega.md",
+        "title": "Nvidia customer Megaspeed could face further action in Singapore",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#ai-chips",
+          "#nvidia",
+          "#singapore"
+        ],
+        "source": "CNBC Technology WebFetch fallback",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-배경훈-부총리-2030년-피지컬-ai.md",
+        "title": "배경훈 부총리 '2030년 피지컬 AI 1강…승부처는 데이터'",
+        "importance": 7,
+        "tags": [
+          "#physical-ai",
+          "#government-policy",
+          "#robot-data",
+          "#korea"
+        ],
+        "source": "ZDNet Korea WebFetch fallback",
+        "url": "https://zdnet.co.kr/view/?no=20261221110421"
       },
       {
         "date": "2026-12-21",
@@ -82358,6 +82442,20 @@
         ],
         "source": "The Decoder WebFetch fallback",
         "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-카카오-kaist와-ai-가치-측정-.md",
+        "title": "카카오, KAIST와 AI 가치 측정 지표 'STEPS' 개발…올해 사회경제적 가치 5506억원 추산",
+        "importance": 6,
+        "tags": [
+          "#ai-roi",
+          "#measurement",
+          "#kakao",
+          "#kaist"
+        ],
+        "source": "전자신문 IT WebFetch fallback",
+        "url": "https://www.etnews.com/20261221000184"
       },
       {
         "date": "2026-12-20",
@@ -159414,6 +159512,20 @@
       },
       {
         "date": "2026-12-21",
+        "file": "20261221-nvidia-customer-mega.md",
+        "title": "Nvidia customer Megaspeed could face further action in Singapore",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#ai-chips",
+          "#nvidia",
+          "#singapore"
+        ],
+        "source": "CNBC Technology WebFetch fallback",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+      },
+      {
+        "date": "2026-12-21",
         "file": "20261221-openai-shows-the-ai-.md",
         "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
         "importance": 7,
@@ -159426,6 +159538,20 @@
         ],
         "source": "The Decoder WebFetch fallback",
         "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-신청-넘치는-ai-데이터센터-사업은-.md",
+        "title": "신청 넘치는 AI 데이터센터...사업은 왜 지지부진할까 [fn 인사이트]",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#power-grid",
+          "#ai-infrastructure",
+          "#korea"
+        ],
+        "source": "파이낸셜뉴스 경제 WebFetch fallback",
+        "url": "https://www.fnnews.com/news/202612181516279166"
       },
       {
         "date": "2026-12-19",
@@ -202715,6 +202841,48 @@
     ],
     "physical_ai": [
       {
+        "date": "2026-12-21",
+        "file": "20261221-배경훈-부총리-2030년-피지컬-ai.md",
+        "title": "배경훈 부총리 '2030년 피지컬 AI 1강…승부처는 데이터'",
+        "importance": 7,
+        "tags": [
+          "#physical-ai",
+          "#government-policy",
+          "#robot-data",
+          "#korea"
+        ],
+        "source": "ZDNet Korea WebFetch fallback",
+        "url": "https://zdnet.co.kr/view/?no=20261221110421"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-기아도-ces-로봇-대전에-가세-삼성.md",
+        "title": "기아도 CES 로봇 대전에 가세…삼성·LG와 'K-로봇' 무대 나선다",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#ces-2027",
+          "#robotics",
+          "#korea"
+        ],
+        "source": "AI타임스 WebFetch fallback",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218675"
+      },
+      {
+        "date": "2026-12-21",
+        "file": "20261221-서울택시조합-자율주행-로보택시-상용화.md",
+        "title": "서울택시조합, 자율주행 로보택시 상용화 추진…공동사업법인 설립 검토",
+        "importance": 6,
+        "tags": [
+          "#robotaxi",
+          "#autonomous-driving",
+          "#mobility",
+          "#korea"
+        ],
+        "source": "전자신문 IT WebFetch fallback",
+        "url": "https://www.etnews.com/20261221000201"
+      },
+      {
         "date": "2026-12-20",
         "file": "20261220-lg이노텍-ces-2027서-로봇용-.md",
         "title": "LG이노텍, CES 2027서 로봇용 핵심 부품 대거 공개…피지컬 AI 공략",
@@ -214218,6 +214386,20 @@
     ],
     "ai_workforce_training": [
       {
+        "date": "2026-12-21",
+        "file": "20261221-대학생-2만명-ai-기본교육-수강-내.md",
+        "title": "대학생 2만명 AI 기본교육 수강…내년 40개 대학 지원",
+        "importance": 6,
+        "tags": [
+          "#ai-education",
+          "#ai-literacy",
+          "#university",
+          "#korea"
+        ],
+        "source": "전자신문 IT WebFetch fallback",
+        "url": "https://www.etnews.com/20261221000069"
+      },
+      {
         "date": "2026-12-20",
         "file": "20261220-ai-노출-높은-직종서-청년-고용-줄.md",
         "title": "AI 노출 높은 직종서 청년 고용 줄었다…세대별 온도차",
@@ -216180,7 +216362,7 @@
       {
         "date": "2026-12-21",
         "title": "AI 기술의 진영화",
-        "summary": "미국은 칩 통제를 입법화하고 중국은 협력 진영을 띄웠다",
+        "summary": "미국의 칩 통제가 경유국까지 번지고 중국은 협력 진영을 띄웠다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -216190,13 +216372,18 @@
           {
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
             "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\""
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-nvidia-customer-mega.md",
+            "title": "Nvidia customer Megaspeed could face further action in Singapore"
           }
         ]
       },
       {
         "date": "2026-12-21",
-        "title": "공격에 유리해진 AI 보안 지형",
-        "summary": "AI가 공격 비용을 낮추며 방어 책임이 산업·금융 과제가 됐다",
+        "title": "AI 공격과 에이전트 통제",
+        "summary": "AI 공격이 쉬워진 데다 에이전트의 목표 이탈까지 통제 과제가 됐다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -216217,6 +216404,16 @@
             "date": "2026-12-21",
             "file": "20261221-길진홍의-see그널-ai의-두-얼굴-.md",
             "title": "[길진홍의 See그널] AI의 두 얼굴, 금융위의 오디세이"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-openai-shuts-down-ex.md",
+            "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
+            "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입"
           }
         ]
       },
@@ -225408,7 +225605,7 @@
       {
         "date": "2026-12-21",
         "title": "AI 기술의 진영화",
-        "summary": "미국은 칩 통제를 입법화하고 중국은 협력 진영을 띄웠다",
+        "summary": "미국의 칩 통제가 경유국까지 번지고 중국은 협력 진영을 띄웠다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -225418,6 +225615,38 @@
           {
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
             "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\""
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-nvidia-customer-mega.md",
+            "title": "Nvidia customer Megaspeed could face further action in Singapore"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-21",
+        "title": "AI 확장의 자금·전력·조직 부담",
+        "summary": "차입 조건과 송전망, 연구소 내부 갈등이 확장의 제약으로 드러났다",
+        "articles": [
+          {
+            "date": "2026-12-21",
+            "file": "20261221-nervous-lenders-are-.md",
+            "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-오픈ai-연구-안전-조직-통합-5개월.md",
+            "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-anthropic-to-block-c.md",
+            "title": "Anthropic to block Claude from being used to pretrain new AI models"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-신청-넘치는-ai-데이터센터-사업은-.md",
+            "title": "신청 넘치는 AI 데이터센터...사업은 왜 지지부진할까 [fn 인사이트]"
           }
         ]
       },
@@ -232286,8 +232515,8 @@
     "ai_agents": [
       {
         "date": "2026-12-21",
-        "title": "공격에 유리해진 AI 보안 지형",
-        "summary": "AI가 공격 비용을 낮추며 방어 책임이 산업·금융 과제가 됐다",
+        "title": "AI 공격과 에이전트 통제",
+        "summary": "AI 공격이 쉬워진 데다 에이전트의 목표 이탈까지 통제 과제가 됐다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -232308,6 +232537,16 @@
             "date": "2026-12-21",
             "file": "20261221-길진홍의-see그널-ai의-두-얼굴-.md",
             "title": "[길진홍의 See그널] AI의 두 얼굴, 금융위의 오디세이"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-openai-shuts-down-ex.md",
+            "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
+            "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입"
           }
         ]
       },
@@ -240790,8 +241029,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-21",
-        "title": "공격에 유리해진 AI 보안 지형",
-        "summary": "AI가 공격 비용을 낮추며 방어 책임이 산업·금융 과제가 됐다",
+        "title": "AI 공격과 에이전트 통제",
+        "summary": "AI 공격이 쉬워진 데다 에이전트의 목표 이탈까지 통제 과제가 됐다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -240812,6 +241051,16 @@
             "date": "2026-12-21",
             "file": "20261221-길진홍의-see그널-ai의-두-얼굴-.md",
             "title": "[길진홍의 See그널] AI의 두 얼굴, 금융위의 오디세이"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-openai-shuts-down-ex.md",
+            "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
+            "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입"
           }
         ]
       },
@@ -248394,8 +248643,8 @@
     "ai_industry": [
       {
         "date": "2026-12-21",
-        "title": "선두 연구소의 자금·조직 압박",
-        "summary": "차입 조건 악화와 내부 조직 갈등이 동시에 드러났다",
+        "title": "AI 확장의 자금·전력·조직 부담",
+        "summary": "차입 조건과 송전망, 연구소 내부 갈등이 확장의 제약으로 드러났다",
         "articles": [
           {
             "date": "2026-12-21",
@@ -248411,6 +248660,11 @@
             "date": "2026-12-21",
             "file": "20261221-anthropic-to-block-c.md",
             "title": "Anthropic to block Claude from being used to pretrain new AI models"
+          },
+          {
+            "date": "2026-12-21",
+            "file": "20261221-신청-넘치는-ai-데이터센터-사업은-.md",
+            "title": "신청 넘치는 AI 데이터센터...사업은 왜 지지부진할까 [fn 인사이트]"
           }
         ]
       },
