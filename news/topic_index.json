@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T00:00:00+00:00",
+  "generated_at": "2026-12-22T03:14:55+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2040,
+      "count": 2043,
       "latest_date": "2026-12-22"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1629,
+      "count": 1630,
       "latest_date": "2026-12-22"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4682,
+      "count": 4687,
       "latest_date": "2026-12-22"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2144,
+      "count": 2150,
       "latest_date": "2026-12-22"
     },
     {
@@ -54,14 +54,14 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 140,
+      "count": 142,
       "latest_date": "2026-12-22"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1523,
+      "count": 1524,
       "latest_date": "2026-12-22"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1368,
+      "count": 1371,
       "latest_date": "2026-12-22"
     }
   ],
@@ -153,6 +153,21 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+        "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI",
+        "importance": 7,
+        "tags": [
+          "#partnership",
+          "#financial-ai",
+          "#cybersecurity",
+          "#agent-safety",
+          "#openai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222103102"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-openai-s-gpt-ada-sol.md",
         "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
         "importance": 7,
@@ -178,6 +193,36 @@
         ],
         "source": "AI타임스 WebFetch fallback",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218702"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-ai-에이전트-전용-보안-도입률-2-.md",
+        "title": "“AI 에이전트 전용 보안 도입률 2%…대규모 장애 우려”",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#identity-security",
+          "#access-control",
+          "#survey",
+          "#enterprise-risk"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000209"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
+        "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#voice-agent",
+          "#caller-authentication",
+          "#partnership",
+          "#telecom"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222101905"
       },
       {
         "date": "2026-12-21",
@@ -29750,6 +29795,21 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-오픈ai-보안-특화-gpt-6-2-사.md",
+        "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
+        "importance": 8,
+        "tags": [
+          "#model-release",
+          "#cybersecurity",
+          "#benchmark",
+          "#restricted-access",
+          "#openai"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218734"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-openai-is-loosening-.md",
         "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
         "importance": 7,
@@ -51797,6 +51857,94 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/202612224209i"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-정부-ai-통제권-상실-우려에-대응-.md",
+        "title": "정부, AI 통제권 상실 우려에 대응…국가 AI 안전 인프라 확충",
+        "importance": 7,
+        "tags": [
+          "#ai-safety",
+          "#regulation",
+          "#government-policy",
+          "#rnd-budget",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222105905"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
+        "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]",
+        "importance": 7,
+        "tags": [
+          "#government-policy",
+          "#economic-policy-2027",
+          "#investment",
+          "#semiconductor",
+          "#physical-ai"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12240068"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-김정관-산업통상인재부로-불러달라-ai.md",
+        "title": "김정관 '산업통상인재부로 불러달라'…AI 시대 산업 경쟁력은 '사람'",
+        "importance": 6,
+        "tags": [
+          "#workforce",
+          "#ai-training",
+          "#manufacturing-ax",
+          "#government-policy"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612220959597949"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-대통령-모두의ai는-국가안보자산-무슨.md",
+        "title": "李대통령 '모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야'",
+        "importance": 6,
+        "tags": [
+          "#sovereign-ai",
+          "#government-policy",
+          "#public-ai-service",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222111023"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-반도체-호황-온기-일자리로-정부-11.md",
+        "title": "반도체 호황 온기 일자리로…정부, 11.5조 투입해 239만명 지원",
+        "importance": 6,
+        "tags": [
+          "#workforce",
+          "#ai-training",
+          "#jobs-policy",
+          "#semiconductor",
+          "#government-policy"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000162"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-한미반도체-tc본더-수출통제에-긴장-.md",
+        "title": "한미반도체, 美 TC본더 수출통제에 '긴장'…中 판로 개척 비상",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#semiconductor-equipment",
+          "#tc-bonder",
+          "#china",
+          "#regulation"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682062"
       },
       {
         "date": "2026-12-21",
@@ -82778,6 +82926,79 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/2026122136981"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-오픈ai-보안-특화-gpt-6-2-사.md",
+        "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
+        "importance": 8,
+        "tags": [
+          "#model-release",
+          "#cybersecurity",
+          "#benchmark",
+          "#restricted-access",
+          "#openai"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218734"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+        "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI",
+        "importance": 7,
+        "tags": [
+          "#partnership",
+          "#financial-ai",
+          "#cybersecurity",
+          "#agent-safety",
+          "#openai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222103102"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
+        "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
+        "importance": 7,
+        "tags": [
+          "#anthropic",
+          "#stock-market",
+          "#nasdaq-100",
+          "#valuation"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682040"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
+        "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]",
+        "importance": 7,
+        "tags": [
+          "#government-policy",
+          "#economic-policy-2027",
+          "#investment",
+          "#semiconductor",
+          "#physical-ai"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12240068"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-ai-거품-경고하는-채권시장-오라클-.md",
+        "title": "AI 거품 경고하는 채권시장…오라클·스페이스X 회사채 위험 프리미엄 두 배로",
+        "importance": 6,
+        "tags": [
+          "#ai-bubble",
+          "#credit-market",
+          "#corporate-bonds",
+          "#financing"
+        ],
+        "source": "한국경제 금융",
+        "url": "https://www.hankyung.com/article/202612224939i"
       },
       {
         "date": "2026-12-22",
@@ -160066,6 +160287,21 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-한미반도체-tc본더-수출통제에-긴장-.md",
+        "title": "한미반도체, 美 TC본더 수출통제에 '긴장'…中 판로 개척 비상",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#semiconductor-equipment",
+          "#tc-bonder",
+          "#china",
+          "#regulation"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682062"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-행렬-곱셈-없앤-ai-모델-등장-2-.md",
         "title": "행렬 곱셈 없앤 AI 모델 등장...2.5W로 초당 100토큰 생성",
         "importance": 6,
@@ -183519,6 +183755,21 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+        "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI",
+        "importance": 7,
+        "tags": [
+          "#partnership",
+          "#financial-ai",
+          "#cybersecurity",
+          "#agent-safety",
+          "#openai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222103102"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-밤-사이-해외-뉴스-초보자가-몇-시간.md",
         "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증",
         "importance": 7,
@@ -183530,6 +183781,35 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/202612224209i"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-월가-은행들-ai-해킹에-비상-보안-.md",
+        "title": "월가 은행들, AI 해킹에 비상…보안 비용 급증에 주가도 하락",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#ai-hacking",
+          "#wall-street",
+          "#banking",
+          "#security-cost"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612224446i"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-하나금융-금융-특화-ai-통합-플랫폼.md",
+        "title": "하나금융, 금융 특화 AI 통합 플랫폼 개발…하나은행부터 적용",
+        "importance": 6,
+        "tags": [
+          "#financial-ai",
+          "#ai-platform",
+          "#banking",
+          "#ax"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222054200002"
       },
       {
         "date": "2026-12-21",
@@ -215174,6 +215454,35 @@
         "url": "https://www.etnews.com/20261221000422"
       },
       {
+        "date": "2026-12-22",
+        "file": "20261222-김정관-산업통상인재부로-불러달라-ai.md",
+        "title": "김정관 '산업통상인재부로 불러달라'…AI 시대 산업 경쟁력은 '사람'",
+        "importance": 6,
+        "tags": [
+          "#workforce",
+          "#ai-training",
+          "#manufacturing-ax",
+          "#government-policy"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612220959597949"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-반도체-호황-온기-일자리로-정부-11.md",
+        "title": "반도체 호황 온기 일자리로…정부, 11.5조 투입해 239만명 지원",
+        "importance": 6,
+        "tags": [
+          "#workforce",
+          "#ai-training",
+          "#jobs-policy",
+          "#semiconductor",
+          "#government-policy"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000162"
+      },
+      {
         "date": "2026-12-21",
         "file": "20261221-전체-고용-늘었지만-청년층은-감소-n.md",
         "title": "전체 고용 늘었지만 청년층은 감소…NIA, AI 직업군 분석",
@@ -217165,7 +217474,7 @@
       {
         "date": "2026-12-22",
         "title": "문턱이 생긴 최상위 AI",
-        "summary": "가장 강한 모델을 먼저 쓰는 권리가 위험 관리이자 거액의 상품이 됐다",
+        "summary": "최상위 모델과 보안 특화 모델 모두 검증된 일부에게만 먼저 열린다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -217186,6 +217495,16 @@
             "date": "2026-12-22",
             "file": "20261222-openai-s-gpt-ada-sol.md",
             "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-보안-특화-gpt-6-2-사.md",
+            "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
+            "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란"
           }
         ]
       },
@@ -222515,7 +222834,7 @@
       {
         "date": "2026-12-22",
         "title": "문턱이 생긴 최상위 AI",
-        "summary": "가장 강한 모델을 먼저 쓰는 권리가 위험 관리이자 거액의 상품이 됐다",
+        "summary": "최상위 모델과 보안 특화 모델 모두 검증된 일부에게만 먼저 열린다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -222536,13 +222855,23 @@
             "date": "2026-12-22",
             "file": "20261222-openai-s-gpt-ada-sol.md",
             "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-보안-특화-gpt-6-2-사.md",
+            "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
+            "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란"
           }
         ]
       },
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 HBM 증설",
-        "summary": "미국이 칩 통제를 법으로 굳히는 사이 삼성은 물량으로 승부를 건다",
+        "title": "칩 통제 입법과 국내 공급망",
+        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -222553,6 +222882,16 @@
             "date": "2026-12-22",
             "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
             "title": "[단독] HBM에 20조+α…삼성, 물량 총공세"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한미반도체-tc본더-수출통제에-긴장-.md",
+            "title": "한미반도체, 美 TC본더 수출통제에 '긴장'…中 판로 개척 비상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
+            "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
           }
         ]
       },
@@ -234902,8 +235241,8 @@
     "ai_policy": [
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 HBM 증설",
-        "summary": "미국이 칩 통제를 법으로 굳히는 사이 삼성은 물량으로 승부를 건다",
+        "title": "칩 통제 입법과 국내 공급망",
+        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -234914,13 +235253,23 @@
             "date": "2026-12-22",
             "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
             "title": "[단독] HBM에 20조+α…삼성, 물량 총공세"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한미반도체-tc본더-수출통제에-긴장-.md",
+            "title": "한미반도체, 美 TC본더 수출통제에 '긴장'…中 판로 개척 비상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
+            "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
           }
         ]
       },
       {
         "date": "2026-12-22",
         "title": "투명성과 보안의 압박",
-        "summary": "공격은 빨라지는데 외부 검증은 막혀 있어 공개 의무와 방어 책임이 커진다",
+        "summary": "AI 공격이 은행 비용을 키우자 정부가 안전 인프라 확충에 나섰다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -234944,6 +235293,21 @@
             "date": "2026-12-22",
             "file": "20261222-openai-is-loosening-.md",
             "title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-정부-ai-통제권-상실-우려에-대응-.md",
+            "title": "정부, AI 통제권 상실 우려에 대응…국가 AI 안전 인프라 확충"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-월가-은행들-ai-해킹에-비상-보안-.md",
+            "title": "월가 은행들, AI 해킹에 비상…보안 비용 급증에 주가도 하락"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-대통령-모두의ai는-국가안보자산-무슨.md",
+            "title": "李대통령 \"모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야\""
           }
         ]
       },
@@ -244202,8 +244566,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 HBM 증설",
-        "summary": "미국이 칩 통제를 법으로 굳히는 사이 삼성은 물량으로 승부를 건다",
+        "title": "칩 통제 입법과 국내 공급망",
+        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -244214,6 +244578,16 @@
             "date": "2026-12-22",
             "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
             "title": "[단독] HBM에 20조+α…삼성, 물량 총공세"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한미반도체-tc본더-수출통제에-긴장-.md",
+            "title": "한미반도체, 美 TC본더 수출통제에 '긴장'…中 판로 개척 비상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
+            "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
           }
         ]
       },
@@ -251141,7 +251515,7 @@
       {
         "date": "2026-12-22",
         "title": "실무에 들어온 에이전트의 자격",
-        "summary": "은행 여신까지 맡게 된 에이전트에 성공률보다 엄격한 안전 기준이 붙는다",
+        "summary": "금융권 도입이 늘지만 에이전트 권한과 신원 관리는 크게 뒤처져 있다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -251165,6 +251539,26 @@
           {
             "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
             "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+            "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-하나금융-금융-특화-ai-통합-플랫폼.md",
+            "title": "하나금융, 금융 특화 AI 통합 플랫폼 개발…하나은행부터 적용"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-에이전트-전용-보안-도입률-2-.md",
+            "title": "“AI 에이전트 전용 보안 도입률 2%…대규모 장애 우려”"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
+            "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다"
           }
         ]
       },
@@ -259695,7 +260089,7 @@
       {
         "date": "2026-12-22",
         "title": "실무에 들어온 에이전트의 자격",
-        "summary": "은행 여신까지 맡게 된 에이전트에 성공률보다 엄격한 안전 기준이 붙는다",
+        "summary": "금융권 도입이 늘지만 에이전트 권한과 신원 관리는 크게 뒤처져 있다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -259719,13 +260113,33 @@
           {
             "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
             "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+            "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-하나금융-금융-특화-ai-통합-플랫폼.md",
+            "title": "하나금융, 금융 특화 AI 통합 플랫폼 개발…하나은행부터 적용"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-에이전트-전용-보안-도입률-2-.md",
+            "title": "“AI 에이전트 전용 보안 도입률 2%…대규모 장애 우려”"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
+            "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다"
           }
         ]
       },
       {
         "date": "2026-12-22",
         "title": "투명성과 보안의 압박",
-        "summary": "공격은 빨라지는데 외부 검증은 막혀 있어 공개 의무와 방어 책임이 커진다",
+        "summary": "AI 공격이 은행 비용을 키우자 정부가 안전 인프라 확충에 나섰다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -259749,6 +260163,21 @@
             "date": "2026-12-22",
             "file": "20261222-openai-is-loosening-.md",
             "title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-정부-ai-통제권-상실-우려에-대응-.md",
+            "title": "정부, AI 통제권 상실 우려에 대응…국가 AI 안전 인프라 확충"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-월가-은행들-ai-해킹에-비상-보안-.md",
+            "title": "월가 은행들, AI 해킹에 비상…보안 비용 급증에 주가도 하락"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-대통령-모두의ai는-국가안보자산-무슨.md",
+            "title": "李대통령 \"모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야\""
           }
         ]
       },
