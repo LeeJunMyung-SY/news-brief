@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-22T16:14:50.351292+09:00",
-  "run_id": "run_20261222_161450",
-  "summary_ko": "칩 통제가 입법 문턱에 이르고 서로 연결되기 시작한 에이전트의 책임이 과제가 된 한 주",
+  "updated_at": "2026-12-23T08:45:19.822205+09:00",
+  "run_id": "run_20261223_084519",
+  "summary_ko": "칩 통제가 동맹과 신용까지 흔들고 AI의 자율성이 커지며 검증과 책임이 과제가 된 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "미국의 칩 통제 강화가 의회를 통과해 국내 증시까지 흔들고 중국은 별도 협력기구로 맞서며 AI 질서가 갈라진다",
+      "body_ko": "미국 의회의 칩 통제 강화에 중국은 보복을 예고하고 동맹도 반발해 AI 공급망의 불확실성이 커진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -50,12 +50,32 @@
           "date": "2026-12-22",
           "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
           "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-칩-통제법-통과에-보복-예고-유럽-강.md",
+          "title": "美 칩 통제법 통과에 中 보복 예고, 유럽·日 강력 반발"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-trump-leaves-open-wh.md",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-chip-stocks-fall-aft.md",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-인텔-서-대규모-ai-칩-구매-약정-.md",
+          "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나"
         }
       ]
     },
     {
       "title": "선별 공개와 검증의 시험대",
-      "body_ko": "최상위 모델이 일부에만 열리고 성과 배분까지 거론되면서 능력과 안전을 외부에서 검증하기가 더 어려워진다",
+      "body_ko": "최상위 모델은 일부에만 열리고 AI가 AI를 개선하는 단계가 다가와 외부 검증의 필요성이 커진다",
       "topics": [
         "llm_models",
         "ai_industry",
@@ -124,12 +144,35 @@
           "date": "2026-12-22",
           "file": "20261222-오픈ai-에이다-앤트로픽-소넷-5-6.md",
           "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-앤트로픽-내년-여름-rsi-본격화-예.md",
+          "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-anthropic-says-ai-ag.md",
+          "title": "Anthropic says AI agents now handle roughly half of its AI research work"
+        },
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI’s approach to safety cases"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "title": "Mathematicians challenge OpenAI to show its receipts"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-anthropic-filters-ou.md",
+          "title": "Anthropic filters out select training data that could turn Claude against the company"
         }
       ]
     },
     {
       "title": "공격에 유리해진 AI 보안 지형",
-      "body_ko": "AI가 공격 비용을 낮추며 은행의 보안 지출과 보험 청구를 키워 모델 공급자와 금융권의 방어 책임이 커진다",
+      "body_ko": "AI가 공격 비용을 낮추고 에이전트 확장 기능까지 노리면서 모델 공급자와 금융권의 방어 책임이 커진다",
       "topics": [
         "ai_policy",
         "금융회사 AI",
@@ -193,12 +236,31 @@
         {
           "url": "https://www.bloter.net/news/articleView.html?idxno=682065",
           "title": "결제정보, 왜 로그에 남았나…업스테이지 해킹이 드러낸 허점"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-ai-에이전트용-가짜-스킬-9000여.md",
+          "title": "AI 에이전트용 가짜 스킬 9000여개 발견...인기 순위 조작해 악성코드 유포"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-vibe-hacking-let-gpt.md",
+          "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-european-banks-are-g.md",
+          "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682139",
+          "title": "[단독] 5300억 '독파모' 보안 지침은?…정예팀 \"정부 가이드 없어\""
         }
       ]
     },
     {
       "title": "AI 확장의 자금·전력·공급 부담",
-      "body_ko": "차입 비용과 송전망이 확장을 누르는 가운데 메모리 증설과 냉각 기업 인수로 인프라 선점 경쟁이 이어진다",
+      "body_ko": "차입 비용과 신용 우려가 확장을 누르는 가운데 메모리 증설과 대형 인수로 선점 경쟁이 이어진다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -272,12 +334,30 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218699",
           "title": "한전기술지주, AI 데이터센터 800V 직류 배전 추진…실제 GPU 가동 검증한다"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-s-p-엔비디아-신용등급-aa-로-강.md",
+          "title": "S&P, 엔비디아 신용등급 'AA-'로 강등"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-엔비디아의-17조-허깅페이스-인수-미.md",
+          "title": "엔비디아의 17조 허깅페이스 인수, 미국·EU 반독점 심사대에"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+          "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261222162832",
+          "title": "AI 데이터센터로 돈 벌려면…한국 승부처는 '토큰 수출'"
         }
       ]
     },
     {
       "title": "에이전트의 권한과 통제 논쟁",
-      "body_ko": "에이전트가 매매와 여신을 맡고 서로 협업까지 하지만 권한 관리와 사고 책임의 기준은 뒤처져 있다",
+      "body_ko": "에이전트가 매매와 결제, 연구까지 맡지만 권한 관리와 사고 책임의 기준은 뒤처져 있다",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -349,6 +429,25 @@
         {
           "url": "https://www.bloter.net/news/articleView.html?idxno=682106",
           "title": "\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-bringing-real-time-s.md",
+          "title": "Bringing real-time security oversight to AI agents"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=681984",
+          "title": "[디깅노트] 피클에게 생각까지 위임하시겠습니까"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-checkout-com-and-twi.md",
+          "title": "Checkout.com and Twin partner to power agentic commerce in Europe"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-indian-nonprofit-ask.md",
+          "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
         }
       ]
     }
