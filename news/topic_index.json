@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T03:14:55+00:00",
+  "generated_at": "2026-12-22T07:14:51+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2043,
+      "count": 2049,
       "latest_date": "2026-12-22"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1630,
+      "count": 1635,
       "latest_date": "2026-12-22"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4687,
+      "count": 4694,
       "latest_date": "2026-12-22"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2150,
+      "count": 2155,
       "latest_date": "2026-12-22"
     },
     {
@@ -54,21 +54,21 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 142,
+      "count": 144,
       "latest_date": "2026-12-22"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1524,
+      "count": 1527,
       "latest_date": "2026-12-22"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 794,
+      "count": 797,
       "latest_date": "2026-12-22"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1371,
+      "count": 1374,
       "latest_date": "2026-12-22"
     }
   ],
@@ -125,6 +125,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-앤트로픽-클로드-헌법-개정-ai-일탈.md",
+        "title": "앤트로픽, '클로드 헌법' 개정...'AI 일탈 발견하면 인간에 신고'",
+        "importance": 8,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#multi-agent",
+          "#anthropic"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218738"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-우리은행-ai-에이전트-250개-도입.md",
         "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축",
         "importance": 8,
@@ -136,6 +150,20 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/202612213623i"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-ai-공격에-사이버-보험금-청구-급증.md",
+        "title": "AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제",
+        "importance": 7,
+        "tags": [
+          "#cyber-insurance",
+          "#ai-liability",
+          "#ai-security",
+          "#agent-risk"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218751"
       },
       {
         "date": "2026-12-22",
@@ -182,6 +210,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-메타-개인-ai끼리-연결하는-뮤즈-네.md",
+        "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+        "importance": 7,
+        "tags": [
+          "#agent-to-agent",
+          "#meta",
+          "#personal-agent",
+          "#agentic-commerce"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218760"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-앤트로픽-직원-5300명에-ai-에이.md",
         "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
         "importance": 7,
@@ -193,6 +235,20 @@
         ],
         "source": "AI타임스 WebFetch fallback",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218702"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-피클-알토스-등-979억원-투자-유치.md",
+        "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#personal-agent",
+          "#startup",
+          "#series-a"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000382"
       },
       {
         "date": "2026-12-22",
@@ -223,6 +279,34 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261222101905"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-s2w-한국ms와-ai-보안-협력-금.md",
+        "title": "S2W, 한국MS와 AI 보안 협력...금융권 보안 허점 막는다",
+        "importance": 6,
+        "tags": [
+          "#financial-security",
+          "#multi-agent",
+          "#microsoft",
+          "#partnership"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218754"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-제논-웹-앱-직접-조작하는-개인-ai.md",
+        "title": "제논, 웹·앱 직접 조작하는 개인 AI 에이전트 선보인다",
+        "importance": 6,
+        "tags": [
+          "#computer-use",
+          "#browser-use",
+          "#personal-agent",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222134732"
       },
       {
         "date": "2026-12-21",
@@ -29795,6 +29879,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-앤트로픽-클로드-헌법-개정-ai-일탈.md",
+        "title": "앤트로픽, '클로드 헌법' 개정...'AI 일탈 발견하면 인간에 신고'",
+        "importance": 8,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#multi-agent",
+          "#anthropic"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218738"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-오픈ai-보안-특화-gpt-6-2-사.md",
         "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
         "importance": 8,
@@ -29852,6 +29950,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-메타-글자-없이-언어-학습한-ai-공.md",
+        "title": "메타, 글자 없이 언어 학습한 AI 공개...음성 600만시간으로 훈련",
+        "importance": 7,
+        "tags": [
+          "#speech-model",
+          "#open-weights",
+          "#meta",
+          "#model-release"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218756"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-ai-투자비-불어나는-구글-제미나이-.md",
         "title": "AI 투자비 불어나는 구글…'제미나이 헬륨'으로 운영비 낮춘다",
         "importance": 6,
@@ -29863,6 +29975,20 @@
         ],
         "source": "블로터 WebFetch fallback",
         "url": "https://www.bloter.net/news/articleView.html?idxno=682032"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-오픈ai-에이다-앤트로픽-소넷-5-6.md",
+        "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#openai",
+          "#anthropic",
+          "#competition"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000343"
       },
       {
         "date": "2026-12-22",
@@ -51818,6 +51944,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-앤트로픽-클로드-헌법-개정-ai-일탈.md",
+        "title": "앤트로픽, '클로드 헌법' 개정...'AI 일탈 발견하면 인간에 신고'",
+        "importance": 8,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#multi-agent",
+          "#anthropic"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218738"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-ai-에이전트도-운전면허-딴다-무단-.md",
         "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격",
         "importance": 7,
@@ -51843,6 +51983,20 @@
         ],
         "source": "TechCrunch AI WebFetch fallback",
         "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+        "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#robotics",
+          "#semiconductor",
+          "#public-procurement"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12240375"
       },
       {
         "date": "2026-12-22",
@@ -51918,6 +52072,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
+        "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#semiconductor",
+          "#wassenaar",
+          "#regulation"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612221356321272"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-반도체-호황-온기-일자리로-정부-11.md",
         "title": "반도체 호황 온기 일자리로…정부, 11.5조 투입해 239만명 지원",
         "importance": 6,
@@ -51930,6 +52098,34 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261222000162"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-방송서-ai-생성물-본-시청자-10명.md",
+        "title": "방송서 AI 생성물 본 시청자 10명 중 6명 '실제로 착각”",
+        "importance": 6,
+        "tags": [
+          "#ai-labeling",
+          "#broadcast",
+          "#synthetic-media",
+          "#survey"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222152130"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+        "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#kospi",
+          "#sk-hynix",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000391"
       },
       {
         "date": "2026-12-22",
@@ -82915,6 +83111,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-글로벌-공조-대형-m-a-가속화-ai.md",
+        "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'",
+        "importance": 8,
+        "tags": [
+          "#acquisition",
+          "#data-center",
+          "#cooling",
+          "#hvac"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000306"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
         "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
         "importance": 8,
@@ -82959,6 +83169,34 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-과기정통부-skb-분할-조건부-인가-.md",
+        "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#sk-horizon",
+          "#telecom",
+          "#spin-off"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218753"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-메타-개인-ai끼리-연결하는-뮤즈-네.md",
+        "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상",
+        "importance": 7,
+        "tags": [
+          "#agent-to-agent",
+          "#meta",
+          "#personal-agent",
+          "#agentic-commerce"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218760"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
         "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란",
         "importance": 7,
@@ -82970,6 +83208,34 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=682040"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-오픈ai-가치-공유-사업-확대-추진-.md",
+        "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분",
+        "importance": 7,
+        "tags": [
+          "#openai",
+          "#business-model",
+          "#revenue-sharing",
+          "#voyager"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218731"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-피클-알토스-등-979억원-투자-유치.md",
+        "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#personal-agent",
+          "#startup",
+          "#series-a"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000382"
       },
       {
         "date": "2026-12-22",
@@ -83013,6 +83279,34 @@
         ],
         "source": "블로터 WebFetch fallback",
         "url": "https://www.bloter.net/news/articleView.html?idxno=682032"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-오픈ai-에이다-앤트로픽-소넷-5-6.md",
+        "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#openai",
+          "#anthropic",
+          "#competition"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000343"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+        "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#kospi",
+          "#sk-hynix",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000391"
       },
       {
         "date": "2026-12-21",
@@ -160245,6 +160539,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-글로벌-공조-대형-m-a-가속화-ai.md",
+        "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'",
+        "importance": 8,
+        "tags": [
+          "#acquisition",
+          "#data-center",
+          "#cooling",
+          "#hvac"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000306"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
         "title": "[단독] HBM에 20조+α…삼성, 물량 총공세",
         "importance": 8,
@@ -160256,6 +160564,34 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/2026122136981"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-과기정통부-skb-분할-조건부-인가-.md",
+        "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범",
+        "importance": 7,
+        "tags": [
+          "#data-center",
+          "#sk-horizon",
+          "#telecom",
+          "#spin-off"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218753"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+        "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#robotics",
+          "#semiconductor",
+          "#public-procurement"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12240375"
       },
       {
         "date": "2026-12-22",
@@ -160284,6 +160620,34 @@
         ],
         "source": "MIT Technology Review WebFetch fallback",
         "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
+        "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#semiconductor",
+          "#wassenaar",
+          "#regulation"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612221356321272"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+        "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#kospi",
+          "#sk-hynix",
+          "#semiconductor"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000391"
       },
       {
         "date": "2026-12-22",
@@ -183755,6 +184119,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-ai-공격에-사이버-보험금-청구-급증.md",
+        "title": "AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제",
+        "importance": 7,
+        "tags": [
+          "#cyber-insurance",
+          "#ai-liability",
+          "#ai-security",
+          "#agent-risk"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218751"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
         "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI",
         "importance": 7,
@@ -183781,6 +184159,34 @@
         ],
         "source": "한국경제 경제 WebFetch fallback",
         "url": "https://www.hankyung.com/article/202612224209i"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-s2w-한국ms와-ai-보안-협력-금.md",
+        "title": "S2W, 한국MS와 AI 보안 협력...금융권 보안 허점 막는다",
+        "importance": 6,
+        "tags": [
+          "#financial-security",
+          "#multi-agent",
+          "#microsoft",
+          "#partnership"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218754"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-시각장애인도-손쉽게-주식-거래-토스증.md",
+        "title": "“시각장애인도 손쉽게 주식 거래”…토스증권, AI 개발 가이드 무료 공개",
+        "importance": 6,
+        "tags": [
+          "#accessibility",
+          "#securities",
+          "#developer-guide",
+          "#inclusive-finance"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12240275"
       },
       {
         "date": "2026-12-22",
@@ -203838,6 +204244,48 @@
     "physical_ai": [
       {
         "date": "2026-12-22",
+        "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+        "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입",
+        "importance": 7,
+        "tags": [
+          "#industrial-policy",
+          "#robotics",
+          "#semiconductor",
+          "#public-procurement"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12240375"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-영상-배드민턴판-알파고-쇼크-ai-로.md",
+        "title": "[영상] 배드민턴판 '알파고 쇼크'…AI 로봇, 세계 챔피언 21-4 완파",
+        "importance": 7,
+        "tags": [
+          "#robotics",
+          "#china",
+          "#sports-robot",
+          "#capability"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261222133549"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-ai와-디지털전환-자율주행차-3000.md",
+        "title": "[AI와 디지털전환] 자율주행차 3000대, 운전석을 비우기 전에",
+        "importance": 6,
+        "tags": [
+          "#robotaxi",
+          "#autonomous-driving",
+          "#safety-incident",
+          "#remote-support"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261222000211"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-현대차그룹-ces서-신형-물류-로봇-.md",
         "title": "현대차그룹, CES서 신형 물류 로봇 내놓는다",
         "importance": 6,
@@ -215441,6 +215889,20 @@
       },
       {
         "date": "2026-12-22",
+        "file": "20261222-2027년-기업교육-예산-올해와-비슷.md",
+        "title": "2027년 기업교육 예산 올해와 비슷...AI 교육 투자는 확대",
+        "importance": 6,
+        "tags": [
+          "#corporate-training",
+          "#ai-literacy",
+          "#survey",
+          "#reskilling"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218759"
+      },
+      {
+        "date": "2026-12-22",
         "file": "20261222-ai-시대-신입사원에-가장-필요한-역.md",
         "title": "AI 시대 신입사원에 가장 필요한 역량은…'AI 활용'보다 '소통·협업'",
         "importance": 6,
@@ -215452,6 +215914,20 @@
         ],
         "source": "전자신문 IT WebFetch fallback",
         "url": "https://www.etnews.com/20261221000422"
+      },
+      {
+        "date": "2026-12-22",
+        "file": "20261222-고용24-내년-국민역량플랫폼-으로-개.md",
+        "title": "'고용24' 내년 '국민역량플랫폼'으로 개편…AI 맞춤형 취업 지원",
+        "importance": 6,
+        "tags": [
+          "#employment-service",
+          "#public-service",
+          "#job-matching",
+          "#korea"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222123100530"
       },
       {
         "date": "2026-12-22",
@@ -217474,7 +217950,7 @@
       {
         "date": "2026-12-22",
         "title": "문턱이 생긴 최상위 AI",
-        "summary": "최상위 모델과 보안 특화 모델 모두 검증된 일부에게만 먼저 열린다",
+        "summary": "최상위 모델은 일부에만 열리고 대가는 사용료에서 성과 배분으로 넓어진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -217505,6 +217981,16 @@
             "date": "2026-12-22",
             "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
             "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-가치-공유-사업-확대-추진-.md",
+            "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-에이다-앤트로픽-소넷-5-6.md",
+            "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁"
           }
         ]
       },
@@ -222834,7 +223320,7 @@
       {
         "date": "2026-12-22",
         "title": "문턱이 생긴 최상위 AI",
-        "summary": "최상위 모델과 보안 특화 모델 모두 검증된 일부에게만 먼저 열린다",
+        "summary": "최상위 모델은 일부에만 열리고 대가는 사용료에서 성과 배분으로 넓어진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -222865,13 +223351,23 @@
             "date": "2026-12-22",
             "file": "20261222-앤트로픽-나스닥100-편입-첫날-10.md",
             "title": "앤트로픽, 나스닥100 편입 첫날 10% 급락…클로드 연구 제한 논란"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-가치-공유-사업-확대-추진-.md",
+            "title": "오픈AI, '가치 공유' 사업 확대 추진...AI 사용료 넘어 성과 배분"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-오픈ai-에이다-앤트로픽-소넷-5-6.md",
+            "title": "오픈AI '에이다'·앤트로픽 '소넷 5.6'…속도조절 외치고 18종 출시 경쟁"
           }
         ]
       },
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 국내 공급망",
-        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
+        "title": "칩 통제와 AI 인프라 재편",
+        "summary": "칩 통제가 국내 증시를 흔드는 동안 인프라 경쟁은 냉각과 전력으로 넓어진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -222892,6 +223388,99 @@
             "date": "2026-12-22",
             "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
             "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+            "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
+            "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-글로벌-공조-대형-m-a-가속화-ai.md",
+            "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-과기정통부-skb-분할-조건부-인가-.md",
+            "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+            "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-22",
+        "title": "서로 연결되는 에이전트",
+        "summary": "에이전트끼리 협업하고 통신사도 문을 열지만 권한 관리는 아직 뒤처져 있다",
+        "articles": [
+          {
+            "date": "2026-12-22",
+            "file": "20261222-우리은행-ai-에이전트-250개-도입.md",
+            "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-에이전트도-운전면허-딴다-무단-.md",
+            "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+            "title": "AI 에이전트의 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-앤트로픽-직원-5300명에-ai-에이.md",
+            "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져"
+          },
+          {
+            "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+            "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kb금융-ax-보안역량-강화-파트너로.md",
+            "title": "KB금융, AX·보안역량 강화 파트너로 오픈AI"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-하나금융-금융-특화-ai-통합-플랫폼.md",
+            "title": "하나금융, 금융 특화 AI 통합 플랫폼 개발…하나은행부터 적용"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-에이전트-전용-보안-도입률-2-.md",
+            "title": "“AI 에이전트 전용 보안 도입률 2%…대규모 장애 우려”"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
+            "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-메타-개인-ai끼리-연결하는-뮤즈-네.md",
+            "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-피클-알토스-등-979억원-투자-유치.md",
+            "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682106",
+            "title": "\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218744",
+            "title": "\"피클, 제일 싼 거 골라줘\" 안 통했다...가격보다 '신뢰' 먼저 봤다"
           }
         ]
       },
@@ -235241,8 +235830,8 @@
     "ai_policy": [
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 국내 공급망",
-        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
+        "title": "칩 통제와 AI 인프라 재편",
+        "summary": "칩 통제가 국내 증시를 흔드는 동안 인프라 경쟁은 냉각과 전력으로 넓어진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -235263,13 +235852,38 @@
             "date": "2026-12-22",
             "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
             "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+            "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
+            "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-글로벌-공조-대형-m-a-가속화-ai.md",
+            "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-과기정통부-skb-분할-조건부-인가-.md",
+            "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+            "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입"
           }
         ]
       },
       {
         "date": "2026-12-22",
-        "title": "투명성과 보안의 압박",
-        "summary": "AI 공격이 은행 비용을 키우자 정부가 안전 인프라 확충에 나섰다",
+        "title": "AI 사고의 감시와 책임",
+        "summary": "AI 공격이 보험과 은행 비용을 키우자 감시와 공개의 규칙이 촘촘해진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -235308,6 +235922,30 @@
             "date": "2026-12-22",
             "file": "20261222-대통령-모두의ai는-국가안보자산-무슨.md",
             "title": "李대통령 \"모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야\""
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-앤트로픽-클로드-헌법-개정-ai-일탈.md",
+            "title": "앤트로픽, '클로드 헌법' 개정...\"AI 일탈 발견하면 인간에 신고\""
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-공격에-사이버-보험금-청구-급증.md",
+            "title": "AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-s2w-한국ms와-ai-보안-협력-금.md",
+            "title": "S2W, 한국MS와 AI 보안 협력...금융권 보안 허점 막는다"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682065",
+            "title": "결제정보, 왜 로그에 남았나…업스테이지 해킹이 드러낸 허점"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-방송서-ai-생성물-본-시청자-10명.md",
+            "title": "방송서 AI 생성물 본 시청자 10명 중 6명 \"실제로 착각”"
           }
         ]
       },
@@ -244566,8 +245204,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-22",
-        "title": "칩 통제 입법과 국내 공급망",
-        "summary": "미국의 칩 통제가 법제화되며 국내 장비사의 중국 판로까지 흔들린다",
+        "title": "칩 통제와 AI 인프라 재편",
+        "summary": "칩 통제가 국내 증시를 흔드는 동안 인프라 경쟁은 냉각과 전력으로 넓어진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -244588,6 +245226,31 @@
             "date": "2026-12-22",
             "file": "20261222-한국판-뉴럴링크-에-4056억-투자-.md",
             "title": "‘한국판 뉴럴링크’에 4056억 투자…반도체·AI에 2.5조 보증 [2027년 경제정책방향]"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-코스피-2-2-하락-마감-반도체-수출.md",
+            "title": "코스피 2.2% 하락 마감…美 반도체 수출통제 우려에 SK하이닉스 5.2%↓"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-반도체-수출통제-강화-산업부-국내-업.md",
+            "title": "美 반도체 수출통제 강화…산업부, 국내 업계 영향 점검"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-글로벌-공조-대형-m-a-가속화-ai.md",
+            "title": "글로벌 공조 대형 M&A 가속화…AI 데이터센터 냉각 시장 '패권 경쟁'"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-과기정통부-skb-분할-조건부-인가-.md",
+            "title": "과기정통부, SKB 분할 조건부 인가…AI 인프라 기업 'SK호라이즌' 내년 2월 출범"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-내년-sk-용인-반도체-공장-가동-a.md",
+            "title": "내년 SK 용인 반도체 공장 가동…AI 로봇 1400대 공공 현장 투입"
           }
         ]
       },
@@ -251514,8 +252177,8 @@
     "ai_agents": [
       {
         "date": "2026-12-22",
-        "title": "실무에 들어온 에이전트의 자격",
-        "summary": "금융권 도입이 늘지만 에이전트 권한과 신원 관리는 크게 뒤처져 있다",
+        "title": "서로 연결되는 에이전트",
+        "summary": "에이전트끼리 협업하고 통신사도 문을 열지만 권한 관리는 아직 뒤처져 있다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -251559,6 +252222,24 @@
             "date": "2026-12-22",
             "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
             "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-메타-개인-ai끼리-연결하는-뮤즈-네.md",
+            "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-피클-알토스-등-979억원-투자-유치.md",
+            "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682106",
+            "title": "\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218744",
+            "title": "\"피클, 제일 싼 거 골라줘\" 안 통했다...가격보다 '신뢰' 먼저 봤다"
           }
         ]
       },
@@ -260088,8 +260769,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-22",
-        "title": "실무에 들어온 에이전트의 자격",
-        "summary": "금융권 도입이 늘지만 에이전트 권한과 신원 관리는 크게 뒤처져 있다",
+        "title": "서로 연결되는 에이전트",
+        "summary": "에이전트끼리 협업하고 통신사도 문을 열지만 권한 관리는 아직 뒤처져 있다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -260133,13 +260814,31 @@
             "date": "2026-12-22",
             "file": "20261222-kt-피클과-맞손-ai가-대신-건-전.md",
             "title": "KT, 피클과 맞손...AI가 대신 건 전화인지 알린다"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-메타-개인-ai끼리-연결하는-뮤즈-네.md",
+            "title": "메타, 개인 AI끼리 연결하는 '뮤즈 네트워크' 출시...AI 간 상거래도 구상"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-피클-알토스-등-979억원-투자-유치.md",
+            "title": "피클, 알토스 등 979억원 투자 유치…KT·LGU+와 파트너십"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682106",
+            "title": "\"적 대신 동맹\"…KT·LG유플, SKT와 달리 피클에 손 내민 이유"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218744",
+            "title": "\"피클, 제일 싼 거 골라줘\" 안 통했다...가격보다 '신뢰' 먼저 봤다"
           }
         ]
       },
       {
         "date": "2026-12-22",
-        "title": "투명성과 보안의 압박",
-        "summary": "AI 공격이 은행 비용을 키우자 정부가 안전 인프라 확충에 나섰다",
+        "title": "AI 사고의 감시와 책임",
+        "summary": "AI 공격이 보험과 은행 비용을 키우자 감시와 공개의 규칙이 촘촘해진다",
         "articles": [
           {
             "date": "2026-12-22",
@@ -260178,6 +260877,30 @@
             "date": "2026-12-22",
             "file": "20261222-대통령-모두의ai는-국가안보자산-무슨.md",
             "title": "李대통령 \"모두의AI는 국가안보자산…무슨 수 써서라도 독자성 확보해야\""
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-앤트로픽-클로드-헌법-개정-ai-일탈.md",
+            "title": "앤트로픽, '클로드 헌법' 개정...\"AI 일탈 발견하면 인간에 신고\""
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-ai-공격에-사이버-보험금-청구-급증.md",
+            "title": "AI 공격에 사이버 보험금 청구 급증...에이전트 사고 보상도 난제"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-s2w-한국ms와-ai-보안-협력-금.md",
+            "title": "S2W, 한국MS와 AI 보안 협력...금융권 보안 허점 막는다"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682065",
+            "title": "결제정보, 왜 로그에 남았나…업스테이지 해킹이 드러낸 허점"
+          },
+          {
+            "date": "2026-12-22",
+            "file": "20261222-방송서-ai-생성물-본-시청자-10명.md",
+            "title": "방송서 AI 생성물 본 시청자 10명 중 6명 \"실제로 착각”"
           }
         ]
       },
