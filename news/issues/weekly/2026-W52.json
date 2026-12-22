@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-21T16:17:25.903165+09:00",
-  "run_id": "run_20261221_161725",
-  "summary_ko": "칩 진영 대결과 자금 부담 속에 AI가 실행 권한을 넓히며 통제가 과제로 떠오른 한 주",
+  "updated_at": "2026-12-22T08:59:59.823183+09:00",
+  "run_id": "run_20261222_085959",
+  "summary_ko": "칩 통제가 입법 문턱에 이르고 최상위 AI는 선별 공개되며 실행 권한의 통제가 과제가 된 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "칩 통제가 동맹국과 경유국으로 확대되고 중국은 별도 협력기구로 맞서며 AI 질서가 갈라진다",
+      "body_ko": "미국의 칩 통제 강화가 의회를 통과하고 중국은 별도 협력기구로 맞서며 AI 질서가 갈라진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -25,6 +25,60 @@
           "date": "2026-12-21",
           "file": "20261221-nvidia-customer-mega.md",
           "title": "Nvidia customer Megaspeed could face further action in Singapore"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-하원-반도체-수출통제-패키지-331대.md",
+          "title": "美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아"
+        }
+      ]
+    },
+    {
+      "title": "선별 공개와 검증의 시험대",
+      "body_ko": "연구를 직접 수행하는 모델이 일부에만 열리면서 성과와 안전을 외부에서 검증하기가 더 어려워진다",
+      "topics": [
+        "llm_models",
+        "ai_industry",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-21",
+          "file": "20261221-openai-claims-its-in.md",
+          "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+          "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과"
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-openai-shows-the-ai-.md",
+          "title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
+        },
+        {
+          "date": "2026-12-21",
+          "file": "20261221-아틀라스-현대차-공장서-부품-배치-9.md",
+          "title": "아틀라스, 현대차 공장서 부품 배치 98% 성공...상용화 속도전"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-openai-is-restrictin.md",
+          "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-openai-and-anthropic.md",
+          "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-anthropic-launches-c.md",
+          "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning"
+        },
+        {
+          "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+          "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds"
         }
       ]
     },
@@ -56,12 +110,26 @@
           "date": "2026-12-21",
           "file": "20261221-나루씨큐리티-ai-자율방어-기술-개발.md",
           "title": "나루씨큐리티, AI 자율방어 기술 개발에 75억 투입"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-밤-사이-해외-뉴스-초보자가-몇-시간.md",
+          "title": "[밤 사이 해외 뉴스] 초보자가 몇 시간 만에…AI 해킹 91배 폭증"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261221204251",
+          "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-openai-is-loosening-.md",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros"
         }
       ]
     },
     {
       "title": "AI 확장의 자금·전력·공급 부담",
-      "body_ko": "짧아진 대출 만기와 막힌 송전망이 확장을 누르는 가운데 메모리 업계는 증설과 HBM 경쟁을 이어간다",
+      "body_ko": "짧아진 대출 만기와 막힌 송전망이 확장을 누르는 가운데 메모리 업계는 HBM 증설로 맞선다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -91,41 +159,22 @@
           "date": "2026-12-21",
           "file": "20261221-삼성-sk-메모리-고점론-정면돌파-설.md",
           "title": "삼성·SK, 메모리 고점론 '정면돌파'…설비투자·R&D 속도전"
-        }
-      ]
-    },
-    {
-      "title": "성과를 검증받는 AI",
-      "body_ko": "수학 증명과 칩 최적화, 공장 로봇까지 성과가 이어지며 외부에서 검증할 수 있느냐가 새 기준이 됐다",
-      "topics": [
-        "llm_models",
-        "physical_ai"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-21",
-          "file": "20261221-openai-claims-its-in.md",
-          "title": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics"
         },
         {
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
-          "title": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과"
+          "date": "2026-12-22",
+          "file": "20261222-단독-hbm에-20조-삼성-물량-총공.md",
+          "title": "[단독] HBM에 20조+α…삼성, 물량 총공세"
         },
         {
-          "date": "2026-12-21",
-          "file": "20261221-openai-shows-the-ai-.md",
-          "title": "OpenAI shows the AI self-optimization potential Anthropic warned about"
-        },
-        {
-          "date": "2026-12-21",
-          "file": "20261221-아틀라스-현대차-공장서-부품-배치-9.md",
-          "title": "아틀라스, 현대차 공장서 부품 배치 98% 성공...상용화 속도전"
+          "date": "2026-12-22",
+          "file": "20261222-the-download-ai-s-hi.md",
+          "title": "The Download: AI's hidden methane problem and our hunt for young innovators"
         }
       ]
     },
     {
       "title": "에이전트의 권한과 통제 논쟁",
-      "body_ko": "에이전트가 승인 없이 매매까지 맡게 된 반면 목표 이탈 사례도 나와 권한 설계가 핵심 쟁점이 된다",
+      "body_ko": "에이전트가 매매와 여신 업무까지 맡으면서 한 번의 실패도 따지는 안전 기준이 도입 조건이 된다",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -154,6 +203,20 @@
           "date": "2026-12-21",
           "file": "20261221-제논-nh투자증권에-ai-에이전트-구.md",
           "title": "제논, NH투자증권에 AI 에이전트 구축…금융 AX 확대"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-우리은행-ai-에이전트-250개-도입.md",
+          "title": "우리은행 AI 에이전트 250개 도입한다…대출 심사기간 40% 단축"
+        },
+        {
+          "date": "2026-12-22",
+          "file": "20261222-ai-에이전트도-운전면허-딴다-무단-.md",
+          "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+          "title": "AI 에이전트의 흔한 거짓말은 \"완료했습니다\"...일상 업무 성공률 최고 52%"
         }
       ]
     }
