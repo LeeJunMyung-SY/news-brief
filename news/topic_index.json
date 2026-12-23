@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-22T23:45:20+00:00",
+  "generated_at": "2026-12-23T03:14:40+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2056,
+      "count": 2060,
       "latest_date": "2026-12-23"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1640,
+      "count": 1645,
       "latest_date": "2026-12-23"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4704,
+      "count": 4714,
       "latest_date": "2026-12-23"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2166,
+      "count": 2171,
       "latest_date": "2026-12-23"
     },
     {
@@ -54,21 +54,21 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 147,
+      "count": 149,
       "latest_date": "2026-12-23"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1532,
+      "count": 1534,
       "latest_date": "2026-12-23"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 802,
+      "count": 804,
       "latest_date": "2026-12-23"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1378,
+      "count": 1382,
       "latest_date": "2026-12-23"
     }
   ],
@@ -122,6 +122,34 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+        "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명",
+        "importance": 7,
+        "tags": [
+          "#personal-agent",
+          "#market-data",
+          "#pickle",
+          "#meta-muse"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223104426"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+        "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야",
+        "importance": 7,
+        "tags": [
+          "#fintech",
+          "#agentic-commerce",
+          "#platform-strategy",
+          "#toss"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000238"
       },
       {
         "date": "2026-12-23",
@@ -193,6 +221,34 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+        "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…'에이전틱 커머스 지원 확대'",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#openai",
+          "#partnership",
+          "#e-commerce"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223112353"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-포스코dx-사장-직속-ai-조직-신설.md",
+        "title": "포스코DX, 사장 직속 AI 조직 신설…신성장 동력 키운다",
+        "importance": 6,
+        "tags": [
+          "#industrial-ai",
+          "#posco-dx",
+          "#robotics",
+          "#commercialization"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682163"
       },
       {
         "date": "2026-12-22",
@@ -30005,6 +30061,34 @@
         "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
       },
       {
+        "date": "2026-12-23",
+        "file": "20261223-ai-모델-9종-비유-섞어-질문하면-.md",
+        "title": "AI 모델 9종, 비유 섞어 질문하면 이용자 더 가혹하게 평가",
+        "importance": 6,
+        "tags": [
+          "#research-paper",
+          "#bias",
+          "#llm-evaluation",
+          "#iclr"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223104218"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+        "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성",
+        "importance": 6,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#anthropic",
+          "#oversight"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612236915i"
+      },
+      {
         "date": "2026-12-22",
         "file": "20261222-anthropic-launches-c.md",
         "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
@@ -52214,6 +52298,48 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+        "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+        "importance": 7,
+        "tags": [
+          "#ai-chip",
+          "#npu",
+          "#sovereign-ai",
+          "#government-policy"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222163500017"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+        "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#china",
+          "#ai-chip"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612237418i"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+        "title": "한은 'AI 사이버 위협 급증…금융권 전반으로 확산 우려'",
+        "importance": 7,
+        "tags": [
+          "#cybersecurity",
+          "#financial-stability",
+          "#bank-of-korea",
+          "#ai-risk"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261223053100002"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-european-banks-are-g.md",
         "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
         "importance": 6,
@@ -52225,6 +52351,34 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+        "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성",
+        "importance": 6,
+        "tags": [
+          "#ai-safety",
+          "#alignment",
+          "#anthropic",
+          "#oversight"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612236915i"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-배경훈-부총리-세계에서-ai-가장-잘.md",
+        "title": "배경훈 부총리 '세계에서 AI 가장 잘 활용하는 나라로'",
+        "importance": 6,
+        "tags": [
+          "#ai-literacy",
+          "#government-policy",
+          "#education",
+          "#startup-support"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223104207"
       },
       {
         "date": "2026-12-22",
@@ -83480,6 +83634,34 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+        "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명",
+        "importance": 7,
+        "tags": [
+          "#personal-agent",
+          "#market-data",
+          "#pickle",
+          "#meta-muse"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223104426"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+        "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야",
+        "importance": 7,
+        "tags": [
+          "#fintech",
+          "#agentic-commerce",
+          "#platform-strategy",
+          "#toss"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000238"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-indian-nonprofit-ask.md",
         "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
         "importance": 7,
@@ -83492,6 +83674,76 @@
         ],
         "source": "TechCrunch AI",
         "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+        "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+        "importance": 7,
+        "tags": [
+          "#ai-chip",
+          "#npu",
+          "#sovereign-ai",
+          "#government-policy"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222163500017"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+        "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#china",
+          "#ai-chip"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612237418i"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
+        "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'",
+        "importance": 7,
+        "tags": [
+          "#openai",
+          "#ipo",
+          "#earnings",
+          "#ai-investment"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612237059i"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai-클라우드-네이티브-서밋-모레-내.md",
+        "title": "[AI·클라우드 네이티브 서밋] 모레, 내년 GPU 운영 규모 10배로…'토큰 팩토리' 사업 확대",
+        "importance": 6,
+        "tags": [
+          "#token-factory",
+          "#gpu",
+          "#data-center",
+          "#inference"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000025"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai-투자-광풍-1년-반도체주는-웃고.md",
+        "title": "AI 투자 광풍 1년…반도체주는 웃고 빅테크는 시험대",
+        "importance": 6,
+        "tags": [
+          "#ai-investment",
+          "#memory",
+          "#capex",
+          "#market-outlook"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12241120"
       },
       {
         "date": "2026-12-23",
@@ -83509,6 +83761,34 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+        "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…'에이전틱 커머스 지원 확대'",
+        "importance": 6,
+        "tags": [
+          "#agentic-commerce",
+          "#openai",
+          "#partnership",
+          "#e-commerce"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223112353"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-어바웃c-lg전자-이재성-공조-매출-.md",
+        "title": "[어바웃C] LG전자 이재성, '공조 매출 20조' 승진 첫해부터 난항",
+        "importance": 6,
+        "tags": [
+          "#data-center-cooling",
+          "#lg-electronics",
+          "#hvac",
+          "#earnings"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682074"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-우버-재공략-해외선-로보택시-확대-국.md",
         "title": "[우버 韓 재공략]③ 해외선 로보택시 확대…국내선 아직",
         "importance": 6,
@@ -83520,6 +83800,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=682111"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-포스코dx-사장-직속-ai-조직-신설.md",
+        "title": "포스코DX, 사장 직속 AI 조직 신설…신성장 동력 키운다",
+        "importance": 6,
+        "tags": [
+          "#industrial-ai",
+          "#posco-dx",
+          "#robotics",
+          "#commercialization"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682163"
       },
       {
         "date": "2026-12-22",
@@ -161064,6 +161358,76 @@
         "url": "https://www.bloter.net/news/articleView.html?idxno=682156"
       },
       {
+        "date": "2026-12-23",
+        "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+        "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+        "importance": 7,
+        "tags": [
+          "#ai-chip",
+          "#npu",
+          "#sovereign-ai",
+          "#government-policy"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222163500017"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+        "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#china",
+          "#ai-chip"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612237418i"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai-클라우드-네이티브-서밋-모레-내.md",
+        "title": "[AI·클라우드 네이티브 서밋] 모레, 내년 GPU 운영 규모 10배로…'토큰 팩토리' 사업 확대",
+        "importance": 6,
+        "tags": [
+          "#token-factory",
+          "#gpu",
+          "#data-center",
+          "#inference"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000025"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-ai-투자-광풍-1년-반도체주는-웃고.md",
+        "title": "AI 투자 광풍 1년…반도체주는 웃고 빅테크는 시험대",
+        "importance": 6,
+        "tags": [
+          "#ai-investment",
+          "#memory",
+          "#capex",
+          "#market-outlook"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12241120"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-어바웃c-lg전자-이재성-공조-매출-.md",
+        "title": "[어바웃C] LG전자 이재성, '공조 매출 20조' 승진 첫해부터 난항",
+        "importance": 6,
+        "tags": [
+          "#data-center-cooling",
+          "#lg-electronics",
+          "#hvac",
+          "#earnings"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682074"
+      },
+      {
         "date": "2026-12-22",
         "file": "20261222-하원-반도체-수출통제-패키지-331대.md",
         "title": "美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아",
@@ -184659,6 +185023,48 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+        "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야",
+        "importance": 7,
+        "tags": [
+          "#fintech",
+          "#agentic-commerce",
+          "#platform-strategy",
+          "#toss"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000238"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+        "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+        "importance": 7,
+        "tags": [
+          "#ai-chip",
+          "#npu",
+          "#sovereign-ai",
+          "#government-policy"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261222163500017"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+        "title": "한은 'AI 사이버 위협 급증…금융권 전반으로 확산 우려'",
+        "importance": 7,
+        "tags": [
+          "#cybersecurity",
+          "#financial-stability",
+          "#bank-of-korea",
+          "#ai-risk"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261223053100002"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-checkout-com-and-twi.md",
         "title": "Checkout.com and Twin partner to power agentic commerce in Europe",
         "importance": 6,
@@ -184698,6 +185104,20 @@
         ],
         "source": "연합뉴스 경제",
         "url": "https://www.yna.co.kr/view/AKR20261222155600002"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
+        "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#ecb",
+          "#payment-resilience",
+          "#ai-risk"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/it/12240934"
       },
       {
         "date": "2026-12-22",
@@ -204854,6 +205274,20 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-뉴로메카-휴머노이드-에이르-ce-적합.md",
+        "title": "뉴로메카 휴머노이드 '에이르', CE 적합성 평가 완료…글로벌 상용화 시동",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#certification",
+          "#neuromeka",
+          "#eu-market"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261223000237"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-딜-인사이드-디아이동일-로봇기업에-2.md",
         "title": "[딜 인사이드] 디아이동일, 美로봇기업에 230억 베팅…내달 생산 돌입",
         "importance": 6,
@@ -204907,6 +205341,20 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261222172543"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-포스코dx-사장-직속-ai-조직-신설.md",
+        "title": "포스코DX, 사장 직속 AI 조직 신설…신성장 동력 키운다",
+        "importance": 6,
+        "tags": [
+          "#industrial-ai",
+          "#posco-dx",
+          "#robotics",
+          "#commercialization"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682163"
       },
       {
         "date": "2026-12-22",
@@ -216569,6 +217017,34 @@
       },
       {
         "date": "2026-12-23",
+        "file": "20261223-배경훈-부총리-세계에서-ai-가장-잘.md",
+        "title": "배경훈 부총리 '세계에서 AI 가장 잘 활용하는 나라로'",
+        "importance": 6,
+        "tags": [
+          "#ai-literacy",
+          "#government-policy",
+          "#education",
+          "#startup-support"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261223104207"
+      },
+      {
+        "date": "2026-12-23",
+        "file": "20261223-서울시-내년-매력일자리-3천800명-.md",
+        "title": "서울시, 내년 매력일자리 3천800명 선발…AI 직무교육 의무화",
+        "importance": 6,
+        "tags": [
+          "#job-training",
+          "#public-employment",
+          "#seoul",
+          "#ai-literacy"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261223063800004"
+      },
+      {
+        "date": "2026-12-23",
         "file": "20261223-코이카-세네갈-ai-전환센터-만든다-.md",
         "title": "코이카, 세네갈 AI 전환센터 만든다…서아프리카 '디지털 거점'",
         "importance": 6,
@@ -218658,7 +219134,7 @@
       {
         "date": "2026-12-23",
         "title": "칩 통제법의 반작용",
-        "summary": "서명도 전에 동맹이 반발하고 칩 기업의 신용과 주가가 흔들린다",
+        "summary": "동맹 반발과 우회 의혹이 겹치고 국산 칩은 금융권에서 활로를 찾는다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -218684,13 +219160,23 @@
             "date": "2026-12-23",
             "file": "20261223-인텔-서-대규모-ai-칩-구매-약정-.md",
             "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+            "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+            "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권"
           }
         ]
       },
       {
         "date": "2026-12-23",
         "title": "AI가 만드는 AI와 제동 장치",
-        "summary": "연구 자동화가 빨라지자 연구소가 스스로 멈출 기준을 시험한다",
+        "summary": "연구를 맡은 AI가 감시를 피할 가능성까지 거론돼 통제 기준이 급해졌다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -218714,13 +219200,18 @@
           {
             "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
             "title": "Mathematicians challenge OpenAI to show its receipts"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+            "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
           }
         ]
       },
       {
         "date": "2026-12-23",
-        "title": "에이전트 시대의 보안 공백",
-        "summary": "공격은 확장 기능과 기기로 넓어지는데 공통 방어 기준은 비어 있다",
+        "title": "금융안정으로 번진 AI 보안",
+        "summary": "중앙은행이 AI 공격을 개별 사고가 아닌 금융권 전체의 위험으로 본다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -218745,35 +219236,16 @@
             "date": "2026-12-23",
             "file": "20261223-european-banks-are-g.md",
             "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
-          }
-        ]
-      },
-      {
-        "date": "2026-12-23",
-        "title": "커진 AI 플랫폼을 향한 견제",
-        "summary": "공용 기반을 쥔 기업에 규제 당국과 협력자가 중립성을 요구한다",
-        "articles": [
-          {
-            "date": "2026-12-23",
-            "file": "20261223-엔비디아의-17조-허깅페이스-인수-미.md",
-            "title": "엔비디아의 17조 허깅페이스 인수, 미국·EU 반독점 심사대에"
           },
           {
             "date": "2026-12-23",
-            "file": "20261223-indian-nonprofit-ask.md",
-            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+            "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+            "title": "한은 \"AI 사이버 위협 급증…금융권 전반으로 확산 우려\""
           },
           {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218755",
-            "title": "구글, AI 검색으로 방문자 감소 인정한 글 삭제...\"편집상 실수\""
-          },
-          {
-            "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
-            "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응"
-          },
-          {
-            "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-            "title": "Are we in the middle of the next crypto war?"
+            "date": "2026-12-23",
+            "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
+            "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고"
           }
         ]
       },
@@ -228154,7 +228626,7 @@
       {
         "date": "2026-12-23",
         "title": "칩 통제법의 반작용",
-        "summary": "서명도 전에 동맹이 반발하고 칩 기업의 신용과 주가가 흔들린다",
+        "summary": "동맹 반발과 우회 의혹이 겹치고 국산 칩은 금융권에서 활로를 찾는다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -228180,6 +228652,16 @@
             "date": "2026-12-23",
             "file": "20261223-인텔-서-대규모-ai-칩-구매-약정-.md",
             "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+            "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+            "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권"
           }
         ]
       },
@@ -235159,7 +235641,7 @@
       {
         "date": "2026-12-23",
         "title": "칩 통제법의 반작용",
-        "summary": "서명도 전에 동맹이 반발하고 칩 기업의 신용과 주가가 흔들린다",
+        "summary": "동맹 반발과 우회 의혹이 겹치고 국산 칩은 금융권에서 활로를 찾는다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -235185,13 +235667,23 @@
             "date": "2026-12-23",
             "file": "20261223-인텔-서-대규모-ai-칩-구매-약정-.md",
             "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+            "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+            "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권"
           }
         ]
       },
       {
         "date": "2026-12-23",
-        "title": "커진 AI 플랫폼을 향한 견제",
-        "summary": "공용 기반을 쥔 기업에 규제 당국과 협력자가 중립성을 요구한다",
+        "title": "AI가 흔드는 고객 접점과 수익",
+        "summary": "개인 비서가 고객 접점을 가져가자 기존 플랫폼의 수익과 중립성이 흔들린다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -235214,6 +235706,30 @@
           {
             "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
             "title": "Are we in the middle of the next crypto war?"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+            "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+            "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+            "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\""
+          },
+          {
+            "url": "https://www.hankyung.com/article/202612237155i",
+            "title": "AI 검색의 역설…검색량 늘어도 광고 성장세 꺾인 구글"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
+            "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'"
           }
         ]
       },
@@ -247731,7 +248247,7 @@
       {
         "date": "2026-12-23",
         "title": "AI가 만드는 AI와 제동 장치",
-        "summary": "연구 자동화가 빨라지자 연구소가 스스로 멈출 기준을 시험한다",
+        "summary": "연구를 맡은 AI가 감시를 피할 가능성까지 거론돼 통제 기준이 급해졌다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -247755,6 +248271,11 @@
           {
             "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
             "title": "Mathematicians challenge OpenAI to show its receipts"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+            "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
           }
         ]
       },
@@ -253131,7 +253652,7 @@
       {
         "date": "2026-12-23",
         "title": "AI가 만드는 AI와 제동 장치",
-        "summary": "연구 자동화가 빨라지자 연구소가 스스로 멈출 기준을 시험한다",
+        "summary": "연구를 맡은 AI가 감시를 피할 가능성까지 거론돼 통제 기준이 급해졌다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -253155,13 +253676,18 @@
           {
             "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
             "title": "Mathematicians challenge OpenAI to show its receipts"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+            "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
           }
         ]
       },
       {
         "date": "2026-12-23",
-        "title": "에이전트 시대의 보안 공백",
-        "summary": "공격은 확장 기능과 기기로 넓어지는데 공통 방어 기준은 비어 있다",
+        "title": "금융안정으로 번진 AI 보안",
+        "summary": "중앙은행이 AI 공격을 개별 사고가 아닌 금융권 전체의 위험으로 본다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -253186,6 +253712,69 @@
             "date": "2026-12-23",
             "file": "20261223-european-banks-are-g.md",
             "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+            "title": "한은 \"AI 사이버 위협 급증…금융권 전반으로 확산 우려\""
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
+            "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "AI가 흔드는 고객 접점과 수익",
+        "summary": "개인 비서가 고객 접점을 가져가자 기존 플랫폼의 수익과 중립성이 흔들린다",
+        "articles": [
+          {
+            "date": "2026-12-23",
+            "file": "20261223-엔비디아의-17조-허깅페이스-인수-미.md",
+            "title": "엔비디아의 17조 허깅페이스 인수, 미국·EU 반독점 심사대에"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-indian-nonprofit-ask.md",
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218755",
+            "title": "구글, AI 검색으로 방문자 감소 인정한 글 삭제...\"편집상 실수\""
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+            "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응"
+          },
+          {
+            "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+            "title": "Are we in the middle of the next crypto war?"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+            "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+            "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+            "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\""
+          },
+          {
+            "url": "https://www.hankyung.com/article/202612237155i",
+            "title": "AI 검색의 역설…검색량 늘어도 광고 성장세 꺾인 구글"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
+            "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'"
           }
         ]
       },
@@ -261783,8 +262372,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-23",
-        "title": "에이전트 시대의 보안 공백",
-        "summary": "공격은 확장 기능과 기기로 넓어지는데 공통 방어 기준은 비어 있다",
+        "title": "금융안정으로 번진 AI 보안",
+        "summary": "중앙은행이 AI 공격을 개별 사고가 아닌 금융권 전체의 위험으로 본다",
         "articles": [
           {
             "date": "2026-12-23",
@@ -261809,6 +262398,69 @@
             "date": "2026-12-23",
             "file": "20261223-european-banks-are-g.md",
             "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+            "title": "한은 \"AI 사이버 위협 급증…금융권 전반으로 확산 우려\""
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
+            "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-23",
+        "title": "AI가 흔드는 고객 접점과 수익",
+        "summary": "개인 비서가 고객 접점을 가져가자 기존 플랫폼의 수익과 중립성이 흔들린다",
+        "articles": [
+          {
+            "date": "2026-12-23",
+            "file": "20261223-엔비디아의-17조-허깅페이스-인수-미.md",
+            "title": "엔비디아의 17조 허깅페이스 인수, 미국·EU 반독점 심사대에"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-indian-nonprofit-ask.md",
+            "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218755",
+            "title": "구글, AI 검색으로 방문자 감소 인정한 글 삭제...\"편집상 실수\""
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+            "title": "앤트로픽에 쏟아진 개발자 반발...코드 삭제 제안 역대 최다 반응"
+          },
+          {
+            "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+            "title": "Are we in the middle of the next crypto war?"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+            "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+            "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+            "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\""
+          },
+          {
+            "url": "https://www.hankyung.com/article/202612237155i",
+            "title": "AI 검색의 역설…검색량 늘어도 광고 성장세 꺾인 구글"
+          },
+          {
+            "date": "2026-12-23",
+            "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
+            "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'"
           }
         ]
       },

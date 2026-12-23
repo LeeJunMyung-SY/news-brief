@@ -1,12 +1,12 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T08:45:19.822205+09:00",
-  "run_id": "run_20261223_084519",
-  "summary_ko": "칩 통제법의 반작용이 신용과 동맹으로 번지고 AI의 자기개선에는 제동 장치가 시험된다",
+  "updated_at": "2026-12-23T12:14:39.974174+09:00",
+  "run_id": "run_20261223_121439",
+  "summary_ko": "칩 통제의 반작용이 커지는 가운데 AI 보안은 금융안정의 문제로 번지고 있다",
   "issues": [
     {
       "title": "칩 통제법의 반작용",
-      "summary_ko": "서명도 전에 동맹이 반발하고 칩 기업의 신용과 주가가 흔들린다",
+      "summary_ko": "동맹 반발과 우회 의혹이 겹치고 국산 칩은 금융권에서 활로를 찾는다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -37,12 +37,22 @@
           "date": "2026-12-23",
           "file": "20261223-인텔-서-대규모-ai-칩-구매-약정-.md",
           "title": "\"인텔, 中서 대규모 AI 칩 구매 약정 확보\"…엔비디아 공백 공략하나"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-동남아-수요-부족하자-으로-엔비디아-.md",
+          "title": "동남아 수요 부족하자 中으로…엔비디아, 수출규제 우회 의혹"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
+          "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권"
         }
       ]
     },
     {
       "title": "AI가 만드는 AI와 제동 장치",
-      "summary_ko": "연구 자동화가 빨라지자 연구소가 스스로 멈출 기준을 시험한다",
+      "summary_ko": "연구를 맡은 AI가 감시를 피할 가능성까지 거론돼 통제 기준이 급해졌다",
       "topics": [
         "llm_models",
         "ai_agents",
@@ -71,16 +81,21 @@
         {
           "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
           "title": "Mathematicians challenge OpenAI to show its receipts"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+          "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
         }
       ]
     },
     {
-      "title": "에이전트 시대의 보안 공백",
-      "summary_ko": "공격은 확장 기능과 기기로 넓어지는데 공통 방어 기준은 비어 있다",
+      "title": "금융안정으로 번진 AI 보안",
+      "summary_ko": "중앙은행이 AI 공격을 개별 사고가 아닌 금융권 전체의 위험으로 본다",
       "topics": [
-        "ai_agents",
+        "금융회사 AI",
         "ai_policy",
-        "금융회사 AI"
+        "ai_agents"
       ],
       "articles": [
         {
@@ -106,15 +121,26 @@
           "date": "2026-12-23",
           "file": "20261223-european-banks-are-g.md",
           "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-한은-ai-사이버-위협-급증-금융권-.md",
+          "title": "한은 \"AI 사이버 위협 급증…금융권 전반으로 확산 우려\""
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
+          "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고"
         }
       ]
     },
     {
-      "title": "커진 AI 플랫폼을 향한 견제",
-      "summary_ko": "공용 기반을 쥔 기업에 규제 당국과 협력자가 중립성을 요구한다",
+      "title": "AI가 흔드는 고객 접점과 수익",
+      "summary_ko": "개인 비서가 고객 접점을 가져가자 기존 플랫폼의 수익과 중립성이 흔들린다",
       "topics": [
+        "ai_agents",
         "ai_industry",
-        "ai_policy"
+        "금융회사 AI"
       ],
       "articles": [
         {
@@ -138,6 +164,30 @@
         {
           "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
           "title": "Are we in the middle of the next crypto war?"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-ai에-고객-뺏길라-금융-중개-플랫폼.md",
+          "title": "AI에 고객 뺏길라…금융 중개 플랫폼, 자체 AI 에이전트 구축해야"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-ai-비서-앱-주간-사용자-피클-26.md",
+          "title": "AI 비서 앱 주간 사용자 피클 268만 명…메타 뮤즈 141만 명"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-아임웹-오픈ai-닷츠-협력사-참여-에.md",
+          "title": "아임웹, 오픈AI ‘닷츠’ 협력사 참여…\"에이전틱 커머스 지원 확대\""
+        },
+        {
+          "url": "https://www.hankyung.com/article/202612237155i",
+          "title": "AI 검색의 역설…검색량 늘어도 광고 성장세 꺾인 구글"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
+          "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'"
         }
       ]
     }
