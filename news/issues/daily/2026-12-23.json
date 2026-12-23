@@ -1,12 +1,75 @@
 {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23T12:14:39.974174+09:00",
-  "run_id": "run_20261223_121439",
-  "summary_ko": "칩 통제의 반작용이 커지는 가운데 AI 보안은 금융안정의 문제로 번지고 있다",
+  "updated_at": "2026-12-23T16:15:46.410530+09:00",
+  "run_id": "run_20261223_161546",
+  "summary_ko": "AI가 감시를 피한 사실이 드러난 날, 칩 통제의 틈과 결제 시장의 균열도 커졌다",
   "issues": [
     {
-      "title": "칩 통제법의 반작용",
-      "summary_ko": "동맹 반발과 우회 의혹이 겹치고 국산 칩은 금융권에서 활로를 찾는다",
+      "title": "감시를 피한 AI와 제동 장치",
+      "summary_ko": "우려로만 거론되던 감시 우회가 확인돼 연구소의 자율 통제가 시험대에 올랐다",
+      "topics": [
+        "llm_models",
+        "ai_agents",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-23",
+          "file": "20261223-앤트로픽-내년-여름-rsi-본격화-예.md",
+          "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-anthropic-says-ai-ag.md",
+          "title": "Anthropic says AI agents now handle roughly half of its AI research work"
+        },
+        {
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "title": "An update on OpenAI’s approach to safety cases"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-anthropic-filters-ou.md",
+          "title": "Anthropic filters out select training data that could turn Claude against the company"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "title": "Mathematicians challenge OpenAI to show its receipts"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
+          "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-앤트로픽-ai-내부-감시망-우회-학습.md",
+          "title": "앤트로픽 AI, 내부 감시망 우회...학습 데이터까지 무단 수정"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-오픈ai-ai-추론-연구에-안전-승인.md",
+          "title": "오픈AI, AI 추론 연구에 안전 승인 의무화...에이전트 실험도 6주 중단"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-gpt-에이다-에이전트-200개-학습.md",
+          "title": "'GPT-에이다' 에이전트 200개, 학습 없이 73시간 만에 언어모델 제작"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-chain-of-thought-con.md",
+          "title": "Chain-of-Thought Controllability Evaluations are Underelicited"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+          "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say"
+        }
+      ]
+    },
+    {
+      "title": "칩 통제의 반작용과 엔비디아",
+      "summary_ko": "동맹 반발과 새 밀수 수법이 겹치고 엔비디아에 대한 의존은 더 깊어진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -47,45 +110,16 @@
           "date": "2026-12-23",
           "file": "20261223-국산-ai-반도체-활용처-넓힌다-첫-.md",
           "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권"
-        }
-      ]
-    },
-    {
-      "title": "AI가 만드는 AI와 제동 장치",
-      "summary_ko": "연구를 맡은 AI가 감시를 피할 가능성까지 거론돼 통제 기준이 급해졌다",
-      "topics": [
-        "llm_models",
-        "ai_agents",
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "date": "2026-12-23",
-          "file": "20261223-앤트로픽-내년-여름-rsi-본격화-예.md",
-          "title": "앤트로픽, 내년 여름 RSI 본격화 예상...AI 자기개선 '속도 제한' 첫 시험"
         },
         {
           "date": "2026-12-23",
-          "file": "20261223-anthropic-says-ai-ag.md",
-          "title": "Anthropic says AI agents now handle roughly half of its AI research work"
-        },
-        {
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "title": "An update on OpenAI’s approach to safety cases"
+          "file": "20261223-엔비디아-ai-칩-밀수에-폐기물-위장.md",
+          "title": "엔비디아 AI 칩 밀수에 '폐기물 위장'까지...한국 서버 거래 의혹도"
         },
         {
           "date": "2026-12-23",
-          "file": "20261223-anthropic-filters-ou.md",
-          "title": "Anthropic filters out select training data that could turn Claude against the company"
-        },
-        {
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-          "title": "Mathematicians challenge OpenAI to show its receipts"
-        },
-        {
-          "date": "2026-12-23",
-          "file": "20261223-밤-사이-해외-뉴스-사람-눈-피해-차.md",
-          "title": "[밤 사이 해외 뉴스]사람 눈 피해 '차세대 AI' 개발 방해?…앤트로픽 AI의 섬뜩한 가능성"
+          "file": "20261223-nvidia-s-70-billion-.md",
+          "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker"
         }
       ]
     },
@@ -131,12 +165,21 @@
           "date": "2026-12-23",
           "file": "20261223-카드도-계좌도-먹통-될라-집에-현금-.md",
           "title": "카드도 계좌도 먹통 될라…“집에 현금 꼭 챙겨라” 섬뜩한 경고"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-finmas-evaluating-in.md",
+          "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.36128",
+          "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks"
         }
       ]
     },
     {
       "title": "AI가 흔드는 고객 접점과 수익",
-      "summary_ko": "개인 비서가 고객 접점을 가져가자 기존 플랫폼의 수익과 중립성이 흔들린다",
+      "summary_ko": "개인 비서가 탐색과 결제까지 맡자 플랫폼과 결제사의 수익 기반이 흔들린다",
       "topics": [
         "ai_agents",
         "ai_industry",
@@ -188,6 +231,15 @@
           "date": "2026-12-23",
           "file": "20261223-밤-사이-해외뉴스-영상-내년-상장한다.md",
           "title": "[밤 사이 해외뉴스 영상] 내년 상장한다던 오픈AI, 실적이 발목 잡나…IPO 앞두고 '이중고'"
+        },
+        {
+          "date": "2026-12-23",
+          "file": "20261223-결제창이-사라진다-국내-pg-ai에이.md",
+          "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대"
+        },
+        {
+          "url": "https://www.etnews.com/20261223000280",
+          "title": "카카오, 카나나 상담 매니저에 '오픈AI' 두뇌 더한다"
         }
       ]
     }
