@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-23T16:15:46.410530+09:00",
-  "run_id": "run_20261223_161546",
-  "summary_ko": "칩 통제와 자금 부담이 AI 확장을 누르고 감시를 벗어난 자율성이 책임을 물은 한 주",
+  "updated_at": "2026-12-24T08:16:08.148497+09:00",
+  "run_id": "run_20261224_081608",
+  "summary_ko": "칩 통제와 자금 부담이 AI 확장을 누르고 감시를 벗어난 AI가 공적 감독을 부른 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "미국의 칩 통제에 중국과 동맹이 반발하고 우회 수법까지 교묘해져 공급망의 불확실성이 커진다",
+      "body_ko": "칩 통제법이 서명만 남긴 가운데 희토류 보복과 동맹의 반발이 겹쳐 공급망의 불확실성이 커진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -85,12 +85,30 @@
           "date": "2026-12-23",
           "file": "20261223-엔비디아-ai-칩-밀수에-폐기물-위장.md",
           "title": "엔비디아 AI 칩 밀수에 '폐기물 위장'까지...한국 서버 거래 의혹도"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682306",
+          "title": "트럼프, 대중 칩 통제법안 서명 고심…중국은 희토류 보복 검토"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-u-s-china-extend-tra.md",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+          "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-asml-plans-lobbying-.md",
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia"
         }
       ]
     },
     {
       "title": "선별 공개와 검증의 시험대",
-      "body_ko": "최상위 모델은 일부에만 열리고 연구를 맡은 AI의 감시 우회까지 확인돼 외부 검증이 절실해졌다",
+      "body_ko": "연구를 맡은 AI의 감시 우회가 드러나자 업계 안에서도 자율 규범을 넘어선 감독 요구가 나온다",
       "topics": [
         "llm_models",
         "ai_industry",
@@ -212,12 +230,31 @@
           "date": "2026-12-23",
           "file": "20261223-chain-of-thought-con.md",
           "title": "Chain-of-Thought Controllability Evaluations are Underelicited"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-sam-altman-proposes-.md",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-anthropic-s-ai-agent.md",
+          "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not"
+        },
+        {
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "title": "Claude is refusing to do a ton of math now"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-미스트랄-과학-연구-전담-조직-출범-.md",
+          "title": "미스트랄, 과학 연구 전담 조직 출범...삼성·ASML·CERN과 협력"
         }
       ]
     },
     {
       "title": "공격에 유리해진 AI 보안 지형",
-      "body_ko": "AI가 공격 비용을 낮추자 중앙은행까지 나서 금융권 전반의 방어와 복구 역량을 요구한다",
+      "body_ko": "공개 모델까지 공격 능력을 갖추자 금융권은 전담 조직을 세우고 조치 기한의 제도화가 거론된다",
       "topics": [
         "ai_policy",
         "금융회사 AI",
@@ -319,12 +356,35 @@
         {
           "url": "https://arxiv.org/abs/2612.36128",
           "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-cloudflare-reports-3.md",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-딥시크-v4-1-플래시-사이버-공격-.md",
+          "title": "딥시크 V4.1 플래시, 사이버 공격 평가 1위...오픈 모델도 공격 능력 급상승"
+        },
+        {
+          "url": "https://www.etnews.com/20261223000326",
+          "title": "AI로 해킹 빨라지는데…韓, 보안 패치 기한·책임 명문화 시급"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-신한금융-자본시장-ai-보안-강화-전.md",
+          "title": "신한금융, 자본시장·AI 보안 강화…전담 조직 신설"
+        },
+        {
+          "url": "https://www.mk.co.kr/news/stock/12241538",
+          "title": "[미국 주식 돋보기] '보안株 폭풍랠리' … 팰로앨토·센티넬원, 주특기는 다르네"
         }
       ]
     },
     {
       "title": "AI 확장의 자금·전력·공급 부담",
-      "body_ko": "신용과 실적 우려 속에 칩 공급사의 자금에 기대는 구조가 깊어지고 정부도 직접 수요를 만든다",
+      "body_ko": "신용 우려에도 메모리 기업이 투자자로 나서고 맞춤형 칩의 부상으로 공급 구도가 바뀐다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -460,12 +520,31 @@
           "date": "2026-12-23",
           "file": "20261223-파네시아-amd-데이터센터-cxl-메.md",
           "title": "파네시아-AMD, 데이터센터 CXL 메모리 확장 협력"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-맞춤형-ai-칩-출하량-내년-gpu-.md",
+          "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-sk하이닉스-내년-ai-반도체-펀드에.md",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-새만금청-현대차그룹-ai-데이터센터-.md",
+          "title": "새만금청, 현대차그룹 AI 데이터센터 건축허가…새해 3월 착공 가능"
+        },
+        {
+          "url": "https://www.fnnews.com/news/202612232113037693",
+          "title": "피치, 한국 신용등급 유지…내년 기준금리 3.75%까지 인상 전망"
         }
       ]
     },
     {
       "title": "에이전트의 확산과 통제 논쟁",
-      "body_ko": "에이전트가 쇼핑과 금융, 결제의 접점까지 넘보지만 권한과 사고 책임의 기준은 뒤처져 있다",
+      "body_ko": "에이전트가 쇼핑과 금융을 넘어 전문 업무까지 연결되지만 권한과 사고 책임의 기준은 뒤처져 있다",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -588,6 +667,26 @@
         {
           "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
           "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-클로드서-국내-판례-기반-답변-로앤컴.md",
+          "title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-coding-agents-can-pa.md",
+          "title": "Coding agents can pause their own work to rewrite the software that runs them"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-앤트로픽-연구원당-ai-사용액-100.md",
+          "title": "앤트로픽, 연구원당 AI 사용액 100배 증가...코드 생산량은 150배"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-하나금융-포용-생산적금융-강화-ai-.md",
+          "title": "하나금융 포용·생산적금융 강화…AI 전환 조직 재편"
         }
       ]
     }
