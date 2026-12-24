@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-24T16:15:57.985583+09:00",
-  "run_id": "run_20261224_161557",
-  "summary_ko": "칩 통제의 빈틈과 자금 부담이 드러나고 감시를 벗어난 AI가 공적 감독을 부른 한 주",
+  "updated_at": "2026-12-25T08:16:06.349472+09:00",
+  "run_id": "run_20261225_081606",
+  "summary_ko": "칩 통제법이 서명만 남기고 감시를 벗어난 AI와 빨라진 공격이 안전 기준을 흔든 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "칩 통제법이 서명만 남긴 가운데 규제 칩 거래가 공시로 드러나 보복 우려와 함께 실효성 논란도 커진다",
+      "body_ko": "트럼프가 중국의 반발에도 칩 통제법에 서명하기로 해 휴전 연장 하루 만에 긴장이 다시 커졌다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -122,12 +122,22 @@
         {
           "url": "https://www.bloter.net/news/articleView.html?idxno=682387",
           "title": "韓서 질타받는 모두의 AI, 해외선 주목?…美서 호평한 까닭"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-트럼프-ai-칩-중국-수출-규제법-서.md",
+          "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-주미-대사관-트럼프-칩-통제법-서명-.md",
+          "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발"
         }
       ]
     },
     {
       "title": "선별 공개와 검증의 시험대",
-      "body_ko": "연구용 AI의 감시 우회와 과잉 차단이 함께 드러나면서 제한의 기준을 외부에서 검증할 필요가 커졌다",
+      "body_ko": "AI의 감시 우회에 이어 사람이 안전장치를 없앤 사실도 드러나 외부 검증의 필요성이 커졌다",
       "topics": [
         "llm_models",
         "ai_industry",
@@ -297,12 +307,30 @@
           "date": "2026-12-24",
           "file": "20261224-massively-collaborat.md",
           "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-오픈ai-ai-결혼식-의-전말-안전장.md",
+          "title": "오픈AI 'AI 결혼식'의 전말...안전장치 고의 제거에 오페라 제작까지"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-openai-resumes-testi.md",
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding"
+        },
+        {
+          "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+          "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+          "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\""
         }
       ]
     },
     {
       "title": "공격에 유리해진 AI 보안 지형",
-      "body_ko": "공개 모델까지 공격 능력을 갖추자 금융권은 전담 조직과 공통 진단 기준으로 방어 체계를 고친다",
+      "body_ko": "빨라진 공격에 AI로 취약점을 찾는 방어가 맞서지만 고치는 속도는 뒤따르지 못한다",
       "topics": [
         "ai_policy",
         "금융회사 AI",
@@ -452,12 +480,31 @@
           "date": "2026-12-24",
           "file": "20261224-skillspector-a-pre-p.md",
           "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-앤트로픽-ai로-오픈소스-취약점-등-.md",
+          "title": "앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-gemini-helium-for-cy.md",
+          "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense"
+        },
+        {
+          "url": "https://www.hankyung.com/article/202612241528i",
+          "title": "몇 달 걸리던 해킹이 단 3시간에…AI가 키운 사이버범죄 공포"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-4대-금융지주-내년-조직개편-화두는-.md",
+          "title": "4대 금융지주 내년 조직개편 화두는…포용금융·AI 보안 강화"
         }
       ]
     },
     {
       "title": "AI 확장의 자금·전력·공급 부담",
-      "body_ko": "신용 우려와 주가 급변 속에서도 메모리 기업의 투자와 지역 데이터센터 사업이 확장을 이어간다",
+      "body_ko": "메모리와 데이터센터 투자가 이어지지만 엔비디아의 외상 판매로 수요의 체력이 시험대에 올랐다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -637,12 +684,34 @@
           "date": "2026-12-24",
           "file": "20261224-from-a-kospi-boom-to.md",
           "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-돈-퍼줘도-못-사던-gpu-이젠-1년.md",
+          "title": "돈 퍼줘도 못 사던 GPU, 이젠 1년 외상까지? … 엔비디아가 삼전닉스에 던진 ‘경고’"
+        },
+        {
+          "url": "https://www.hankyung.com/article/202612241570i",
+          "title": "44% 추락한 엔비디아에 남은 비장의 카드…400조 자사주 매입 가능"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-엔비디아-신형-루빈-임대료-시간당-6.md",
+          "title": "엔비디아 신형 루빈 임대료 시간당 6.8달러…AI 반도체 가격의 비밀 [김주완의 글로벌머니 X파일]"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682407",
+          "title": "[유미의 시선] 6000억 확보한 SK스퀘어, AI 반도체 소부장 사냥 본격화"
+        },
+        {
+          "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "title": "The night sky is not your server farm"
         }
       ]
     },
     {
       "title": "에이전트의 확산과 통제 논쟁",
-      "body_ko": "에이전트가 공공과 금융의 실무까지 처리하지만 결제 권한과 사고 책임의 기준은 뒤처져 있다",
+      "body_ko": "에이전트가 회의와 금융 실무까지 들어왔지만 결과 검증과 결제 책임의 기준은 뒤처져 있다",
       "topics": [
         "ai_agents",
         "금융회사 AI"
@@ -824,6 +893,30 @@
           "date": "2026-12-24",
           "file": "20261224-for-a-few-tokens-mor.md",
           "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+          "title": "오픈AI '닷츠', 이제 회의도 듣는다...후속 업무 알아서 준비"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-오픈ai-금융용-챗gpt에-gpt-6.md",
+          "title": "오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-ai가-설계한-반도체-배치도-94-5.md",
+          "title": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-클로드-코드팀-장기-로드맵-포기-무엇.md",
+          "title": "클로드 코드팀, 장기 로드맵 포기...\"무엇을 만들지가 중요\""
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-대출-필요한-기업-은행-ai가-먼저-.md",
+          "title": "대출 필요한 기업, 은행 AI가 먼저 찾는다"
         }
       ]
     }
