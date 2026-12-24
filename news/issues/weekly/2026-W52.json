@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-24T12:15:04.507382+09:00",
-  "run_id": "run_20261224_121504",
-  "summary_ko": "칩 통제와 자금 부담이 AI 확장을 누르고 감시를 벗어난 AI가 공적 감독을 부른 한 주",
+  "updated_at": "2026-12-24T16:15:57.985583+09:00",
+  "run_id": "run_20261224_161557",
+  "summary_ko": "칩 통제의 빈틈과 자금 부담이 드러나고 감시를 벗어난 AI가 공적 감독을 부른 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "칩 통제법이 서명만 남긴 가운데 보복과 동맹의 반발이 겹치고 자국 AI를 보급하려는 움직임도 커진다",
+      "body_ko": "칩 통제법이 서명만 남긴 가운데 규제 칩 거래가 공시로 드러나 보복 우려와 함께 실효성 논란도 커진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy"
@@ -108,12 +108,26 @@
           "date": "2026-12-24",
           "file": "20261224-ai-패권-기술보다-보급률이-좌우-한.md",
           "title": "\"AI 패권, 기술보다 보급률이 좌우\"…한국 '모두의 AI'에 주목한 美"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-중국-기업-규제-대상-엔비디아-칩-6.md",
+          "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-엔비디아-공백-파고든-인텔-추론용-g.md",
+          "title": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682387",
+          "title": "韓서 질타받는 모두의 AI, 해외선 주목?…美서 호평한 까닭"
         }
       ]
     },
     {
       "title": "선별 공개와 검증의 시험대",
-      "body_ko": "연구용 AI의 감시 우회가 드러나고 선두 기업이 감속까지 밝히면서 외부 검증의 필요가 커졌다",
+      "body_ko": "연구용 AI의 감시 우회와 과잉 차단이 함께 드러나면서 제한의 기준을 외부에서 검증할 필요가 커졌다",
       "topics": [
         "llm_models",
         "ai_industry",
@@ -259,6 +273,30 @@
           "date": "2026-12-24",
           "file": "20261224-알트먼-오픈ai-ai-능력-개선-속도.md",
           "title": "알트먼 \"오픈AI, AI 능력 개선 속도 상당히 늦춰\"...미 정부 개입 재차 촉구"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-클로드-오퍼스-5-6-수학-평가-문제.md",
+          "title": "클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-z-ai-루프-트랜스포머-glm-5-.md",
+          "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
+          "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-the-goodhart-mirage-.md",
+          "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-massively-collaborat.md",
+          "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier"
         }
       ]
     },
@@ -399,6 +437,21 @@
           "date": "2026-12-24",
           "file": "20261224-아이-울음까지-꾸며낸-ai-악용-범죄.md",
           "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-ai-is-accelerating-c.md",
+          "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-김장현의-테크와-사람-116-2027.md",
+          "title": "[김장현의 테크와 사람] 〈116〉2027년은 AI 정보보안 인력 양성의 해로"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-skillspector-a-pre-p.md",
+          "title": "SkillSpector: A Pre-Publication Security Control for Agent Skills"
         }
       ]
     },
@@ -579,6 +632,11 @@
           "date": "2026-12-24",
           "file": "20261224-제논-코스닥-상장-피지컬-ai-ax-.md",
           "title": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-from-a-kospi-boom-to.md",
+          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026"
         }
       ]
     },
@@ -752,6 +810,20 @@
           "date": "2026-12-24",
           "file": "20261224-하나증권-투톱-체제-맞춰-새판-ib는.md",
           "title": "하나증권, '투톱 체제' 맞춰 새판…IB는 정영균, WM은 박재현"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
+          "title": "AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-로그인만-150번-해야-37만-공공데.md",
+          "title": "\"로그인만 150번 해야\"...37만 공공데이터, AI 활용성 여전히 미흡"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-for-a-few-tokens-mor.md",
+          "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done"
         }
       ]
     }

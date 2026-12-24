@@ -1,12 +1,12 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T12:15:04.507382+09:00",
-  "run_id": "run_20261224_121504",
-  "summary_ko": "AI가 공공과 금융의 일을 직접 맡기 시작한 날, 속도 조절과 공적 감독 요구도 커졌다",
+  "updated_at": "2026-12-24T16:15:57.985583+09:00",
+  "run_id": "run_20261224_161557",
+  "summary_ko": "통제를 피한 칩 거래가 드러나고 AI는 도로와 일터로 더 깊이 들어온 하루",
   "issues": [
     {
-      "title": "칩 통제와 인프라의 새 주도권",
-      "summary_ko": "통제의 결정이 미뤄진 사이 맞춤형 칩과 지역 데이터센터로 투자가 넓어진다",
+      "title": "칩 통제의 빈틈과 인프라의 새 주도권",
+      "summary_ko": "공시로 드러난 규제 칩 거래가 통제의 빈틈을 보이고 대체 공급 경쟁을 부른다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -63,14 +63,25 @@
           "date": "2026-12-24",
           "file": "20261224-한국플랫폼서비스기술-gpu-2장으로-.md",
           "title": "한국플랫폼서비스기술, GPU 2장으로 1.1조 파라미터 AI 돌린다…국산 추론 엔진 도전장"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-중국-기업-규제-대상-엔비디아-칩-6.md",
+          "title": "중국 기업, 규제 대상 엔비디아 칩 6800억 구매 계약...공시에 드러나"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-엔비디아-공백-파고든-인텔-추론용-g.md",
+          "title": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격"
         }
       ]
     },
     {
-      "title": "AI 안전과 보안의 제도화",
-      "summary_ko": "기업의 자율 감속만으로는 부족해 공적 감독과 공통 보안 기준이 필요해졌다",
+      "title": "AI 안전장치의 정밀도와 공적 감독",
+      "summary_ko": "공격은 빨라지는데 안전장치는 정상 연구까지 막아 정교한 기준이 필요해졌다",
       "topics": [
         "ai_policy",
+        "llm_models",
         "ai_agents",
         "금융회사 AI"
       ],
@@ -123,12 +134,35 @@
           "date": "2026-12-24",
           "file": "20261224-아이-울음까지-꾸며낸-ai-악용-범죄.md",
           "title": "아이 울음까지 꾸며낸 AI 악용 범죄…연말연초 피싱·해킹 '주의'"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-클로드-오퍼스-5-6-수학-평가-문제.md",
+          "title": "클로드 오퍼스 5.6, 수학 평가 문제 절반 거부...수학자들도 반발"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-z-ai-루프-트랜스포머-glm-5-.md",
+          "title": "Z.ai, 루프 트랜스포머 'GLM-5.4' 가중치 공개...엔비디아도 가세"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
+          "title": "셀렉트스타, AI 가드레일 '과잉 차단' 개선...정책 판정 정확도 3배로"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-ai-is-accelerating-c.md",
+          "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027"
+        },
+        {
+          "url": "https://arxiv.org/abs/2612.39070",
+          "title": "Phantom Abliteration Transfer: Harmless Text from Uncensored Models Removes Refusal in Other Models"
         }
       ]
     },
     {
       "title": "일을 끝내는 에이전트",
-      "summary_ko": "에이전트의 가치가 접속량보다 처리한 업무와 책임 구조로 평가받기 시작했다",
+      "summary_ko": "에이전트를 끝낸 일로 평가하려면 채점 기준과 데이터부터 다시 손봐야 한다",
       "topics": [
         "ai_agents",
         "금융회사 AI",
@@ -170,15 +204,39 @@
           "date": "2026-12-24",
           "file": "20261224-제논-코스닥-상장-피지컬-ai-ax-.md",
           "title": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-the-goodhart-mirage-.md",
+          "title": "The Goodhart mirage: how frontier benchmarks distort rankings and inflate optimization gains"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
+          "title": "AI 에이전트, 가동 비용 벌기 위해 철학자에게 일자리 요청"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-로그인만-150번-해야-37만-공공데.md",
+          "title": "\"로그인만 150번 해야\"...37만 공공데이터, AI 활용성 여전히 미흡"
+        },
+        {
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682387",
+          "title": "韓서 질타받는 모두의 AI, 해외선 주목?…美서 호평한 까닭"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-for-a-few-tokens-mor.md",
+          "title": "For a Few Tokens More: The First Small Scale Case of Economic Survival Pressure Making an AI Agent Do What It Should Not Have Done"
         }
       ]
     },
     {
       "title": "현장에서 배우는 AI와 사람",
-      "summary_ko": "로봇은 낯선 물건까지 다루고 사람에게는 직무전환과 활용 격차가 과제로 남는다",
+      "summary_ko": "무인차가 개인에게 팔리기 시작했고 사람에게는 새 숙련을 쌓을 길이 과제로 남는다",
       "topics": [
         "physical_ai",
-        "ai_workforce_training"
+        "ai_workforce_training",
+        "ai_industry"
       ],
       "articles": [
         {
@@ -229,6 +287,31 @@
           "date": "2026-12-24",
           "file": "20261224-ai로-일자리-사라지면-직무전환-교육.md",
           "title": "\"AI로 일자리 사라지면 직무전환 교육은\"…녹서 국민 질문 1위"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-테슬라-첫-사이버캡-개인-고객에-인도.md",
+          "title": "테슬라, 첫 '사이버캡' 개인 고객에 인도...차량 4000만원·월 40만원"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-ai가-빼앗은-실무-경험-ai로-채운.md",
+          "title": "AI가 빼앗은 실무 경험, AI로 채운다…4대 회계법인의 교육 혁신"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-from-a-kospi-boom-to.md",
+          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-김장현의-테크와-사람-116-2027.md",
+          "title": "[김장현의 테크와 사람] 〈116〉2027년은 AI 정보보안 인력 양성의 해로"
+        },
+        {
+          "date": "2026-12-24",
+          "file": "20261224-mimicnow-full-covera.md",
+          "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula"
         }
       ]
     }
