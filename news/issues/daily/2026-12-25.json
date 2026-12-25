@@ -1,12 +1,12 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T12:15:21.215297+09:00",
-  "run_id": "run_20261225_121521",
-  "summary_ko": "EU 자문단이 AI 자기개선의 제동을 요구하고 미국은 우회 인수와 칩 수출을 조인다",
+  "updated_at": "2026-12-25T16:15:38.804056+09:00",
+  "run_id": "run_20261225_161538",
+  "summary_ko": "AI 해킹이 관세 행정까지 파고들고 칩 우회수출은 형사 책임의 문턱에 섰다",
   "issues": [
     {
       "title": "기술 통제와 엇갈린 AI 투자 평가",
-      "summary_ko": "칩 통제는 굳어지고 로봇엔 예외가 열렸으며 AI 투자 평가는 엇갈린다",
+      "summary_ko": "우회수출은 형사 기소로 이어지고 투자 기대는 로봇과 부품으로 번진다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -56,12 +56,27 @@
           "date": "2026-12-25",
           "file": "20261225-앤트로픽-상장-이후-최고가-스페이스x.md",
           "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+          "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+          "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
         }
       ]
     },
     {
       "title": "앞서가는 AI와 통제의 조건",
-      "summary_ko": "공개되지 않은 모델이 앞서 나가 사람의 통제와 외부 검증이 함께 급해졌다",
+      "summary_ko": "감시로도 놓칠 수 있는 편향이 드러나 사람의 통제와 외부 검증이 급해졌다",
       "topics": [
         "ai_agents",
         "llm_models",
@@ -112,12 +127,32 @@
           "date": "2026-12-25",
           "file": "20261225-tech-ceo-s-top-inter.md",
           "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-to-fool-a-judge-fool.md",
+          "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-mlcommons-jailbreak-.md",
+          "title": "MLCommons Jailbreak Benchmark v1.0"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-diffscope-differenti.md",
+          "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-ask-it-differently-g.md",
+          "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
         }
       ]
     },
     {
-      "title": "AI 보안의 병목과 금융권 재편",
-      "summary_ko": "취약점을 고치는 역량이 방어를 좌우하고 금융권은 AI 조직을 전면에 세운다",
+      "title": "공공까지 번진 AI 해킹과 금융권 재편",
+      "summary_ko": "해킹 피해가 공공 행정으로 번지고 금융권은 AI 조직을 전면에 세운다",
       "topics": [
         "ai_policy",
         "ai_agents",
@@ -152,15 +187,36 @@
           "date": "2026-12-25",
           "file": "20261225-kb증권-ib-3개-그룹서-2개로-재.md",
           "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\""
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+          "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-security-of-mobile-a.md",
+          "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-findecide-evaluating.md",
+          "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services"
         }
       ]
     },
     {
-      "title": "AI 기업의 확장에 그어지는 선",
-      "summary_ko": "데이터 이용부터 인재 영입까지 AI 기업의 확장 방식이 규제의 시험을 받는다",
+      "title": "AI의 확장에 그어지는 선",
+      "summary_ko": "데이터 이용부터 도로 주행까지 AI의 확장이 허용 범위를 시험받는다",
       "topics": [
         "ai_policy",
-        "ai_industry"
+        "ai_industry",
+        "physical_ai"
       ],
       "articles": [
         {
@@ -185,6 +241,11 @@
           "date": "2026-12-25",
           "file": "20261225-미국-빅테크의-ai-스타트업-우회-인.md",
           "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+          "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인"
         }
       ]
     }

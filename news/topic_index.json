@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-25T03:15:22+00:00",
+  "generated_at": "2026-12-25T07:15:39+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2092,
+      "count": 2096,
       "latest_date": "2026-12-25"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1666,
+      "count": 1669,
       "latest_date": "2026-12-25"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4756,
+      "count": 4759,
       "latest_date": "2026-12-25"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2211,
+      "count": 2217,
       "latest_date": "2026-12-25"
     },
     {
@@ -61,14 +61,14 @@
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1563,
+      "count": 1568,
       "latest_date": "2026-12-25"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 819,
+      "count": 822,
       "latest_date": "2026-12-25"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1399,
+      "count": 1401,
       "latest_date": "2026-12-25"
     }
   ],
@@ -209,6 +209,49 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-diffscope-differenti.md",
+        "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses",
+        "importance": 6,
+        "tags": [
+          "#coding",
+          "#agent-safety",
+          "#research-paper",
+          "#testing"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.39844"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-security-of-mobile-a.md",
+        "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+        "importance": 6,
+        "tags": [
+          "#agent-security",
+          "#mobile",
+          "#research-paper",
+          "#threat-model"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40648"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-공무원이-만든-법령-검색-공문서-처리.md",
+        "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
+        "importance": 6,
+        "tags": [
+          "#mcp",
+          "#chatgpt",
+          "#public-sector",
+          "#legal-ai",
+          "#plugin"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261225114738"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-코그니션-아이폰-아이패드용-데빈-출시.md",
         "title": "코그니션, 아이폰·아이패드용 '데빈' 출시...이동 중에도 코딩 작업 관리",
         "importance": 6,
@@ -220,6 +263,20 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218862"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-클로드-코드-실행-시간-95-는-대기.md",
+        "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+        "importance": 6,
+        "tags": [
+          "#coding",
+          "#efficiency",
+          "#research-paper",
+          "#claude-code"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218860"
       },
       {
         "date": "2026-12-25",
@@ -30517,6 +30574,21 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-mlcommons-jailbreak-.md",
+        "title": "MLCommons Jailbreak Benchmark v1.0",
+        "importance": 7,
+        "tags": [
+          "#benchmark",
+          "#jailbreak",
+          "#safety-evaluation",
+          "#mlcommons",
+          "#research-paper"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2610.02827"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-openai-resumes-testi.md",
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "importance": 7,
@@ -30528,6 +30600,36 @@
         ],
         "source": "The Verge AI",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-to-fool-a-judge-fool.md",
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "importance": 7,
+        "tags": [
+          "#research-paper",
+          "#alignment",
+          "#interpretability",
+          "#chain-of-thought",
+          "#reinforcement-learning"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.29341"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-애플-맥북서-3초-만에-3d-객체-생.md",
+        "title": "애플, 맥북서 3초 만에 3D 객체 생성...AI와 가상 공간 제작까지",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#3d-generation",
+          "#on-device",
+          "#apple",
+          "#multimodal"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218868"
       },
       {
         "date": "2026-12-25",
@@ -30556,6 +30658,35 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218864"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-ask-it-differently-g.md",
+        "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models",
+        "importance": 6,
+        "tags": [
+          "#research-paper",
+          "#reliability",
+          "#prompting",
+          "#decision-making"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40778"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-findecide-evaluating.md",
+        "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+        "importance": 6,
+        "tags": [
+          "#benchmark",
+          "#financial-services",
+          "#korean-llm",
+          "#kakaobank",
+          "#research-paper"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40210"
       },
       {
         "date": "2026-12-25",
@@ -53082,6 +53213,20 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+        "title": "[속보] 관세청 '여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정'",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#cybersecurity",
+          "#data-breach",
+          "#public-sector"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261225038000002"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-앤트로픽-ai로-오픈소스-취약점-등-.md",
         "title": "앤트로픽, AI로 오픈소스 취약점 등 8만5000건 보고...25% 수정",
         "importance": 8,
@@ -53124,6 +53269,21 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-mlcommons-jailbreak-.md",
+        "title": "MLCommons Jailbreak Benchmark v1.0",
+        "importance": 7,
+        "tags": [
+          "#benchmark",
+          "#jailbreak",
+          "#safety-evaluation",
+          "#mlcommons",
+          "#research-paper"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2610.02827"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-openai-resumes-testi.md",
         "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
         "importance": 7,
@@ -53135,6 +53295,21 @@
         ],
         "source": "The Verge AI",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-to-fool-a-judge-fool.md",
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "importance": 7,
+        "tags": [
+          "#research-paper",
+          "#alignment",
+          "#interpretability",
+          "#chain-of-thought",
+          "#reinforcement-learning"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.29341"
       },
       {
         "date": "2026-12-25",
@@ -53153,6 +53328,21 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+        "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#gpu",
+          "#nvidia",
+          "#singapore",
+          "#enforcement"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261225113221"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-주미-대사관-트럼프-칩-통제법-서명-.md",
         "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발",
         "importance": 7,
@@ -53167,6 +53357,20 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-security-of-mobile-a.md",
+        "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+        "importance": 6,
+        "tags": [
+          "#agent-security",
+          "#mobile",
+          "#research-paper",
+          "#threat-model"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40648"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-국가자격시험-ai부정-검증대상-8천9.md",
         "title": "국가자격시험 AI부정 검증대상 8천901명 추려…'의심단계 아냐'",
         "importance": 6,
@@ -53178,6 +53382,20 @@
         ],
         "source": "연합뉴스 경제",
         "url": "https://www.yna.co.kr/view/AKR20261224170600530"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+        "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#regulation",
+          "#level4",
+          "#germany"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261225000044"
       },
       {
         "date": "2026-12-24",
@@ -85061,6 +85279,21 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+        "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#gpu",
+          "#nvidia",
+          "#singapore",
+          "#enforcement"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261225113221"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-오픈ai-금융용-챗gpt에-gpt-6.md",
         "title": "오픈AI, 금융용 챗GPT에 'GPT-6.3 아스트라' 적용...MS 오피스 연동 강화",
         "importance": 7,
@@ -85086,6 +85319,34 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261224173233"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+        "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+        "importance": 6,
+        "tags": [
+          "#investment",
+          "#mlcc",
+          "#supply-chain",
+          "#samsung"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612251927i"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+        "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#robotics",
+          "#stock-market",
+          "#hyundai"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12242782"
       },
       {
         "date": "2026-12-25",
@@ -163365,6 +163626,21 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+        "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+        "importance": 7,
+        "tags": [
+          "#export-control",
+          "#gpu",
+          "#nvidia",
+          "#singapore",
+          "#enforcement"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261225113221"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-주미-대사관-트럼프-칩-통제법-서명-.md",
         "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발",
         "importance": 7,
@@ -163379,6 +163655,20 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+        "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응",
+        "importance": 6,
+        "tags": [
+          "#investment",
+          "#mlcc",
+          "#supply-chain",
+          "#samsung"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612251927i"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-엔비디아-신형-루빈-임대료-시간당-6.md",
         "title": "엔비디아 신형 루빈 임대료 시간당 6.8달러…AI 반도체 가격의 비밀 [김주완의 글로벌머니 X파일]",
         "importance": 6,
@@ -163390,6 +163680,20 @@
         ],
         "source": "한국경제 경제",
         "url": "https://www.hankyung.com/article/202612240535i"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-클로드-코드-실행-시간-95-는-대기.md",
+        "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능",
+        "importance": 6,
+        "tags": [
+          "#coding",
+          "#efficiency",
+          "#research-paper",
+          "#claude-code"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218860"
       },
       {
         "date": "2026-12-24",
@@ -187372,6 +187676,35 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+        "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁",
+        "importance": 6,
+        "tags": [
+          "#financial-services",
+          "#reorganization",
+          "#digital-asset",
+          "#korea"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12242793"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-findecide-evaluating.md",
+        "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+        "importance": 6,
+        "tags": [
+          "#benchmark",
+          "#financial-services",
+          "#korean-llm",
+          "#kakaobank",
+          "#research-paper"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40210"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-kb증권-ib-3개-그룹서-2개로-재.md",
         "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로",
         "importance": 6,
@@ -207862,6 +208195,34 @@
       },
       {
         "date": "2026-12-25",
+        "file": "20261225-wedex-can-frontier-m.md",
+        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#benchmark",
+          "#dexterous-manipulation",
+          "#research-paper"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.40532"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+        "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#robotics",
+          "#stock-market",
+          "#hyundai"
+        ],
+        "source": "매일경제 증권",
+        "url": "https://www.mk.co.kr/news/stock/12242782"
+      },
+      {
+        "date": "2026-12-25",
         "file": "20261225-새만금-새도약-35년-희망고문-끊어낸.md",
         "title": "[새만금 새도약] ① 35년 희망고문 끊어낸 '피지컬AI'",
         "importance": 6,
@@ -207873,6 +208234,20 @@
         ],
         "source": "연합뉴스 경제",
         "url": "https://www.yna.co.kr/view/AKR20261223142600055"
+      },
+      {
+        "date": "2026-12-25",
+        "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+        "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#regulation",
+          "#level4",
+          "#germany"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261225000044"
       },
       {
         "date": "2026-12-25",
@@ -222173,7 +222548,7 @@
       {
         "date": "2026-12-25",
         "title": "기술 통제와 엇갈린 AI 투자 평가",
-        "summary": "칩 통제는 굳어지고 로봇엔 예외가 열렸으며 AI 투자 평가는 엇갈린다",
+        "summary": "우회수출은 형사 기소로 이어지고 투자 기대는 로봇과 부품으로 번진다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -222217,13 +222592,28 @@
             "date": "2026-12-25",
             "file": "20261225-앤트로픽-상장-이후-최고가-스페이스x.md",
             "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+            "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+            "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+            "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
           }
         ]
       },
       {
         "date": "2026-12-25",
         "title": "앞서가는 AI와 통제의 조건",
-        "summary": "공개되지 않은 모델이 앞서 나가 사람의 통제와 외부 검증이 함께 급해졌다",
+        "summary": "감시로도 놓칠 수 있는 편향이 드러나 사람의 통제와 외부 검증이 급해졌다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -222268,13 +222658,33 @@
             "date": "2026-12-25",
             "file": "20261225-tech-ceo-s-top-inter.md",
             "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-to-fool-a-judge-fool.md",
+            "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-mlcommons-jailbreak-.md",
+            "title": "MLCommons Jailbreak Benchmark v1.0"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-diffscope-differenti.md",
+            "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-ask-it-differently-g.md",
+            "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
           }
         ]
       },
       {
         "date": "2026-12-25",
-        "title": "AI 보안의 병목과 금융권 재편",
-        "summary": "취약점을 고치는 역량이 방어를 좌우하고 금융권은 AI 조직을 전면에 세운다",
+        "title": "공공까지 번진 AI 해킹과 금융권 재편",
+        "summary": "해킹 피해가 공공 행정으로 번지고 금융권은 AI 조직을 전면에 세운다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -222304,13 +222714,33 @@
             "date": "2026-12-25",
             "file": "20261225-kb증권-ib-3개-그룹서-2개로-재.md",
             "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+            "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\""
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+            "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-security-of-mobile-a.md",
+            "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-findecide-evaluating.md",
+            "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services"
           }
         ]
       },
       {
         "date": "2026-12-25",
-        "title": "AI 기업의 확장에 그어지는 선",
-        "summary": "데이터 이용부터 인재 영입까지 AI 기업의 확장 방식이 규제의 시험을 받는다",
+        "title": "AI의 확장에 그어지는 선",
+        "summary": "데이터 이용부터 도로 주행까지 AI의 확장이 허용 범위를 시험받는다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -222334,6 +222764,11 @@
             "date": "2026-12-25",
             "file": "20261225-미국-빅테크의-ai-스타트업-우회-인.md",
             "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+            "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인"
           }
         ]
       },
@@ -232087,7 +232522,7 @@
       {
         "date": "2026-12-25",
         "title": "기술 통제와 엇갈린 AI 투자 평가",
-        "summary": "칩 통제는 굳어지고 로봇엔 예외가 열렸으며 AI 투자 평가는 엇갈린다",
+        "summary": "우회수출은 형사 기소로 이어지고 투자 기대는 로봇과 부품으로 번진다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -232131,6 +232566,21 @@
             "date": "2026-12-25",
             "file": "20261225-앤트로픽-상장-이후-최고가-스페이스x.md",
             "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+            "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+            "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+            "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
           }
         ]
       },
@@ -239230,7 +239680,7 @@
       {
         "date": "2026-12-25",
         "title": "기술 통제와 엇갈린 AI 투자 평가",
-        "summary": "칩 통제는 굳어지고 로봇엔 예외가 열렸으며 AI 투자 평가는 엇갈린다",
+        "summary": "우회수출은 형사 기소로 이어지고 투자 기대는 로봇과 부품으로 번진다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -239274,13 +239724,28 @@
             "date": "2026-12-25",
             "file": "20261225-앤트로픽-상장-이후-최고가-스페이스x.md",
             "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+            "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+            "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+            "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
           }
         ]
       },
       {
         "date": "2026-12-25",
-        "title": "AI 기업의 확장에 그어지는 선",
-        "summary": "데이터 이용부터 인재 영입까지 AI 기업의 확장 방식이 규제의 시험을 받는다",
+        "title": "AI의 확장에 그어지는 선",
+        "summary": "데이터 이용부터 도로 주행까지 AI의 확장이 허용 범위를 시험받는다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -239304,6 +239769,11 @@
             "date": "2026-12-25",
             "file": "20261225-미국-빅테크의-ai-스타트업-우회-인.md",
             "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+            "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인"
           }
         ]
       },
@@ -252149,7 +252619,7 @@
       {
         "date": "2026-12-25",
         "title": "기술 통제와 엇갈린 AI 투자 평가",
-        "summary": "칩 통제는 굳어지고 로봇엔 예외가 열렸으며 AI 투자 평가는 엇갈린다",
+        "summary": "우회수출은 형사 기소로 이어지고 투자 기대는 로봇과 부품으로 번진다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -252193,6 +252663,56 @@
             "date": "2026-12-25",
             "file": "20261225-앤트로픽-상장-이후-최고가-스페이스x.md",
             "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+            "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+            "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+            "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-25",
+        "title": "AI의 확장에 그어지는 선",
+        "summary": "데이터 이용부터 도로 주행까지 AI의 확장이 허용 범위를 시험받는다",
+        "articles": [
+          {
+            "date": "2026-12-25",
+            "file": "20261225-메타-네덜란드서-스마트-안경-판매-금.md",
+            "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-meta-employees-knew-.md",
+            "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’"
+          },
+          {
+            "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+            "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research"
+          },
+          {
+            "url": "https://www.yna.co.kr/view/AKR20261224134000001",
+            "title": "韓총리 \"AI 대전환시대엔 지식재산이 경쟁력…인재 양성에 속도\""
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-미국-빅테크의-ai-스타트업-우회-인.md",
+            "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-아우디-카리아드-독일-아우토반-레벨4.md",
+            "title": "아우디·카리아드, 독일 아우토반 '레벨4 자율주행' 실도로 시험 승인"
           }
         ]
       },
@@ -253901,7 +254421,7 @@
       {
         "date": "2026-12-25",
         "title": "앞서가는 AI와 통제의 조건",
-        "summary": "공개되지 않은 모델이 앞서 나가 사람의 통제와 외부 검증이 함께 급해졌다",
+        "summary": "감시로도 놓칠 수 있는 편향이 드러나 사람의 통제와 외부 검증이 급해졌다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -253946,13 +254466,33 @@
             "date": "2026-12-25",
             "file": "20261225-tech-ceo-s-top-inter.md",
             "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-to-fool-a-judge-fool.md",
+            "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-mlcommons-jailbreak-.md",
+            "title": "MLCommons Jailbreak Benchmark v1.0"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-diffscope-differenti.md",
+            "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-ask-it-differently-g.md",
+            "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
           }
         ]
       },
       {
         "date": "2026-12-25",
-        "title": "AI 보안의 병목과 금융권 재편",
-        "summary": "취약점을 고치는 역량이 방어를 좌우하고 금융권은 AI 조직을 전면에 세운다",
+        "title": "공공까지 번진 AI 해킹과 금융권 재편",
+        "summary": "해킹 피해가 공공 행정으로 번지고 금융권은 AI 조직을 전면에 세운다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -253982,6 +254522,26 @@
             "date": "2026-12-25",
             "file": "20261225-kb증권-ib-3개-그룹서-2개로-재.md",
             "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+            "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\""
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+            "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-security-of-mobile-a.md",
+            "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-findecide-evaluating.md",
+            "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services"
           }
         ]
       },
@@ -262895,7 +263455,7 @@
       {
         "date": "2026-12-25",
         "title": "앞서가는 AI와 통제의 조건",
-        "summary": "공개되지 않은 모델이 앞서 나가 사람의 통제와 외부 검증이 함께 급해졌다",
+        "summary": "감시로도 놓칠 수 있는 편향이 드러나 사람의 통제와 외부 검증이 급해졌다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -262940,6 +263500,26 @@
             "date": "2026-12-25",
             "file": "20261225-tech-ceo-s-top-inter.md",
             "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-to-fool-a-judge-fool.md",
+            "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-mlcommons-jailbreak-.md",
+            "title": "MLCommons Jailbreak Benchmark v1.0"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-diffscope-differenti.md",
+            "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-ask-it-differently-g.md",
+            "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
           }
         ]
       },
@@ -268454,7 +269034,7 @@
       {
         "date": "2026-12-25",
         "title": "앞서가는 AI와 통제의 조건",
-        "summary": "공개되지 않은 모델이 앞서 나가 사람의 통제와 외부 검증이 함께 급해졌다",
+        "summary": "감시로도 놓칠 수 있는 편향이 드러나 사람의 통제와 외부 검증이 급해졌다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -268499,6 +269079,26 @@
             "date": "2026-12-25",
             "file": "20261225-tech-ceo-s-top-inter.md",
             "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-to-fool-a-judge-fool.md",
+            "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-mlcommons-jailbreak-.md",
+            "title": "MLCommons Jailbreak Benchmark v1.0"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-diffscope-differenti.md",
+            "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-ask-it-differently-g.md",
+            "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
           }
         ]
       },
@@ -269328,8 +269928,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-25",
-        "title": "AI 보안의 병목과 금융권 재편",
-        "summary": "취약점을 고치는 역량이 방어를 좌우하고 금융권은 AI 조직을 전면에 세운다",
+        "title": "공공까지 번진 AI 해킹과 금융권 재편",
+        "summary": "해킹 피해가 공공 행정으로 번지고 금융권은 AI 조직을 전면에 세운다",
         "articles": [
           {
             "date": "2026-12-25",
@@ -269359,6 +269959,26 @@
             "date": "2026-12-25",
             "file": "20261225-kb증권-ib-3개-그룹서-2개로-재.md",
             "title": "KB증권, IB 3개 그룹서 2개로 재편...AI·디지털본부 대표 직속으로"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+            "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\""
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+            "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-security-of-mobile-a.md",
+            "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
+          },
+          {
+            "date": "2026-12-25",
+            "file": "20261225-findecide-evaluating.md",
+            "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services"
           }
         ]
       },

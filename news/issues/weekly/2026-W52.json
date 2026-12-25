@@ -1,12 +1,12 @@
 {
   "week": "2026-W52",
-  "updated_at": "2026-12-25T12:15:21.215297+09:00",
-  "run_id": "run_20261225_121521",
-  "summary_ko": "칩 통제법이 서명만 남고 AI의 자기개선과 공격을 막을 안전 기준이 급해진 한 주",
+  "updated_at": "2026-12-25T16:15:38.804056+09:00",
+  "run_id": "run_20261225_161538",
+  "summary_ko": "칩 통제법이 서명만 남고 AI 해킹이 공공 행정까지 번져 안전 기준이 급해진 한 주",
   "issues": [
     {
       "title": "AI 기술의 진영화",
-      "body_ko": "칩 통제법 서명이 예고되며 긴장이 커졌고 외국산 로봇 규제에서는 조건부 예외가 나왔다",
+      "body_ko": "칩 통제법 서명이 예고된 가운데 싱가포르도 우회수출 의혹 기업의 형사 기소에 나선다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -138,6 +138,11 @@
           "date": "2026-12-25",
           "file": "20261225-레인보우로보틱스-수출길-다시-열렸다-.md",
           "title": "레인보우로보틱스, 美 수출길 다시 열렸다…'RB-Y1' 조건부 승인 획득"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-싱가포르-엔비디아-gpu-우회수출-의.md",
+          "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
         }
       ]
     },
@@ -341,12 +346,27 @@
           "date": "2026-12-25",
           "file": "20261225-오픈ai-미공개-모델-7종-성능-공개.md",
           "title": "오픈AI, 미공개 모델 7종 성능 공개...수면 위로 드러나는 '내부 AI' 경쟁"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-to-fool-a-judge-fool.md",
+          "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-mlcommons-jailbreak-.md",
+          "title": "MLCommons Jailbreak Benchmark v1.0"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-ask-it-differently-g.md",
+          "title": "Ask It Differently, Get a Different Verdict: How Rewording Steers the Business Judgments of Large Language Models"
         }
       ]
     },
     {
       "title": "공격에 유리해진 AI 보안 지형",
-      "body_ko": "빨라진 공격에 AI로 취약점을 찾는 방어가 맞서지만 고치는 속도는 뒤따르지 못한다",
+      "body_ko": "빨라진 공격의 피해가 공공 행정까지 번졌지만 취약점을 고치는 속도는 뒤따르지 못한다",
       "topics": [
         "ai_policy",
         "금융회사 AI",
@@ -520,12 +540,22 @@
           "date": "2026-12-25",
           "file": "20261225-해킹-쇼크-딛고-새해-ai-금융-원년.md",
           "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-속보-관세청-여행자-세관신고-웹-ai.md",
+          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\""
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-security-of-mobile-a.md",
+          "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth"
         }
       ]
     },
     {
       "title": "AI 확장의 자금·전력·공급 부담",
-      "body_ko": "메모리와 데이터센터 투자가 이어지지만 AI 수익성을 둘러싼 시장의 평가는 엇갈린다",
+      "body_ko": "메모리에서 부품까지 투자가 이어지지만 AI 수익성을 둘러싼 시장의 평가는 엇갈린다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -747,12 +777,22 @@
           "date": "2026-12-25",
           "file": "20261225-ai가-sw-시장-잠식한다더니-오히려.md",
           "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-단독-삼성전기-부산-mlcc-공장에-.md",
+          "title": "[단독] 삼성전기, 부산 MLCC 공장에 8000억 투자…AI·전장 수요 대응"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-로봇산업-기대감에-현대차-주가-20-.md",
+          "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]"
         }
       ]
     },
     {
       "title": "에이전트의 확산과 통제 논쟁",
-      "body_ko": "에이전트가 회의와 금융 실무에 이어 모바일까지 들어왔지만 결과 검증과 책임 기준은 뒤처져 있다",
+      "body_ko": "에이전트가 금융 실무와 행정 도구로 넓어졌지만 결과 검증과 책임 기준은 뒤처져 있다",
       "topics": [
         "ai_agents",
         "금융회사 AI",
@@ -974,6 +1014,31 @@
           "date": "2026-12-25",
           "file": "20261225-tech-ceo-s-top-inter.md",
           "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-공무원이-만든-법령-검색-공문서-처리.md",
+          "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-클로드-코드-실행-시간-95-는-대기.md",
+          "title": "클로드 코드, 실행 시간 95%는 대기...메모리 최대 84% 절감 가능"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-diffscope-differenti.md",
+          "title": "DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-5대-금융-자본시장-ai-디지털자산-.md",
+          "title": "5대 금융, 자본시장·AI·디지털자산 선점 경쟁"
+        },
+        {
+          "date": "2026-12-25",
+          "file": "20261225-findecide-evaluating.md",
+          "title": "FinDecide: Evaluating Decision Models for Korean Financial AI Services"
         }
       ]
     }
