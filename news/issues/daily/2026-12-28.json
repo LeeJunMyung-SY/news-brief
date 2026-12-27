@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T08:13:06.176014+09:00",
+  "run_id": "run_20261228_081306",
+  "summary_ko": "칩 통제와 투자 부담이 커지는 가운데 AI 결과를 검증할 필요도 높아졌다",
+  "issues": [
+    {
+      "title": "미국 칩 통제법 충돌",
+      "summary_ko": "대통령과 의회의 엇박자로 AI 칩 수출 규칙이 불확실해졌다",
+      "topics": [
+        "ai_policy",
+        "ai_compute_energy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-28",
+          "file": "20261228-트럼프-반도체-수출통제법-서명-않겠다.md",
+          "title": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…거부권 행사는 안할 듯"
+        }
+      ]
+    },
+    {
+      "title": "AI 과학의 성과와 검증",
+      "summary_ko": "발견의 속도가 빨라지며 이를 걸러낼 검증이 병목이 됐다",
+      "topics": [
+        "llm_models"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-28",
+          "file": "20261228-openai-says-its-ai-h.md",
+          "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+          "title": "하버드·스탠퍼드 연구진, 클로드 생물학 가설 비판...\"시간 낭비\""
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+          "title": "AI가 만들어낸 가짜 논문 인용 급증...동료 평가도 절반 가까이 놓쳐"
+        }
+      ]
+    },
+    {
+      "title": "HBM 선두 경쟁과 투자 부담",
+      "summary_ko": "메모리 경쟁은 빨라지는데 투자금의 신용위험은 커지고 있다",
+      "topics": [
+        "ai_compute_energy",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-28",
+          "file": "20261228-sk하이닉스-7세대-hbm4e-8단-.md",
+          "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응"
+        },
+        {
+          "date": "2026-12-28",
+          "file": "20261228-삼성-hbm-공급-다각화-내년-시장-.md",
+          "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\""
+        },
+        {
+          "date": "2026-12-28",
+          "file": "20261228-ai-빚잔치에-커지는-부도-공포-빅테.md",
+          "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고"
+        },
+        {
+          "date": "2026-12-28",
+          "file": "20261228-엔비디아-gpu-임대료-떨어져도-ai.md",
+          "title": "엔비디아 GPU 임대료 떨어져도…AI 기업 연산비 두 배 뛸 수 있다 [김주완의 글로벌머니 X파일]"
+        }
+      ]
+    },
+    {
+      "title": "모델 안전의 새 약점",
+      "summary_ko": "학습 데이터부터 긴 대화까지 안전 점검의 범위가 넓어졌다",
+      "topics": [
+        "llm_models",
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2026-12-28",
+          "file": "20261228-google-deepmind-roll.md",
+          "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption"
+        },
+        {
+          "date": "2026-12-28",
+          "file": "20261228-poisonless-poisoning.md",
+          "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts"
+        },
+        {
+          "date": "2026-12-28",
+          "file": "20261228-ai-챗봇-환자가-반박하자-의료-조언.md",
+          "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변"
+        }
+      ]
+    }
+  ]
+}
