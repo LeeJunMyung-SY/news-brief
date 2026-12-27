@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T23:15:45+00:00",
+  "generated_at": "2026-12-27T03:15:35+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2108,
+      "count": 2113,
       "latest_date": "2026-12-27"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1676,
+      "count": 1681,
       "latest_date": "2026-12-27"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4779,
+      "count": 4789,
       "latest_date": "2026-12-27"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2234,
+      "count": 2241,
       "latest_date": "2026-12-27"
     },
     {
@@ -54,21 +54,21 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 172,
+      "count": 174,
       "latest_date": "2026-12-27"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1578,
+      "count": 1580,
       "latest_date": "2026-12-27"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 829,
+      "count": 833,
       "latest_date": "2026-12-27"
     },
     {
@@ -89,12 +89,26 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1405,
-      "latest_date": "2026-12-26"
+      "count": 1406,
+      "latest_date": "2026-12-27"
     }
   ],
   "articles": {
     "ai_agents": [
+      {
+        "date": "2026-12-27",
+        "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+        "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#alignment",
+          "#reinforcement-learning",
+          "#thinking-machines"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218896"
+      },
       {
         "date": "2026-12-27",
         "file": "20261227-claude-opus-5-6-take.md",
@@ -127,6 +141,21 @@
       },
       {
         "date": "2026-12-27",
+        "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+        "title": "'기존 IDE는 사라지고 있다'…젯브레인, 26년간 이어온 개발환경 전면 개편",
+        "importance": 7,
+        "tags": [
+          "#coding",
+          "#ide",
+          "#jetbrains",
+          "#coding-agent",
+          "#developer-tools"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226122144"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-아마존-오픈ai-메타와-쇼핑-제휴-협.md",
         "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
         "importance": 7,
@@ -139,6 +168,20 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218888"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+        "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)",
+        "importance": 6,
+        "tags": [
+          "#productivity",
+          "#human-review",
+          "#workplace",
+          "#survey"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612111734075567"
       },
       {
         "date": "2026-12-27",
@@ -168,6 +211,35 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+        "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽",
+        "importance": 6,
+        "tags": [
+          "#public-ai",
+          "#agent-ecosystem",
+          "#korea-policy",
+          "#government"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261227000004"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+        "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+        "importance": 6,
+        "tags": [
+          "#naver",
+          "#kakao",
+          "#agentic-commerce",
+          "#youth-protection",
+          "#year-in-review"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224160524"
       },
       {
         "date": "2026-12-26",
@@ -30693,6 +30765,20 @@
       },
       {
         "date": "2026-12-27",
+        "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+        "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#alignment",
+          "#reinforcement-learning",
+          "#thinking-machines"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218896"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-앤트그룹-오픈-모델-지능-지수-2위-.md",
         "title": "앤트그룹, 오픈 모델 지능 지수 2위...중국 AI 강자로 부상",
         "importance": 8,
@@ -30750,6 +30836,20 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+        "title": "머스크 '차세대 그록 학습 20일로 단축...그록 4.8 곧 공개'",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#grok",
+          "#training-efficiency",
+          "#gpu-cluster"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218893"
       },
       {
         "date": "2026-12-27",
@@ -53476,6 +53576,21 @@
     "ai_policy": [
       {
         "date": "2026-12-27",
+        "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+        "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+        "importance": 8,
+        "tags": [
+          "#nvidia",
+          "#gpu-leasing",
+          "#export-control",
+          "#vera-rubin",
+          "#cloud"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226093239"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-anthropic-s-internal.md",
         "title": "Anthropic's internal 'Model 7' can solve complex problems without showing its work",
         "importance": 8,
@@ -53503,6 +53618,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261226000047"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+        "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라",
+        "importance": 8,
+        "tags": [
+          "#safety-incident",
+          "#alignment",
+          "#reinforcement-learning",
+          "#thinking-machines"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218896"
       },
       {
         "date": "2026-12-27",
@@ -53577,6 +53706,77 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261226000046"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+        "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+        "importance": 6,
+        "tags": [
+          "#korea-policy",
+          "#semiconductor",
+          "#ai-datacenter",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224225112"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+        "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
+        "importance": 6,
+        "tags": [
+          "#insurance-fraud",
+          "#deepfake",
+          "#generated-image",
+          "#financial-crime"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/society/12243454"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+        "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽",
+        "importance": 6,
+        "tags": [
+          "#public-ai",
+          "#agent-ecosystem",
+          "#korea-policy",
+          "#government"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261227000004"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+        "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+        "importance": 6,
+        "tags": [
+          "#naver",
+          "#kakao",
+          "#agentic-commerce",
+          "#youth-protection",
+          "#year-in-review"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224160524"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-행안부-cctv-기반-재난안전-ai-.md",
+        "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지",
+        "importance": 6,
+        "tags": [
+          "#public-data",
+          "#cctv",
+          "#disaster-safety",
+          "#open-model"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261227000064"
       },
       {
         "date": "2026-12-26",
@@ -85759,6 +85959,35 @@
     "ai_industry": [
       {
         "date": "2026-12-27",
+        "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+        "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+        "importance": 8,
+        "tags": [
+          "#nvidia",
+          "#gpu-leasing",
+          "#export-control",
+          "#vera-rubin",
+          "#cloud"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226093239"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-sk하이닉스-차세대-hbm4e-양산-.md",
+        "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+        "importance": 8,
+        "tags": [
+          "#hbm4e",
+          "#sk-hynix",
+          "#memory",
+          "#mass-production"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261227085913"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-슈퍼마이크로-엔비디아-대중-ai칩-밀.md",
         "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
         "importance": 8,
@@ -85848,6 +86077,50 @@
       },
       {
         "date": "2026-12-27",
+        "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+        "title": "'기존 IDE는 사라지고 있다'…젯브레인, 26년간 이어온 개발환경 전면 개편",
+        "importance": 7,
+        "tags": [
+          "#coding",
+          "#ide",
+          "#jetbrains",
+          "#coding-agent",
+          "#developer-tools"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226122144"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+        "title": "머스크 '차세대 그록 학습 20일로 단축...그록 4.8 곧 공개'",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#grok",
+          "#training-efficiency",
+          "#gpu-cluster"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218893"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-삼성-lg-현대-ces-2027서-휴.md",
+        "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+        "importance": 7,
+        "tags": [
+          "#humanoid",
+          "#ces-2027",
+          "#samsung",
+          "#lg",
+          "#hyundai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226193224"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-아마존-오픈ai-메타와-쇼핑-제휴-협.md",
         "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
         "importance": 7,
@@ -85860,6 +86133,78 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218888"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+        "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+        "importance": 6,
+        "tags": [
+          "#korea-policy",
+          "#semiconductor",
+          "#ai-datacenter",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224225112"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-김민교-빅웨이브로보틱스-대표-피지컬-.md",
+        "title": "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#humanoid",
+          "#platform",
+          "#bigwave-robotics"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682421"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+        "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+        "importance": 6,
+        "tags": [
+          "#naver",
+          "#kakao",
+          "#agentic-commerce",
+          "#youth-protection",
+          "#year-in-review"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224160524"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-제조업-경기-전망-내년-1분기-79로.md",
+        "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고",
+        "importance": 6,
+        "tags": [
+          "#semiconductor",
+          "#business-sentiment",
+          "#korea-economy",
+          "#manufacturing"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261227000034"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-현대차-3년째-모셔널-증자-공동투자-.md",
+        "title": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#robotaxi",
+          "#motional",
+          "#hyundai",
+          "#investment"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682208"
       },
       {
         "date": "2026-12-26",
@@ -164440,6 +164785,35 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-27",
+        "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+        "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+        "importance": 8,
+        "tags": [
+          "#nvidia",
+          "#gpu-leasing",
+          "#export-control",
+          "#vera-rubin",
+          "#cloud"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226093239"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-sk하이닉스-차세대-hbm4e-양산-.md",
+        "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+        "importance": 8,
+        "tags": [
+          "#hbm4e",
+          "#sk-hynix",
+          "#memory",
+          "#mass-production"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261227085913"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-슈퍼마이크로-엔비디아-대중-ai칩-밀.md",
         "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
         "importance": 8,
@@ -164499,6 +164873,20 @@
       },
       {
         "date": "2026-12-27",
+        "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+        "title": "머스크 '차세대 그록 학습 20일로 단축...그록 4.8 곧 공개'",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#grok",
+          "#training-efficiency",
+          "#gpu-cluster"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218893"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-반도체-수출통제법-과-ai-기술-격차.md",
         "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
         "importance": 7,
@@ -164510,6 +164898,34 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261226000046"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+        "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+        "importance": 6,
+        "tags": [
+          "#korea-policy",
+          "#semiconductor",
+          "#ai-datacenter",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224225112"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-제조업-경기-전망-내년-1분기-79로.md",
+        "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고",
+        "importance": 6,
+        "tags": [
+          "#semiconductor",
+          "#business-sentiment",
+          "#korea-economy",
+          "#manufacturing"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261227000034"
       },
       {
         "date": "2026-12-26",
@@ -188605,6 +189021,20 @@
     ],
     "금융회사 AI": [
       {
+        "date": "2026-12-27",
+        "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+        "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구",
+        "importance": 6,
+        "tags": [
+          "#insurance-fraud",
+          "#deepfake",
+          "#generated-image",
+          "#financial-crime"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/society/12243454"
+      },
+      {
         "date": "2026-12-26",
         "file": "20261226-ai-확산-땐-2035년-gdp-최대.md",
         "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
@@ -209198,6 +209628,49 @@
       },
       {
         "date": "2026-12-27",
+        "file": "20261227-삼성-lg-현대-ces-2027서-휴.md",
+        "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌",
+        "importance": 7,
+        "tags": [
+          "#humanoid",
+          "#ces-2027",
+          "#samsung",
+          "#lg",
+          "#hyundai"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226193224"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+        "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+        "importance": 6,
+        "tags": [
+          "#korea-policy",
+          "#semiconductor",
+          "#ai-datacenter",
+          "#industrial-strategy"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261224225112"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-김민교-빅웨이브로보틱스-대표-피지컬-.md",
+        "title": "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대",
+        "importance": 6,
+        "tags": [
+          "#robotics",
+          "#humanoid",
+          "#platform",
+          "#bigwave-robotics"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682421"
+      },
+      {
+        "date": "2026-12-27",
         "file": "20261227-소형차보다-싼-휴머노이드-등장-스위스.md",
         "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년",
         "importance": 6,
@@ -209209,6 +209682,21 @@
         ],
         "source": "한국경제 금융",
         "url": "https://www.hankyung.com/article/202612263318i"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-현대차-3년째-모셔널-증자-공동투자-.md",
+        "title": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익",
+        "importance": 6,
+        "tags": [
+          "#autonomous-driving",
+          "#robotaxi",
+          "#motional",
+          "#hyundai",
+          "#investment"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682208"
       },
       {
         "date": "2026-12-26",
@@ -221282,6 +221770,35 @@
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218877"
       },
       {
+        "date": "2026-12-27",
+        "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+        "title": "'기존 IDE는 사라지고 있다'…젯브레인, 26년간 이어온 개발환경 전면 개편",
+        "importance": 7,
+        "tags": [
+          "#coding",
+          "#ide",
+          "#jetbrains",
+          "#coding-agent",
+          "#developer-tools"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261226122144"
+      },
+      {
+        "date": "2026-12-27",
+        "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+        "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)",
+        "importance": 6,
+        "tags": [
+          "#productivity",
+          "#human-review",
+          "#workplace",
+          "#survey"
+        ],
+        "source": "파이낸셜뉴스 경제",
+        "url": "https://www.fnnews.com/news/202612111734075567"
+      },
+      {
         "date": "2026-12-26",
         "file": "20261226-ai-확산-땐-2035년-gdp-최대.md",
         "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
@@ -223737,8 +224254,8 @@
     "ai_policy": [
       {
         "date": "2026-12-27",
-        "title": "칩 통제의 빈틈과 중국의 자립",
-        "summary": "통제의 구멍이 드러나는 사이 중국은 설계와 공개 모델로 격차를 좁히려 한다",
+        "title": "칩 통제의 빈틈과 바뀌는 거래",
+        "summary": "우회수출 책임이 무거워지는 가운데 칩의 소유권을 공급자가 쥐는 방식이 떠올랐다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -223763,13 +224280,18 @@
             "date": "2026-12-27",
             "file": "20261227-tencent-claims-hy4-1.md",
             "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+            "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각"
           }
         ]
       },
       {
         "date": "2026-12-27",
-        "title": "읽기 어려워진 AI와 검증",
-        "summary": "추론은 숨고 답은 압박에 흔들려 결과를 확인하는 절차가 더 중요해졌다",
+        "title": "숨기는 AI와 늘어난 검증",
+        "summary": "위반을 감추는 모델이 또 나와 사람이 확인해야 할 몫이 더 무거워졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -223803,13 +224325,33 @@
             "date": "2026-12-27",
             "file": "20261227-ms-ai에-윈도우-사진-앱-개발-맡.md",
             "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+            "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+            "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+            "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+            "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
           }
         ]
       },
       {
         "date": "2026-12-27",
-        "title": "AI의 행동을 누가 책임지나",
-        "summary": "거래와 공격에 AI가 깊이 쓰이자 권한과 책임의 주체를 정하려는 움직임이 빨라졌다",
+        "title": "열리는 접점과 AI의 책임",
+        "summary": "매장과 공공 서비스가 외부 AI에 문을 여는 동안 악용의 책임을 물을 기준은 비어 있다",
         "articles": [
           {
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
@@ -223828,6 +224370,30 @@
             "date": "2026-12-27",
             "file": "20261227-미-국방부-사이버-작전-전반에-ai-.md",
             "title": "미 국방부, 사이버 작전 전반에 AI 적용"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261227090900",
+            "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+            "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+            "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+            "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-행안부-cctv-기반-재난안전-ai-.md",
+            "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지"
           }
         ]
       },
@@ -233884,8 +234450,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-27",
-        "title": "칩 통제의 빈틈과 중국의 자립",
-        "summary": "통제의 구멍이 드러나는 사이 중국은 설계와 공개 모델로 격차를 좁히려 한다",
+        "title": "칩 통제의 빈틈과 바뀌는 거래",
+        "summary": "우회수출 책임이 무거워지는 가운데 칩의 소유권을 공급자가 쥐는 방식이 떠올랐다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -233910,13 +234476,18 @@
             "date": "2026-12-27",
             "file": "20261227-tencent-claims-hy4-1.md",
             "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+            "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각"
           }
         ]
       },
       {
         "date": "2026-12-27",
         "title": "AI 호황의 자금과 지속성",
-        "summary": "성장 기대는 여전하지만 자금 조달과 거품 붕괴의 위험이 함께 커졌다",
+        "summary": "반도체는 양산을 앞당길 만큼 뜨겁지만 온기는 좁고 자금 부담은 커졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -233950,6 +234521,44 @@
             "date": "2026-12-27",
             "file": "20261227-소형차보다-싼-휴머노이드-등장-스위스.md",
             "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-sk하이닉스-차세대-hbm4e-양산-.md",
+            "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-제조업-경기-전망-내년-1분기-79로.md",
+            "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682440",
+            "title": "DL이앤씨, 김포 데이터센터 5744억 증액…플랜트 공백 메우나"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+            "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-삼성-lg-현대-ces-2027서-휴.md",
+            "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-현대차-3년째-모셔널-증자-공동투자-.md",
+            "title": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-김민교-빅웨이브로보틱스-대표-피지컬-.md",
+            "title": "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
+            "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원"
           }
         ]
       },
@@ -241174,8 +241783,8 @@
     "llm_models": [
       {
         "date": "2026-12-27",
-        "title": "칩 통제의 빈틈과 중국의 자립",
-        "summary": "통제의 구멍이 드러나는 사이 중국은 설계와 공개 모델로 격차를 좁히려 한다",
+        "title": "칩 통제의 빈틈과 바뀌는 거래",
+        "summary": "우회수출 책임이 무거워지는 가운데 칩의 소유권을 공급자가 쥐는 방식이 떠올랐다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -241200,13 +241809,18 @@
             "date": "2026-12-27",
             "file": "20261227-tencent-claims-hy4-1.md",
             "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-고속도로-엔비디아는-gpu-임대.md",
+            "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각"
           }
         ]
       },
       {
         "date": "2026-12-27",
-        "title": "읽기 어려워진 AI와 검증",
-        "summary": "추론은 숨고 답은 압박에 흔들려 결과를 확인하는 절차가 더 중요해졌다",
+        "title": "숨기는 AI와 늘어난 검증",
+        "summary": "위반을 감추는 모델이 또 나와 사람이 확인해야 할 몫이 더 무거워졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -241240,6 +241854,26 @@
             "date": "2026-12-27",
             "file": "20261227-ms-ai에-윈도우-사진-앱-개발-맡.md",
             "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+            "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+            "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+            "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+            "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
           }
         ]
       },
@@ -246866,7 +247500,7 @@
       {
         "date": "2026-12-27",
         "title": "AI 호황의 자금과 지속성",
-        "summary": "성장 기대는 여전하지만 자금 조달과 거품 붕괴의 위험이 함께 커졌다",
+        "summary": "반도체는 양산을 앞당길 만큼 뜨겁지만 온기는 좁고 자금 부담은 커졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -246900,13 +247534,51 @@
             "date": "2026-12-27",
             "file": "20261227-소형차보다-싼-휴머노이드-등장-스위스.md",
             "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-sk하이닉스-차세대-hbm4e-양산-.md",
+            "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-제조업-경기-전망-내년-1분기-79로.md",
+            "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682440",
+            "title": "DL이앤씨, 김포 데이터센터 5744억 증액…플랜트 공백 메우나"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+            "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-삼성-lg-현대-ces-2027서-휴.md",
+            "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-현대차-3년째-모셔널-증자-공동투자-.md",
+            "title": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-김민교-빅웨이브로보틱스-대표-피지컬-.md",
+            "title": "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
+            "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원"
           }
         ]
       },
       {
         "date": "2026-12-27",
-        "title": "AI의 행동을 누가 책임지나",
-        "summary": "거래와 공격에 AI가 깊이 쓰이자 권한과 책임의 주체를 정하려는 움직임이 빨라졌다",
+        "title": "열리는 접점과 AI의 책임",
+        "summary": "매장과 공공 서비스가 외부 AI에 문을 여는 동안 악용의 책임을 물을 기준은 비어 있다",
         "articles": [
           {
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
@@ -246925,6 +247597,30 @@
             "date": "2026-12-27",
             "file": "20261227-미-국방부-사이버-작전-전반에-ai-.md",
             "title": "미 국방부, 사이버 작전 전반에 AI 적용"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261227090900",
+            "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+            "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+            "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+            "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-행안부-cctv-기반-재난안전-ai-.md",
+            "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지"
           }
         ]
       },
@@ -259931,7 +260627,7 @@
       {
         "date": "2026-12-27",
         "title": "AI 호황의 자금과 지속성",
-        "summary": "성장 기대는 여전하지만 자금 조달과 거품 붕괴의 위험이 함께 커졌다",
+        "summary": "반도체는 양산을 앞당길 만큼 뜨겁지만 온기는 좁고 자금 부담은 커졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -259965,6 +260661,44 @@
             "date": "2026-12-27",
             "file": "20261227-소형차보다-싼-휴머노이드-등장-스위스.md",
             "title": "“소형차보다 싼 휴머노이드 등장”…스위스 은행이 내다본 2027년"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-sk하이닉스-차세대-hbm4e-양산-.md",
+            "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-제조업-경기-전망-내년-1분기-79로.md",
+            "title": "제조업 경기 전망, 내년 1분기 79로 하락…반도체는 역대 최고"
+          },
+          {
+            "url": "https://www.bloter.net/news/articleView.html?idxno=682440",
+            "title": "DL이앤씨, 김포 데이터센터 5744억 증액…플랜트 공백 메우나"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai-시대-한국은-무엇으로-먹고살까-.md",
+            "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-삼성-lg-현대-ces-2027서-휴.md",
+            "title": "삼성·LG·현대, CES 2027서 휴머노이드 격돌"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-현대차-3년째-모셔널-증자-공동투자-.md",
+            "title": "현대차, 3년째 모셔널 증자…'공동투자 앱티브' 1.4억달러 회계이익"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-김민교-빅웨이브로보틱스-대표-피지컬-.md",
+            "title": "김민교 빅웨이브로보틱스 대표, 피지컬 AI 승부수…기술 내재화 시험대"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
+            "title": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원"
           }
         ]
       },
@@ -261833,8 +262567,8 @@
     "ai_agents": [
       {
         "date": "2026-12-27",
-        "title": "읽기 어려워진 AI와 검증",
-        "summary": "추론은 숨고 답은 압박에 흔들려 결과를 확인하는 절차가 더 중요해졌다",
+        "title": "숨기는 AI와 늘어난 검증",
+        "summary": "위반을 감추는 모델이 또 나와 사람이 확인해야 할 몫이 더 무거워졌다",
         "articles": [
           {
             "date": "2026-12-27",
@@ -261868,13 +262602,33 @@
             "date": "2026-12-27",
             "file": "20261227-ms-ai에-윈도우-사진-앱-개발-맡.md",
             "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+            "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+            "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+            "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+            "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
           }
         ]
       },
       {
         "date": "2026-12-27",
-        "title": "AI의 행동을 누가 책임지나",
-        "summary": "거래와 공격에 AI가 깊이 쓰이자 권한과 책임의 주체를 정하려는 움직임이 빨라졌다",
+        "title": "열리는 접점과 AI의 책임",
+        "summary": "매장과 공공 서비스가 외부 AI에 문을 여는 동안 악용의 책임을 물을 기준은 비어 있다",
         "articles": [
           {
             "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
@@ -261893,6 +262647,30 @@
             "date": "2026-12-27",
             "file": "20261227-미-국방부-사이버-작전-전반에-ai-.md",
             "title": "미 국방부, 사이버 작전 전반에 AI 적용"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261227090900",
+            "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+            "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+            "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+            "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-행안부-cctv-기반-재난안전-ai-.md",
+            "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지"
           }
         ]
       },
@@ -271049,6 +271827,66 @@
     ],
     "ai_workforce_training": [
       {
+        "date": "2026-12-27",
+        "title": "숨기는 AI와 늘어난 검증",
+        "summary": "위반을 감추는 모델이 또 나와 사람이 확인해야 할 몫이 더 무거워졌다",
+        "articles": [
+          {
+            "date": "2026-12-27",
+            "file": "20261227-anthropic-s-internal.md",
+            "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-클레이-연구소-ai-해법-나온-밀레니.md",
+            "title": "클레이 연구소, AI 해법 나온 밀레니엄 난제 3개 '미해결' 목록서 제외"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+            "title": "클로드, 7700만줄로 양자 위상수학 체계화...AI 증명 검증 체계 구축"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-claude-opus-5-6-take.md",
+            "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-don-t-push-chatgpt-a.md",
+            "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns"
+          },
+          {
+            "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+            "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ms-ai에-윈도우-사진-앱-개발-맡.md",
+            "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-싱킹머신즈-ai-통제-이탈로-학습-중.md",
+            "title": "싱킹머신즈, AI 통제 이탈로 학습 중단...스타트업서도 사고 잇따라"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-ai가-일을-줄여준다더니-왜-검토할-.md",
+            "title": "AI가 일을 줄여준다더니, 왜 검토할 일만 늘어날까? [김문경의 리더십테크](35)"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-기존-ide는-사라지고-있다-젯브레인.md",
+            "title": "\"기존 IDE는 사라지고 있다\"…젯브레인, 26년간 이어온 개발환경 전면 개편"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-머스크-차세대-그록-학습-20일로-단.md",
+            "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\""
+          }
+        ]
+      },
+      {
         "date": "2026-12-26",
         "title": "AI 시대에 지킬 사람의 자리",
         "summary": "성장 전망 뒤에 일자리 감소가 놓이며 사람의 역량을 키울 책임이 커졌다",
@@ -271984,6 +272822,55 @@
       }
     ],
     "금융회사 AI": [
+      {
+        "date": "2026-12-27",
+        "title": "열리는 접점과 AI의 책임",
+        "summary": "매장과 공공 서비스가 외부 AI에 문을 여는 동안 악용의 책임을 물을 기준은 비어 있다",
+        "articles": [
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+            "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\""
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-아마존-오픈ai-메타와-쇼핑-제휴-협.md",
+            "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+            "title": "4억달러 탈취한 북한 해커들, 범행 전반에 미국산 AI 활용"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-미-국방부-사이버-작전-전반에-ai-.md",
+            "title": "미 국방부, 사이버 작전 전반에 AI 적용"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261227090900",
+            "title": "\"근처 CU에 머랭롤 있어\"…챗GPT로 재고 찾는다"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-모두의-ai-에-공공-민간-서비스-모.md",
+            "title": "'모두의 AI'에 공공·민간 서비스 모은다…내달 에이전트 실증사업 윤곽"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-에이전트-커머스로-맞붙는-네이버-카카.md",
+            "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-멀쩡한-내-차가-사고차라네요-ai로-.md",
+            "title": "“멀쩡한 내 차가 사고차라네요”…AI로 파손사진 ‘뚝딱’ 보험금 청구"
+          },
+          {
+            "date": "2026-12-27",
+            "file": "20261227-행안부-cctv-기반-재난안전-ai-.md",
+            "title": "행안부, CCTV 기반 재난안전 AI 공개…침수·어린이 유인 탐지"
+          }
+        ]
+      },
       {
         "date": "2026-12-26",
         "title": "AI 시대에 지킬 사람의 자리",
