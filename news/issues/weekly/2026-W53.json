@@ -1,12 +1,12 @@
 {
   "week": "2026-W53",
-  "updated_at": "2026-12-29T16:14:03.481534+09:00",
-  "run_id": "run_20261229_161403",
-  "summary_ko": "AI 투자의 수익성과 보안이 시험대에 오르고 책임과 안전을 따지는 기준이 현장으로 내려왔다",
+  "updated_at": "2026-12-30T08:15:31.510187+09:00",
+  "run_id": "run_20261230_081531",
+  "summary_ko": "AI 투자의 수익성이 시험받는 가운데 모델 코드까지 뚫려 보안과 책임이 핵심 과제가 됐다",
   "issues": [
     {
       "title": "AI 책임 규칙의 구체화",
-      "body_ko": "에이전트의 개인정보부터 학교 과제와 로봇 작업장까지 책임과 안전의 기준을 정하기 시작했다",
+      "body_ko": "개인정보 수집부터 AI 안경과 자율주행 보험까지 책임의 기준이 법정과 의회, 현장에서 정해지고 있다",
       "topics": [
         "ai_policy",
         "ai_agents",
@@ -61,12 +61,53 @@
           "date": "2026-12-29",
           "file": "20261229-현장-콘텐츠-관리-강화될까-크랙-이용.md",
           "title": "[현장+] 콘텐츠 관리 강화될까…'크랙' 이용자 시위 나선 까닭"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-앤트로픽-클로드로-pc-스마트폰-정보.md",
+          "title": "앤트로픽, 클로드로 PC·스마트폰 정보 수집...논란 일자 중단"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-house-democrats-call.md",
+          "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-카드뉴스-네덜란드가-스마트안경을-못-.md",
+          "title": "[카드뉴스] 네덜란드가 스마트안경을 못 팔게 했어요"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218986",
+          "title": "미국·유럽 시민들 AI 기업 불신...과반 \"개발 속도 늦춰야\""
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
+          "title": "소니, 플레이스테이션 개인정보 AI 학습에 활용 명시...별도 거부 설정 없어"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
+          "title": "트럼프 전 AI 고문 \"앤트로픽은 가장 위험한 AI 기업\"...견제 촉구"
+        },
+        {
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "title": "A guide to Congress’ big plans for Big Tech"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-자율주행-사고대비-보험도-변화-sw-.md",
+          "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-고객-대신-환불-해지-요청하는-ai-.md",
+          "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다"
         }
       ]
     },
     {
       "title": "AI 공격과 공동 방어",
-      "body_ko": "공격이 금융권의 자금과 AI 인증키까지 노리자 정보 공유와 업무별 맞춤 방어가 중요해졌다",
+      "body_ko": "공격이 금융권 자금에서 최상위 모델의 코드까지 번지자 은행들은 보안 예산의 상한까지 없애고 있다",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -145,12 +186,27 @@
         {
           "url": "https://www.bloter.net/news/articleView.html?idxno=682621",
           "title": "AI서비스 택한 카카오, 클라우드 자회사 해킹에 수익성·보안 '이중고'"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-구글-해킹으로-제미나이-2종-코드-유.md",
+          "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-ai-해킹에-글로벌-은행들-비상-보안.md",
+          "title": "AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-amazon-s-health-ai-p.md",
+          "title": "Amazon's Health AI points out potential security flaws in its own code"
         }
       ]
     },
     {
       "title": "AI 투자의 신용과 수익",
-      "body_ko": "투자 확대 전망에도 빅테크와 엔비디아의 신용이 흔들려 빚을 갚을 실제 수익이 중요해졌다",
+      "body_ko": "부채가 늘며 투자자가 부도 위험에 대비하자 선도 기업도 이용자보다 매출을 앞세우기 시작했다",
       "topics": [
         "ai_industry",
         "ai_compute_energy"
@@ -229,12 +285,30 @@
           "date": "2026-12-29",
           "file": "20261229-삼성-lg-안방-노리는-글로벌-칠러-.md",
           "title": "삼성·LG 안방 노리는 글로벌 칠러 공룡…존슨콘트롤즈, 韓 AIDC 시장 정조준"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-openai-prioritizes-r.md",
+          "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-ai에-투자한-큰손들-부도보험-든다-.md",
+          "title": "AI에 투자한 큰손들, 부도보험 든다…내년에만 1250조 빚 내는 빅테크"
+        },
+        {
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "title": "AI will get cheaper to use, and pricier to build, in 2027"
+        },
+        {
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218985",
+          "title": "나델라 \"AI가 정말 사람들의 삶을 개선할지 의문\"...1년째 실질적 성과 강조"
         }
       ]
     },
     {
       "title": "반도체 경쟁과 엇갈린 규제",
-      "body_ko": "메모리 경쟁이 후공정 증설로 번지는데 미국의 대중 통제는 엇갈려 공급망 계획이 어려워졌다",
+      "body_ko": "메모리 경쟁은 용량과 후공정으로 넓어지고 미국의 통제는 중국의 자국 칩 구매를 키우고 있다",
       "topics": [
         "ai_compute_energy",
         "ai_policy",
@@ -313,12 +387,32 @@
         {
           "url": "https://www.aitimes.com/news/articleView.html?idxno=218965",
           "title": "엔비디아, AI 칩 노린 범죄조직의 '10만달러 뇌물' 의혹 조사"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-삼성-sk-hbm5-속도만으론-부족-.md",
+          "title": "삼성·SK, HBM5 속도만으론 부족…용량 경쟁 채비"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-텐센트-중국산-ai-칩-구매-확대-엔.md",
+          "title": "텐센트, 중국산 AI 칩 구매 확대...엔플레임 거래액 2.6배로 증가"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-ai-반도체-병목-없애-dfc-담은-.md",
+          "title": "\"AI 반도체 병목 없애\"...'DFC' 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-인터뷰-홍성일-ads테크-대표-빅테크.md",
+          "title": "[인터뷰] 홍성일 ADS테크 대표 \"빅테크 CPO 양산 전환 정조준\""
         }
       ]
     },
     {
       "title": "AI 능력과 안전의 검증",
-      "body_ko": "평가의 수명은 짧아지고 내부 안전 경고를 둘러싼 의혹까지 나와 외부 검증이 더 필요해졌다",
+      "body_ko": "AI의 증명은 사람이 확인하기 어려울 만큼 커지고 안전 경고와 사고가 이어져 외부 검증이 급해졌다",
       "topics": [
         "llm_models",
         "ai_policy"
@@ -404,6 +498,21 @@
           "date": "2026-12-29",
           "file": "20261229-et단상-국방-ai-운용-승인에도-성.md",
           "title": "[ET단상] 국방 AI 운용 승인에도 '성능 유통기한'이 필요하다"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-someone-may-have-pro.md",
+          "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-리만-가설-증명-코드로-ai-학습-큐.md",
+          "title": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-챗gpt가-추천한-등산로인데-남성-a.md",
+          "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락"
         }
       ]
     }
