@@ -1,12 +1,12 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T12:14:50.227462+09:00",
-  "run_id": "run_20261230_121450",
-  "summary_ko": "AI가 결제와 상담까지 대신하면서 보안과 책임의 규칙을 세우는 일이 급해졌다",
+  "updated_at": "2026-12-30T16:15:55.729050+09:00",
+  "run_id": "run_20261230_161555",
+  "summary_ko": "AI의 송금과 결제가 실증 단계에 들어서며 보안과 책임의 기준이 급해졌다",
   "issues": [
     {
       "title": "AI 신뢰와 보안의 시험대",
-      "summary_ko": "코드 유출과 사칭 공격이 겹치자 의회와 정부가 직접 나섰다",
+      "summary_ko": "AI 기업의 방어망과 약속이 함께 흔들리며 외부 검증 요구가 커졌다",
       "topics": [
         "ai_policy",
         "llm_models",
@@ -67,15 +67,36 @@
         {
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-미니맥스-ai-모의-공격에-내부망-뚫.md",
+          "title": "미니맥스, AI 모의 공격에 내부망 뚫려...보안 체계 전면 개편"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-유미의-시선-속도-늦추자더니-민낯-드.md",
+          "title": "[유미의 시선] \"속도 늦추자더니\"…민낯 드러낸 빅3 AI, 보안·신뢰는 '구멍'"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-메타-ai-책임자-인간은-너무-어리석.md",
+          "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-혁신플랫폼톡-ai-기본법-시행-1년-.md",
+          "title": "[혁신플랫폼톡] AI 기본법 시행 1년, 'AI 강국'으로 가기 위한 과제"
         }
       ]
     },
     {
-      "title": "수익과 조달을 묻는 AI 투자",
-      "summary_ko": "투자가 현금흐름을 앞지를 전망에 자금 조달과 칩 선택이 중요해졌다",
+      "title": "AI 투자의 자금과 칩 선택",
+      "summary_ko": "공급사 자금과 정부 배분이 더해지며 누가 연산을 쥐느냐가 중요해졌다",
       "topics": [
         "ai_industry",
-        "ai_compute_energy"
+        "ai_compute_energy",
+        "ai_policy"
       ],
       "articles": [
         {
@@ -134,12 +155,45 @@
           "date": "2026-12-30",
           "file": "20261230-범정부-ai-공통기반-고도화-재시동-.md",
           "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-oracle-lines-up-to-1.md",
+          "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-정부-내년-gpu-3-3만장-배분-프.md",
+          "title": "정부, 내년 GPU 3.3만장 배분…프론티어AI 개발에 8000장 투입"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-중국-무어스레드-gpu-10만개-연결.md",
+          "title": "중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-새해-d램-가격-꺾인다-vs-사상-첫.md",
+          "title": "\"새해 D램 가격 꺾인다\" vs \"사상 첫 1조달러 시대 온다\"…엇갈리는 전망"
+        },
+        {
+          "url": "https://www.yna.co.kr/view/AKR20261230100900003",
+          "title": "대우건설, 80㎿급 북천안 데이터센터 수주…공사비 6천500억원"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-사이트-엄지용-kaist-녹색성장지속.md",
+          "title": "[人사이트] 엄지용 KAIST 녹색성장지속가능대학원장 “AI 주권 확보하려면 전력 주권 뒷받침돼야”"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261230134153",
+          "title": "노타, 삼성과 AI 공급계약…엑시노스 2700 공급 가능성"
         }
       ]
     },
     {
       "title": "AI 비서에게 생긴 규칙",
-      "summary_ko": "대신 전화하고 결제하는 AI에 신원과 권한을 밝히라는 기준이 생긴다",
+      "summary_ko": "대신 행동하는 AI가 늘자 신원과 권한은 물론 시험 방법까지 따지게 됐다",
       "topics": [
         "ai_agents",
         "ai_policy",
@@ -198,12 +252,27 @@
           "date": "2026-12-30",
           "file": "20261230-중학생-ai-채팅-하루-94분-카톡-.md",
           "title": "중학생 AI 채팅 하루 94분…카톡·로블록스보다 길어"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-자동차-여행-부동산까지-ai-에이전트.md",
+          "title": "자동차·여행·부동산까지… AI 에이전트 시대 선점 나선 버티컬 플랫폼"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-did-my-change-break-.md",
+          "title": "Did My Change Break the Agent? How Often Single-Run Testing Gets It Wrong"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-delete-to-deceive-we.md",
+          "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents"
         }
       ]
     },
     {
       "title": "거래까지 맡는 금융 AI",
-      "summary_ko": "금융 AI가 안내를 넘어 실행에 다가서며 통제와 방어도 함께 커진다",
+      "summary_ko": "송금과 결제의 실증 순서가 정해지며 승인과 통제가 도입의 조건이 됐다",
       "topics": [
         "금융회사 AI",
         "ai_agents",
@@ -250,6 +319,31 @@
           "date": "2026-12-30",
           "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
           "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-ai가-내-대신-송금-쇼핑-금융위-내.md",
+          "title": "AI가 내 대신 송금·쇼핑…금융위, 내년 1분기 실증 착수"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-bnk금융-국산-ai-반도체-서버-도.md",
+          "title": "BNK금융, 국산 AI 반도체 서버 도입… 퓨리오사AI ‘레니게이드’ 적용"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-핀트-로보어드바이저-점유율-71-누적.md",
+          "title": "핀트, 로보어드바이저 점유율 71%…누적 이용자 140만명"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-im증권-2027년-조직-개편-ai-.md",
+          "title": "iM증권, 2027년 조직 개편…AI·디지털 역량 키우고 연금사업 강화"
+        },
+        {
+          "date": "2026-12-30",
+          "file": "20261230-real-returns-mislead.md",
+          "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents"
         }
       ]
     }
