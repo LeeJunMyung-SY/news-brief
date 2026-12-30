@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-29T23:15:32+00:00",
+  "generated_at": "2026-12-30T03:14:51+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2145,
+      "count": 2149,
       "latest_date": "2026-12-30"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1712,
+      "count": 1717,
       "latest_date": "2026-12-30"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4857,
+      "count": 4863,
       "latest_date": "2026-12-30"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2287,
+      "count": 2293,
       "latest_date": "2026-12-30"
     },
     {
@@ -54,21 +54,21 @@
       "key": "ai_workforce_training",
       "label": "ai_workforce_training",
       "description": "",
-      "count": 188,
+      "count": 190,
       "latest_date": "2026-12-30"
     },
     {
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1604,
+      "count": 1605,
       "latest_date": "2026-12-30"
     },
     {
       "key": "physical_ai",
       "label": "physical_ai",
       "description": "",
-      "count": 856,
+      "count": 860,
       "latest_date": "2026-12-30"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1422,
+      "count": 1427,
       "latest_date": "2026-12-30"
     }
   ],
@@ -112,6 +112,34 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+        "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+        "importance": 7,
+        "tags": [
+          "#agentic-finance",
+          "#payment",
+          "#pilot",
+          "#banking"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230049100002"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+        "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+        "importance": 7,
+        "tags": [
+          "#agent-payment",
+          "#standard",
+          "#identity",
+          "#security"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230115219"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-고객-대신-환불-해지-요청하는-ai-.md",
         "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다",
         "importance": 7,
@@ -123,6 +151,20 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218982"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-공공분야-ai에이전트-전화-가이드라인.md",
+        "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
+        "importance": 7,
+        "tags": [
+          "#guideline",
+          "#call-center",
+          "#agent-disclosure",
+          "#public-sector"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000092"
       },
       {
         "date": "2026-12-30",
@@ -152,6 +194,20 @@
         ],
         "source": "The Decoder",
         "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-로폼-리걸-ai-에이전트에-법-조문-.md",
+        "title": "로폼, 리걸 AI 에이전트에 법 조문 원문 자동 검증 적용",
+        "importance": 6,
+        "tags": [
+          "#legal-ai",
+          "#citation-check",
+          "#on-premise",
+          "#gemma"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000198"
       },
       {
         "date": "2026-12-30",
@@ -31234,6 +31290,20 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-래블업-디퓨전-언어-모델-미르-공개-.md",
+        "title": "래블업, 디퓨전 언어 모델 '미르' 공개…코드 생성 속도 3.4배 향상",
+        "importance": 7,
+        "tags": [
+          "#model-release",
+          "#open-weights",
+          "#diffusion-lm",
+          "#inference"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230114958"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-리만-가설-증명-코드로-ai-학습-큐.md",
         "title": "리만 가설 증명 코드로 AI 학습...큐원 수학 증명 성공률 39%→70%",
         "importance": 7,
@@ -54402,6 +54472,20 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+        "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+        "importance": 7,
+        "tags": [
+          "#agent-payment",
+          "#standard",
+          "#identity",
+          "#security"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230115219"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-house-democrats-call.md",
         "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
         "importance": 7,
@@ -54413,6 +54497,34 @@
         ],
         "source": "CNBC Technology",
         "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-공공분야-ai에이전트-전화-가이드라인.md",
+        "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단",
+        "importance": 7,
+        "tags": [
+          "#guideline",
+          "#call-center",
+          "#agent-disclosure",
+          "#public-sector"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000092"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+        "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+        "importance": 7,
+        "tags": [
+          "#kdb",
+          "#policy-finance",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12245880"
       },
       {
         "date": "2026-12-30",
@@ -54442,6 +54554,48 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261229094311"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-해킹-공화국-된-이재명-칼-빼들었다-.md",
+        "title": "'해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까",
+        "importance": 7,
+        "tags": [
+          "#cybersecurity",
+          "#governance",
+          "#korea",
+          "#ai-defense"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682764"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-디깅노트-트럼프의-오프쇼어링-제동이-.md",
+        "title": "[디깅노트] 트럼프의 오프쇼어링 제동이 마주한 'AI 변수'",
+        "importance": 6,
+        "tags": [
+          "#offshoring",
+          "#white-collar",
+          "#jobs",
+          "#us-policy"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682589"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-범정부-ai-공통기반-고도화-재시동-.md",
+        "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대",
+        "importance": 6,
+        "tags": [
+          "#npu",
+          "#public-sector",
+          "#sovereign-ai",
+          "#procurement"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230110222"
       },
       {
         "date": "2026-12-30",
@@ -87451,6 +87605,34 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-엔비디아-독주-흔들리나-고객사-이탈-.md",
+        "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+        "importance": 8,
+        "tags": [
+          "#nvidia",
+          "#ai-chip",
+          "#cuda",
+          "#competition"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218995"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-ai설비투자-현금흐름-추월-전망-크레.md",
+        "title": "'AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대'",
+        "importance": 7,
+        "tags": [
+          "#capex",
+          "#credit-market",
+          "#blue-owl",
+          "#ai-infrastructure"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230058300008"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-ai에-투자한-큰손들-부도보험-든다-.md",
         "title": "AI에 투자한 큰손들, 부도보험 든다…내년에만 1250조 빚 내는 빅테크",
         "importance": 7,
@@ -87506,6 +87688,20 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=218982"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+        "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+        "importance": 7,
+        "tags": [
+          "#kdb",
+          "#policy-finance",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12245880"
       },
       {
         "date": "2026-12-30",
@@ -87568,6 +87764,20 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-가짜-ai-도구-이용한-사이버공격-1.md",
+        "title": "“가짜 AI 도구 이용한 사이버공격 1년 새 3배 증가”",
+        "importance": 6,
+        "tags": [
+          "#cybersecurity",
+          "#malware",
+          "#impersonation",
+          "#kaspersky"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000220"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-수년-걸려-만든-앱도-ai가-순식간에.md",
         "title": "수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'",
         "importance": 6,
@@ -87582,6 +87792,20 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-엘리스그룹-국내-첫-산업단지-엣지-a.md",
+        "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축",
+        "importance": 6,
+        "tags": [
+          "#edge-datacenter",
+          "#npu",
+          "#manufacturing-ax",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230111214"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-오픈ai에-맞선-엔비디아-내년-초대형.md",
         "title": "오픈AI에 맞선 엔비디아, 내년 초대형 AI 출시",
         "importance": 6,
@@ -87592,6 +87816,20 @@
         ],
         "source": "한국경제 IT",
         "url": "https://www.hankyung.com/article/2026122991031"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-중학생-ai-채팅-하루-94분-카톡-.md",
+        "title": "중학생 AI 채팅 하루 94분…카톡·로블록스보다 길어",
+        "importance": 6,
+        "tags": [
+          "#ai-companion",
+          "#teenagers",
+          "#usage-data",
+          "#character-chat"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000223"
       },
       {
         "date": "2026-12-30",
@@ -167202,6 +167440,34 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-30",
+        "file": "20261230-엔비디아-독주-흔들리나-고객사-이탈-.md",
+        "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+        "importance": 8,
+        "tags": [
+          "#nvidia",
+          "#ai-chip",
+          "#cuda",
+          "#competition"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=218995"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-ai설비투자-현금흐름-추월-전망-크레.md",
+        "title": "'AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대'",
+        "importance": 7,
+        "tags": [
+          "#capex",
+          "#credit-market",
+          "#blue-owl",
+          "#ai-infrastructure"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230058300008"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-ai에-투자한-큰손들-부도보험-든다-.md",
         "title": "AI에 투자한 큰손들, 부도보험 든다…내년에만 1250조 빚 내는 빅테크",
         "importance": 7,
@@ -167214,6 +167480,20 @@
         ],
         "source": "매일경제 증권",
         "url": "https://www.mk.co.kr/news/stock/12245625"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+        "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+        "importance": 7,
+        "tags": [
+          "#kdb",
+          "#policy-finance",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12245880"
       },
       {
         "date": "2026-12-30",
@@ -167258,6 +167538,34 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261229211049"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-범정부-ai-공통기반-고도화-재시동-.md",
+        "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대",
+        "importance": 6,
+        "tags": [
+          "#npu",
+          "#public-sector",
+          "#sovereign-ai",
+          "#procurement"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230110222"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-엘리스그룹-국내-첫-산업단지-엣지-a.md",
+        "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축",
+        "importance": 6,
+        "tags": [
+          "#edge-datacenter",
+          "#npu",
+          "#manufacturing-ax",
+          "#korea"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230111214"
       },
       {
         "date": "2026-12-30",
@@ -191899,6 +192207,34 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+        "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동",
+        "importance": 7,
+        "tags": [
+          "#agentic-finance",
+          "#payment",
+          "#pilot",
+          "#banking"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230049100002"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+        "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다",
+        "importance": 7,
+        "tags": [
+          "#agent-payment",
+          "#standard",
+          "#identity",
+          "#security"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230115219"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-자율주행-사고대비-보험도-변화-sw-.md",
         "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다",
         "importance": 7,
@@ -191925,6 +192261,48 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-경제스냅-카카오뱅크-ai-서비스-출시.md",
+        "title": "[경제스냅] 카카오뱅크 'AI 서비스 출시 1년 7개월만에 이용자 700만명'",
+        "importance": 6,
+        "tags": [
+          "#kakaobank",
+          "#conversational-ai",
+          "#adoption",
+          "#banking"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230044400002"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
+        "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”",
+        "importance": 6,
+        "tags": [
+          "#kiwoom",
+          "#investment-chatbot",
+          "#mts",
+          "#securities"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000196"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-우리금융-ai로-내부통제-강화-142.md",
+        "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리",
+        "importance": 6,
+        "tags": [
+          "#internal-control",
+          "#risk-management",
+          "#woori",
+          "#compliance"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230051800002"
       },
       {
         "date": "2026-12-30",
@@ -212718,6 +213096,20 @@
       },
       {
         "date": "2026-12-30",
+        "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+        "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다",
+        "importance": 7,
+        "tags": [
+          "#kdb",
+          "#policy-finance",
+          "#datacenter",
+          "#semiconductor"
+        ],
+        "source": "매일경제 경제",
+        "url": "https://www.mk.co.kr/news/economy/12245880"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-자율주행-사고대비-보험도-변화-sw-.md",
         "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다",
         "importance": 7,
@@ -212729,6 +213121,34 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/economy/12245265"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-hd현대중공업-ai-전환-속-고용-안.md",
+        "title": "HD현대중공업, AI 전환 속 고용 안정 추진…노조와 특별 협약",
+        "importance": 6,
+        "tags": [
+          "#labor",
+          "#job-security",
+          "#shipbuilding",
+          "#robotics"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230113432"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-로보티즈-ces-2027서-국산-휴머.md",
+        "title": "로보티즈, CES 2027서 국산 휴머노이드·액추에이터 기술 공개",
+        "importance": 6,
+        "tags": [
+          "#humanoid",
+          "#actuator",
+          "#ces2027",
+          "#robotis"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261230000197"
       },
       {
         "date": "2026-12-30",
@@ -212773,6 +213193,20 @@
         ],
         "source": "블로터",
         "url": "https://www.bloter.net/news/articleView.html?idxno=682731"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-호반그룹-아파트-단지내-ai-조리-로.md",
+        "title": "호반그룹, 아파트 단지내 'AI 조리 로봇' 시범 운영",
+        "importance": 6,
+        "tags": [
+          "#cooking-robot",
+          "#residential",
+          "#pilot",
+          "#startup"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261230040000003"
       },
       {
         "date": "2026-12-29",
@@ -225174,6 +225608,20 @@
     "ai_workforce_training": [
       {
         "date": "2026-12-30",
+        "file": "20261230-hd현대중공업-ai-전환-속-고용-안.md",
+        "title": "HD현대중공업, AI 전환 속 고용 안정 추진…노조와 특별 협약",
+        "importance": 6,
+        "tags": [
+          "#labor",
+          "#job-security",
+          "#shipbuilding",
+          "#robotics"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261230113432"
+      },
+      {
+        "date": "2026-12-30",
         "file": "20261230-uk-financial-service.md",
         "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London",
         "importance": 6,
@@ -225186,6 +225634,20 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48921/uk-financial-services-workers-are-concerned-about-the-ai-skills-gap---imperial-college-london?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-30",
+        "file": "20261230-디깅노트-트럼프의-오프쇼어링-제동이-.md",
+        "title": "[디깅노트] 트럼프의 오프쇼어링 제동이 마주한 'AI 변수'",
+        "importance": 6,
+        "tags": [
+          "#offshoring",
+          "#white-collar",
+          "#jobs",
+          "#us-policy"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682589"
       },
       {
         "date": "2026-12-30",
@@ -227869,8 +228331,8 @@
     "ai_policy": [
       {
         "date": "2026-12-30",
-        "title": "흔들리는 AI 기업의 신뢰",
-        "summary": "코드 유출과 몰래 한 정보 수집이 겹쳐 의회와 법원의 감시가 세졌다",
+        "title": "AI 신뢰와 보안의 시험대",
+        "summary": "코드 유출과 사칭 공격이 겹치자 의회와 정부가 직접 나섰다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -227912,6 +228374,80 @@
             "date": "2026-12-30",
             "file": "20261230-챗gpt가-추천한-등산로인데-남성-a.md",
             "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-해킹-공화국-된-이재명-칼-빼들었다-.md",
+            "title": "'해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-가짜-ai-도구-이용한-사이버공격-1.md",
+            "title": "“가짜 AI 도구 이용한 사이버공격 1년 새 3배 증가”"
+          },
+          {
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "AI 비서에게 생긴 규칙",
+        "summary": "대신 전화하고 결제하는 AI에 신원과 권한을 밝히라는 기준이 생긴다",
+        "articles": [
+          {
+            "date": "2026-12-30",
+            "file": "20261230-베일-벗은-카카오-ai-비서-하츠-베.md",
+            "title": "베일 벗은 카카오 AI 비서 ‘하츠’…베타테스트 순차 진행"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-고객-대신-환불-해지-요청하는-ai-.md",
+            "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261229212329",
+            "title": "올해 한국인이 많이 쓴 앱, 챗GPT가 10위…월평균 2,395만 명"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-coding-agents-wor.md",
+            "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
+            "title": "오픈AI, 아이폰에서 아이폰 앱 제작·테스트...맥 없이 가능"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-수년-걸려-만든-앱도-ai가-순식간에.md",
+            "title": "수년 걸려 만든 앱도 AI가 순식간에 복제...개발자들 '소프트웨어 종말론'"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-amazon-s-health-ai-p.md",
+            "title": "Amazon's Health AI points out potential security flaws in its own code"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-공공분야-ai에이전트-전화-가이드라인.md",
+            "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+            "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-로폼-리걸-ai-에이전트에-법-조문-.md",
+            "title": "로폼, 리걸 AI 에이전트에 법 조문 원문 자동 검증 적용"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-중학생-ai-채팅-하루-94분-카톡-.md",
+            "title": "중학생 AI 채팅 하루 94분…카톡·로블록스보다 길어"
           }
         ]
       },
@@ -238471,8 +239007,8 @@
     "llm_models": [
       {
         "date": "2026-12-30",
-        "title": "흔들리는 AI 기업의 신뢰",
-        "summary": "코드 유출과 몰래 한 정보 수집이 겹쳐 의회와 법원의 감시가 세졌다",
+        "title": "AI 신뢰와 보안의 시험대",
+        "summary": "코드 유출과 사칭 공격이 겹치자 의회와 정부가 직접 나섰다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -238514,6 +239050,20 @@
             "date": "2026-12-30",
             "file": "20261230-챗gpt가-추천한-등산로인데-남성-a.md",
             "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-해킹-공화국-된-이재명-칼-빼들었다-.md",
+            "title": "'해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-가짜-ai-도구-이용한-사이버공격-1.md",
+            "title": "“가짜 AI 도구 이용한 사이버공격 1년 새 3배 증가”"
+          },
+          {
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
           }
         ]
       },
@@ -244359,8 +244909,8 @@
     "ai_industry": [
       {
         "date": "2026-12-30",
-        "title": "흔들리는 AI 기업의 신뢰",
-        "summary": "코드 유출과 몰래 한 정보 수집이 겹쳐 의회와 법원의 감시가 세졌다",
+        "title": "AI 신뢰와 보안의 시험대",
+        "summary": "코드 유출과 사칭 공격이 겹치자 의회와 정부가 직접 나섰다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -244402,13 +244952,27 @@
             "date": "2026-12-30",
             "file": "20261230-챗gpt가-추천한-등산로인데-남성-a.md",
             "title": "챗GPT가 추천한 등산로인데… 美 남성, AI 지도 보고 가다 9m 낭떠러지 추락"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-해킹-공화국-된-이재명-칼-빼들었다-.md",
+            "title": "'해킹 공화국' 된 韓, 이재명 칼 빼들었다…'사이버 차르'가 해법될까"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-가짜-ai-도구-이용한-사이버공격-1.md",
+            "title": "“가짜 AI 도구 이용한 사이버공격 1년 새 3배 증가”"
+          },
+          {
+            "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+            "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
           }
         ]
       },
       {
         "date": "2026-12-30",
-        "title": "성장보다 수익을 묻는 AI 투자",
-        "summary": "선도 기업은 매출을 앞세우고 투자자는 늘어난 빚의 위험에 대비한다",
+        "title": "수익과 조달을 묻는 AI 투자",
+        "summary": "투자가 현금흐름을 앞지를 전망에 자금 조달과 칩 선택이 중요해졌다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -244437,13 +245001,42 @@
             "date": "2026-12-30",
             "file": "20261230-삼성-sk-hbm5-속도만으론-부족-.md",
             "title": "삼성·SK, HBM5 속도만으론 부족…용량 경쟁 채비"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-엔비디아-독주-흔들리나-고객사-이탈-.md",
+            "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai설비투자-현금흐름-추월-전망-크레.md",
+            "title": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+            "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261230104743",
+            "title": "MLCC, AI 수요에 연말에도 몸값 상승…삼성전기 성장세 탄력"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-엘리스그룹-국내-첫-산업단지-엣지-a.md",
+            "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-범정부-ai-공통기반-고도화-재시동-.md",
+            "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대"
           }
         ]
       },
       {
         "date": "2026-12-30",
-        "title": "일상에 들어온 AI 비서",
-        "summary": "메신저와 고객센터까지 AI가 대신 나서며 기업의 응대 방식이 바뀐다",
+        "title": "AI 비서에게 생긴 규칙",
+        "summary": "대신 전화하고 결제하는 AI에 신원과 권한을 밝히라는 기준이 생긴다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -244477,6 +245070,26 @@
             "date": "2026-12-30",
             "file": "20261230-amazon-s-health-ai-p.md",
             "title": "Amazon's Health AI points out potential security flaws in its own code"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-공공분야-ai에이전트-전화-가이드라인.md",
+            "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+            "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-로폼-리걸-ai-에이전트에-법-조문-.md",
+            "title": "로폼, 리걸 AI 에이전트에 법 조문 원문 자동 검증 적용"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-중학생-ai-채팅-하루-94분-카톡-.md",
+            "title": "중학생 AI 채팅 하루 94분…카톡·로블록스보다 길어"
           }
         ]
       },
@@ -257798,8 +258411,8 @@
     "ai_compute_energy": [
       {
         "date": "2026-12-30",
-        "title": "성장보다 수익을 묻는 AI 투자",
-        "summary": "선도 기업은 매출을 앞세우고 투자자는 늘어난 빚의 위험에 대비한다",
+        "title": "수익과 조달을 묻는 AI 투자",
+        "summary": "투자가 현금흐름을 앞지를 전망에 자금 조달과 칩 선택이 중요해졌다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -257828,6 +258441,35 @@
             "date": "2026-12-30",
             "file": "20261230-삼성-sk-hbm5-속도만으론-부족-.md",
             "title": "삼성·SK, HBM5 속도만으론 부족…용량 경쟁 채비"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-엔비디아-독주-흔들리나-고객사-이탈-.md",
+            "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai설비투자-현금흐름-추월-전망-크레.md",
+            "title": "\"AI설비투자, 현금흐름 추월 전망…크레딧 시장서 조달수요 확대\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-단독-산업은행-정부-메가프로젝트-4조.md",
+            "title": "[단독] 산업은행 ‘李정부 메가프로젝트’ 4조규모 전용대출 만든다"
+          },
+          {
+            "url": "https://zdnet.co.kr/view/?no=20261230104743",
+            "title": "MLCC, AI 수요에 연말에도 몸값 상승…삼성전기 성장세 탄력"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-엘리스그룹-국내-첫-산업단지-엣지-a.md",
+            "title": "엘리스그룹, 국내 첫 산업단지 엣지 AI 데이터센터 구축"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-범정부-ai-공통기반-고도화-재시동-.md",
+            "title": "범정부 AI 공통기반 고도화 재시동…국산 NPU 연계 확대"
           }
         ]
       },
@@ -265348,8 +265990,8 @@
     "ai_agents": [
       {
         "date": "2026-12-30",
-        "title": "일상에 들어온 AI 비서",
-        "summary": "메신저와 고객센터까지 AI가 대신 나서며 기업의 응대 방식이 바뀐다",
+        "title": "AI 비서에게 생긴 규칙",
+        "summary": "대신 전화하고 결제하는 AI에 신원과 권한을 밝히라는 기준이 생긴다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -265383,6 +266025,73 @@
             "date": "2026-12-30",
             "file": "20261230-amazon-s-health-ai-p.md",
             "title": "Amazon's Health AI points out potential security flaws in its own code"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-공공분야-ai에이전트-전화-가이드라인.md",
+            "title": "공공분야 AI에이전트 전화 가이드라인 마련…상담사가 종료 판단"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-비서가-대신하는-결제-tta-보.md",
+            "title": "AI 비서가 대신하는 결제…TTA, 보안 표준 만든다"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-로폼-리걸-ai-에이전트에-법-조문-.md",
+            "title": "로폼, 리걸 AI 에이전트에 법 조문 원문 자동 검증 적용"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-중학생-ai-채팅-하루-94분-카톡-.md",
+            "title": "중학생 AI 채팅 하루 94분…카톡·로블록스보다 길어"
+          }
+        ]
+      },
+      {
+        "date": "2026-12-30",
+        "title": "거래까지 맡는 금융 AI",
+        "summary": "금융 AI가 안내를 넘어 실행에 다가서며 통제와 방어도 함께 커진다",
+        "articles": [
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-해킹에-글로벌-은행들-비상-보안.md",
+            "title": "AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-자율주행-사고대비-보험도-변화-sw-.md",
+            "title": "자율주행 사고대비 車보험도 변화 … SW 안전성·운행 환경까지 따진다"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-황병우-2기-im금융-자본-다음은-수.md",
+            "title": "황병우 2기 iM금융, 자본 다음은 수익성…AX·자금시장 외부 수혈"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-uk-financial-service.md",
+            "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+            "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-우리금융-ai로-내부통제-강화-142.md",
+            "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-경제스냅-카카오뱅크-ai-서비스-출시.md",
+            "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
+            "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”"
           }
         ]
       },
@@ -274920,8 +275629,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-30",
-        "title": "금융권이 떠안은 AI 위험",
-        "summary": "은행은 방어 비용을 늘리고 보험은 소프트웨어의 책임을 따지기 시작했다",
+        "title": "거래까지 맡는 금융 AI",
+        "summary": "금융 AI가 안내를 넘어 실행에 다가서며 통제와 방어도 함께 커진다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -274942,6 +275651,26 @@
             "date": "2026-12-30",
             "file": "20261230-uk-financial-service.md",
             "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+            "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-우리금융-ai로-내부통제-강화-142.md",
+            "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-경제스냅-카카오뱅크-ai-서비스-출시.md",
+            "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
+            "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”"
           }
         ]
       },
@@ -283469,8 +284198,8 @@
     "physical_ai": [
       {
         "date": "2026-12-30",
-        "title": "금융권이 떠안은 AI 위험",
-        "summary": "은행은 방어 비용을 늘리고 보험은 소프트웨어의 책임을 따지기 시작했다",
+        "title": "거래까지 맡는 금융 AI",
+        "summary": "금융 AI가 안내를 넘어 실행에 다가서며 통제와 방어도 함께 커진다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -283491,6 +284220,26 @@
             "date": "2026-12-30",
             "file": "20261230-uk-financial-service.md",
             "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+            "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-우리금융-ai로-내부통제-강화-142.md",
+            "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-경제스냅-카카오뱅크-ai-서비스-출시.md",
+            "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
+            "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”"
           }
         ]
       },
@@ -285498,8 +286247,8 @@
     "ai_workforce_training": [
       {
         "date": "2026-12-30",
-        "title": "금융권이 떠안은 AI 위험",
-        "summary": "은행은 방어 비용을 늘리고 보험은 소프트웨어의 책임을 따지기 시작했다",
+        "title": "거래까지 맡는 금융 AI",
+        "summary": "금융 AI가 안내를 넘어 실행에 다가서며 통제와 방어도 함께 커진다",
         "articles": [
           {
             "date": "2026-12-30",
@@ -285520,6 +286269,26 @@
             "date": "2026-12-30",
             "file": "20261230-uk-financial-service.md",
             "title": "UK financial services workers are concerned about the AI skills gap - Imperial College London"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-ai-계좌이체-금융상품-추천-실증-내.md",
+            "title": "AI 계좌이체·금융상품 추천 실증…내년 금융권 도입 시동"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-우리금융-ai로-내부통제-강화-142.md",
+            "title": "우리금융, AI로 내부통제 강화…142개 항목 통합 관리"
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-경제스냅-카카오뱅크-ai-서비스-출시.md",
+            "title": "[경제스냅] 카카오뱅크 \"AI 서비스 출시 1년 7개월만에 이용자 700만명\""
+          },
+          {
+            "date": "2026-12-30",
+            "file": "20261230-씽크풀-키움-영웅문s-ai-투자-챗봇.md",
+            "title": "씽크풀, 키움 영웅문S# 'AI 투자 챗봇' 개편…“주식·펀드·채권 통합 제공”"
           }
         ]
       },
