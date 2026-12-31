@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T03:13:47+00:00",
+  "generated_at": "2026-12-31T07:13:51+00:00",
   "topics": [
     {
       "key": "ai_agents",
       "label": "ai_agents",
       "description": "",
-      "count": 2165,
+      "count": 2170,
       "latest_date": "2026-12-31"
     },
     {
       "key": "ai_compute_energy",
       "label": "ai_compute_energy",
       "description": "",
-      "count": 1732,
+      "count": 1737,
       "latest_date": "2026-12-31"
     },
     {
@@ -26,7 +26,7 @@
       "key": "ai_industry",
       "label": "ai_industry",
       "description": "",
-      "count": 4896,
+      "count": 4904,
       "latest_date": "2026-12-31"
     },
     {
@@ -40,7 +40,7 @@
       "key": "ai_policy",
       "label": "ai_policy",
       "description": "",
-      "count": 2309,
+      "count": 2315,
       "latest_date": "2026-12-31"
     },
     {
@@ -61,7 +61,7 @@
       "key": "llm_models",
       "label": "llm_models",
       "description": "",
-      "count": 1614,
+      "count": 1618,
       "latest_date": "2026-12-31"
     },
     {
@@ -89,7 +89,7 @@
       "key": "금융회사 AI",
       "label": "금융회사 AI",
       "description": "",
-      "count": 1439,
+      "count": 1442,
       "latest_date": "2026-12-31"
     }
   ],
@@ -122,6 +122,21 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=219007"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+        "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+        "importance": 7,
+        "tags": [
+          "#ai-agent",
+          "#safety",
+          "#human-approval",
+          "#kakao",
+          "#governance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231125628"
       },
       {
         "date": "2026-12-31",
@@ -194,6 +209,20 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-signoffbench-what-do.md",
+        "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?",
+        "importance": 6,
+        "tags": [
+          "#research-paper",
+          "#human-in-the-loop",
+          "#approval",
+          "#agent-safety"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.47438"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-the-biggest-fintech-.md",
         "title": "The biggest fintech trends of 2026",
         "importance": 6,
@@ -205,6 +234,48 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-when-agents-don-t-ta.md",
+        "title": "When Agents Don't Take 'No': Curbing Guardrail Evasion while Keeping Utility",
+        "importance": 6,
+        "tags": [
+          "#research-paper",
+          "#guardrail",
+          "#agent-safety",
+          "#tool-use"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.47713"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-네이버-버드-사장님-ai-비서로-변신.md",
+        "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#naver",
+          "#smb",
+          "#api-integration"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261231000098"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-요기요-앱-안-켜도-음식-주문-ai-.md",
+        "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#commerce",
+          "#payment",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231124101"
       },
       {
         "date": "2026-12-31",
@@ -31556,6 +31627,20 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-what-goes-unsaid-bef.md",
+        "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+        "importance": 7,
+        "tags": [
+          "#research-paper",
+          "#chain-of-thought",
+          "#alignment",
+          "#monitoring"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.48528"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-앤트로픽도-해킹-표적-구글과-비슷한-.md",
         "title": "앤트로픽도 해킹 표적...구글과 비슷한 시기 침입 차단",
         "importance": 7,
@@ -31567,6 +31652,48 @@
         ],
         "source": "AI타임스",
         "url": "https://www.aitimes.com/news/articleView.html?idxno=219037"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-do-reported-gains-ex.md",
+        "title": "Do Reported Gains Exceed Seed Noise in RL Post-Training of LLMs?",
+        "importance": 6,
+        "tags": [
+          "#research-paper",
+          "#reinforcement-learning",
+          "#reproducibility",
+          "#benchmark"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.47345"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+        "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+        "importance": 6,
+        "tags": [
+          "#training-data",
+          "#copyright",
+          "#meta",
+          "#books"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231141357"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-알리바바-큐원-이미지-3-5-출시-5.md",
+        "title": "알리바바, '큐원 이미지 3.5' 출시...'500번 수정해도 원본 유지'",
+        "importance": 6,
+        "tags": [
+          "#model-release",
+          "#multimodal",
+          "#image-generation",
+          "#alibaba"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219068"
       },
       {
         "date": "2026-12-30",
@@ -54851,6 +54978,21 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+        "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+        "importance": 7,
+        "tags": [
+          "#ai-agent",
+          "#safety",
+          "#human-approval",
+          "#kakao",
+          "#governance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231125628"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-google-s-gemini-ai-c.md",
         "title": "Google’s Gemini AI code breach is being investigated by the FBI",
         "importance": 7,
@@ -54862,6 +55004,34 @@
         ],
         "source": "The Verge AI",
         "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-what-goes-unsaid-bef.md",
+        "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+        "importance": 7,
+        "tags": [
+          "#research-paper",
+          "#chain-of-thought",
+          "#alignment",
+          "#monitoring"
+        ],
+        "source": "arXiv CS.AI",
+        "url": "https://arxiv.org/abs/2612.48528"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-미-nsa-ai에-취약한-암호-기술-.md",
+        "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함",
+        "importance": 7,
+        "tags": [
+          "#cryptography",
+          "#pqc",
+          "#security",
+          "#nsa"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219044"
       },
       {
         "date": "2026-12-31",
@@ -54907,6 +55077,20 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+        "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?",
+        "importance": 6,
+        "tags": [
+          "#sovereign-ai",
+          "#gpu",
+          "#government-funding",
+          "#nvidia"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682982"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-단독-시세없는-나홀로-아파트-저축은행.md",
         "title": "[단독] 시세없는 ‘나홀로 아파트’…저축은행서도 주담대 쉬워진다",
         "importance": 6,
@@ -54918,6 +55102,20 @@
         ],
         "source": "매일경제 경제",
         "url": "https://www.mk.co.kr/news/economy/12246721"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+        "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+        "importance": 6,
+        "tags": [
+          "#training-data",
+          "#copyright",
+          "#meta",
+          "#books"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231141357"
       },
       {
         "date": "2026-12-31",
@@ -54946,6 +55144,20 @@
         ],
         "source": "전자신문 IT",
         "url": "https://www.etnews.com/20261230000414"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-중국-엔비디아-ai-칩-밀수-사실상-.md",
+        "title": "'중국, 엔비디아 AI 칩 밀수 사실상 묵인'...미국 수출 통제 실효성 도마",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#china",
+          "#smuggling"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219064"
       },
       {
         "date": "2026-12-30",
@@ -88197,6 +88409,21 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+        "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+        "importance": 7,
+        "tags": [
+          "#ai-agent",
+          "#safety",
+          "#human-approval",
+          "#kakao",
+          "#governance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231125628"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-google-s-gemini-ai-c.md",
         "title": "Google’s Gemini AI code breach is being investigated by the FBI",
         "importance": 7,
@@ -88253,6 +88480,34 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-단독-엔비디아-삼성전기-기판-설비에-.md",
+        "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+        "importance": 7,
+        "tags": [
+          "#nvidia",
+          "#investment",
+          "#substrate",
+          "#supply-chain"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612313542i"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-미-빅테크-5개사-2027년-투자-1.md",
+        "title": "미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#capex",
+          "#datacenter",
+          "#bigtech"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219052"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-술레이먼-2027년-ai-통제-불능-.md",
         "title": "술레이먼 '2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것'",
         "importance": 7,
@@ -88292,6 +88547,20 @@
         ],
         "source": "한국경제 경제",
         "url": "https://www.hankyung.com/article/202612302195i"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-오픈ai-반도체-공장-건설-가능성도-.md",
+        "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화",
+        "importance": 7,
+        "tags": [
+          "#openai",
+          "#custom-chip",
+          "#vertical-integration",
+          "#fab"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219050"
       },
       {
         "date": "2026-12-31",
@@ -88350,6 +88619,20 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+        "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?",
+        "importance": 6,
+        "tags": [
+          "#sovereign-ai",
+          "#gpu",
+          "#government-funding",
+          "#nvidia"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682982"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-고속도로-못-타고-추우면-멈춘다-테슬.md",
         "title": "'고속도로 못 타고 추우면 멈춘다'…테슬라 사이버캡 구매 후기 봤더니",
         "importance": 6,
@@ -88376,6 +88659,34 @@
         ],
         "source": "ZDNet Korea",
         "url": "https://zdnet.co.kr/view/?no=20261230163421"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-네이버-버드-사장님-ai-비서로-변신.md",
+        "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#naver",
+          "#smb",
+          "#api-integration"
+        ],
+        "source": "전자신문 IT",
+        "url": "https://www.etnews.com/20261231000098"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+        "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열",
+        "importance": 6,
+        "tags": [
+          "#training-data",
+          "#copyright",
+          "#meta",
+          "#books"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231141357"
       },
       {
         "date": "2026-12-31",
@@ -88430,6 +88741,20 @@
         ],
         "source": "파이낸셜뉴스 경제",
         "url": "https://www.fnnews.com/news/202612301421040752"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-요기요-앱-안-켜도-음식-주문-ai-.md",
+        "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손",
+        "importance": 6,
+        "tags": [
+          "#ai-agent",
+          "#commerce",
+          "#payment",
+          "#partnership"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231124101"
       },
       {
         "date": "2026-12-31",
@@ -168545,6 +168870,34 @@
       },
       {
         "date": "2026-12-31",
+        "file": "20261231-단독-엔비디아-삼성전기-기판-설비에-.md",
+        "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자",
+        "importance": 7,
+        "tags": [
+          "#nvidia",
+          "#investment",
+          "#substrate",
+          "#supply-chain"
+        ],
+        "source": "한국경제 경제",
+        "url": "https://www.hankyung.com/article/202612313542i"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-미-빅테크-5개사-2027년-투자-1.md",
+        "title": "미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월",
+        "importance": 7,
+        "tags": [
+          "#investment",
+          "#capex",
+          "#datacenter",
+          "#bigtech"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219052"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-엔비디아-최대-고객이-최대-적으로-구.md",
         "title": "엔비디아 최대 고객이 최대 적으로…구글 내년 AI칩 생산량 엔비디아 맞먹어",
         "importance": 7,
@@ -168556,6 +168909,34 @@
         ],
         "source": "한국경제 경제",
         "url": "https://www.hankyung.com/article/202612302195i"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-오픈ai-반도체-공장-건설-가능성도-.md",
+        "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화",
+        "importance": 7,
+        "tags": [
+          "#openai",
+          "#custom-chip",
+          "#vertical-integration",
+          "#fab"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219050"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+        "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?",
+        "importance": 6,
+        "tags": [
+          "#sovereign-ai",
+          "#gpu",
+          "#government-funding",
+          "#nvidia"
+        ],
+        "source": "블로터",
+        "url": "https://www.bloter.net/news/articleView.html?idxno=682982"
       },
       {
         "date": "2026-12-31",
@@ -168597,6 +168978,20 @@
         ],
         "source": "파이낸셜뉴스 경제",
         "url": "https://www.fnnews.com/news/202612301421040752"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-중국-엔비디아-ai-칩-밀수-사실상-.md",
+        "title": "'중국, 엔비디아 AI 칩 밀수 사실상 묵인'...미국 수출 통제 실효성 도마",
+        "importance": 6,
+        "tags": [
+          "#export-control",
+          "#nvidia",
+          "#china",
+          "#smuggling"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219064"
       },
       {
         "date": "2026-12-31",
@@ -193457,6 +193852,35 @@
     "금융회사 AI": [
       {
         "date": "2026-12-31",
+        "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+        "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+        "importance": 7,
+        "tags": [
+          "#ai-agent",
+          "#safety",
+          "#human-approval",
+          "#kakao",
+          "#governance"
+        ],
+        "source": "ZDNet Korea",
+        "url": "https://zdnet.co.kr/view/?no=20261231125628"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-미-nsa-ai에-취약한-암호-기술-.md",
+        "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함",
+        "importance": 7,
+        "tags": [
+          "#cryptography",
+          "#pqc",
+          "#security",
+          "#nsa"
+        ],
+        "source": "AI타임스",
+        "url": "https://www.aitimes.com/news/articleView.html?idxno=219044"
+      },
+      {
+        "date": "2026-12-31",
         "file": "20261231-영국-금융당국-ai-에이전트에-은행-.md",
         "title": "영국 금융당국 'AI 에이전트에 은행 비밀번호 알려주지 말라'",
         "importance": 7,
@@ -193482,6 +193906,20 @@
         ],
         "source": "Finextra",
         "url": "https://www.finextra.com/newsarticle/48924/the-biggest-fintech-trends-of-2026?utm_medium=rssfinextra&utm_source=finextrafeed"
+      },
+      {
+        "date": "2026-12-31",
+        "file": "20261231-김정남-신한은행장-취임-고객-신뢰-바.md",
+        "title": "김정남 신한은행장 취임…'고객 신뢰 바탕 AI 은행으로 전환'",
+        "importance": 6,
+        "tags": [
+          "#banking",
+          "#shinhan",
+          "#ai-transformation",
+          "#trust"
+        ],
+        "source": "연합뉴스 경제",
+        "url": "https://www.yna.co.kr/view/AKR20261231094600002"
       },
       {
         "date": "2026-12-31",
@@ -230007,7 +230445,7 @@
       {
         "date": "2026-12-31",
         "title": "국가가 키우는 프론티어 AI",
-        "summary": "자금과 데이터가 더해지며 민간 참여와 접근 기준이 성패를 가른다",
+        "summary": "예산은 커졌지만 칩 조달과 민간 참여가 성패를 가른다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -230052,13 +230490,18 @@
             "date": "2026-12-31",
             "file": "20261231-새해-달라지는-것들-ai-제조-ax-.md",
             "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+            "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?"
           }
         ]
       },
       {
         "date": "2026-12-31",
-        "title": "모델 탈취와 통제 불안",
-        "summary": "베끼기 의혹과 통제 상실 경고에 모델 보호와 신뢰가 흔들렸다",
+        "title": "모델 보호와 통제 불안",
+        "summary": "탈취 의혹과 감시의 빈틈에 모델 신뢰가 흔들렸다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -230091,6 +230534,21 @@
             "date": "2026-12-31",
             "file": "20261231-술레이먼-2027년-ai-통제-불능-.md",
             "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-what-goes-unsaid-bef.md",
+            "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-미-nsa-ai에-취약한-암호-기술-.md",
+            "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+            "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열"
           }
         ]
       },
@@ -240905,7 +241363,7 @@
       {
         "date": "2026-12-31",
         "title": "국가가 키우는 프론티어 AI",
-        "summary": "자금과 데이터가 더해지며 민간 참여와 접근 기준이 성패를 가른다",
+        "summary": "예산은 커졌지만 칩 조달과 민간 참여가 성패를 가른다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -240950,13 +241408,18 @@
             "date": "2026-12-31",
             "file": "20261231-새해-달라지는-것들-ai-제조-ax-.md",
             "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+            "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?"
           }
         ]
       },
       {
         "date": "2026-12-31",
-        "title": "모델 탈취와 통제 불안",
-        "summary": "베끼기 의혹과 통제 상실 경고에 모델 보호와 신뢰가 흔들렸다",
+        "title": "모델 보호와 통제 불안",
+        "summary": "탈취 의혹과 감시의 빈틈에 모델 신뢰가 흔들렸다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -240989,13 +241452,28 @@
             "date": "2026-12-31",
             "file": "20261231-술레이먼-2027년-ai-통제-불능-.md",
             "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-what-goes-unsaid-bef.md",
+            "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-미-nsa-ai에-취약한-암호-기술-.md",
+            "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+            "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열"
           }
         ]
       },
       {
         "date": "2026-12-31",
         "title": "전력과 칩의 새 주도권",
-        "summary": "전력 확보와 자체 칩이 AI 인프라 경쟁의 승부처로 떠올랐다",
+        "summary": "투자와 확보 경쟁이 칩 제조와 부품까지 번졌다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -241044,6 +241522,30 @@
             "date": "2026-12-31",
             "file": "20261231-테슬라-이어-샤오펑-니오도-완성차-자.md",
             "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-미-빅테크-5개사-2027년-투자-1.md",
+            "title": "미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-오픈ai-반도체-공장-건설-가능성도-.md",
+            "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-단독-엔비디아-삼성전기-기판-설비에-.md",
+            "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219061",
+            "title": "화웨이, 연매출 사상 첫 1조위안 돌파 전망...내년 AI 인프라 투자 집중"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-중국-엔비디아-ai-칩-밀수-사실상-.md",
+            "title": "\"중국, 엔비디아 AI 칩 밀수 사실상 묵인\"...미국 수출 통제 실효성 도마"
           }
         ]
       },
@@ -254620,7 +255122,7 @@
       {
         "date": "2026-12-31",
         "title": "국가가 키우는 프론티어 AI",
-        "summary": "자금과 데이터가 더해지며 민간 참여와 접근 기준이 성패를 가른다",
+        "summary": "예산은 커졌지만 칩 조달과 민간 참여가 성패를 가른다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -254665,13 +255167,18 @@
             "date": "2026-12-31",
             "file": "20261231-새해-달라지는-것들-ai-제조-ax-.md",
             "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-now-ai-4-6조-풀리는데-엔비디.md",
+            "title": "[NOW AI]4.6조 풀리는데 엔비디아만 웃나…프론티어AI, 국내 기업 몫은?"
           }
         ]
       },
       {
         "date": "2026-12-31",
-        "title": "모델 탈취와 통제 불안",
-        "summary": "베끼기 의혹과 통제 상실 경고에 모델 보호와 신뢰가 흔들렸다",
+        "title": "모델 보호와 통제 불안",
+        "summary": "탈취 의혹과 감시의 빈틈에 모델 신뢰가 흔들렸다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -254704,6 +255211,21 @@
             "date": "2026-12-31",
             "file": "20261231-술레이먼-2027년-ai-통제-불능-.md",
             "title": "술레이먼 \"2027년 AI 통제 불능 사고 발생...개발 일시 중단 합의할 것\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-what-goes-unsaid-bef.md",
+            "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-미-nsa-ai에-취약한-암호-기술-.md",
+            "title": "미 NSA, AI에 취약한 암호 기술 공개...인터넷 보안 표준도 포함"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-메타-ai-학습용-책-수백만-권-사들.md",
+            "title": "메타, AI 학습용 책 수백만 권 사들여…인공지능 개발 치열"
           }
         ]
       },
@@ -260631,8 +261153,8 @@
     "ai_agents": [
       {
         "date": "2026-12-31",
-        "title": "거래와 심사까지 맡는 AI",
-        "summary": "예매·결제·대출로 쓰임이 넓어지며 승인과 보안 장치가 급해졌다",
+        "title": "거래까지 맡는 AI의 승인",
+        "summary": "주문과 결제를 맡기며 사람 승인이 필수 장치가 됐다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -260690,6 +261212,36 @@
             "date": "2026-12-31",
             "file": "20261231-신년사-박종복-은행연합회장-ai로-금.md",
             "title": "[신년사] 박종복 은행연합회장 \"AI로 금융보안 고도화…소비자 보호 강화\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+            "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-요기요-앱-안-켜도-음식-주문-ai-.md",
+            "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-네이버-버드-사장님-ai-비서로-변신.md",
+            "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-김정남-신한은행장-취임-고객-신뢰-바.md",
+            "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-signoffbench-what-do.md",
+            "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-when-agents-don-t-ta.md",
+            "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility"
           }
         ]
       },
@@ -270374,8 +270926,8 @@
     "금융회사 AI": [
       {
         "date": "2026-12-31",
-        "title": "거래와 심사까지 맡는 AI",
-        "summary": "예매·결제·대출로 쓰임이 넓어지며 승인과 보안 장치가 급해졌다",
+        "title": "거래까지 맡는 AI의 승인",
+        "summary": "주문과 결제를 맡기며 사람 승인이 필수 장치가 됐다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -270433,6 +270985,36 @@
             "date": "2026-12-31",
             "file": "20261231-신년사-박종복-은행연합회장-ai로-금.md",
             "title": "[신년사] 박종복 은행연합회장 \"AI로 금융보안 고도화…소비자 보호 강화\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+            "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-요기요-앱-안-켜도-음식-주문-ai-.md",
+            "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-네이버-버드-사장님-ai-비서로-변신.md",
+            "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-김정남-신한은행장-취임-고객-신뢰-바.md",
+            "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-signoffbench-what-do.md",
+            "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-when-agents-don-t-ta.md",
+            "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility"
           }
         ]
       },
@@ -279032,8 +279614,8 @@
     "physical_ai": [
       {
         "date": "2026-12-31",
-        "title": "거래와 심사까지 맡는 AI",
-        "summary": "예매·결제·대출로 쓰임이 넓어지며 승인과 보안 장치가 급해졌다",
+        "title": "거래까지 맡는 AI의 승인",
+        "summary": "주문과 결제를 맡기며 사람 승인이 필수 장치가 됐다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -279091,6 +279673,36 @@
             "date": "2026-12-31",
             "file": "20261231-신년사-박종복-은행연합회장-ai로-금.md",
             "title": "[신년사] 박종복 은행연합회장 \"AI로 금융보안 고도화…소비자 보호 강화\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-ai가-멋대로-결제-계약-못하게-카카.md",
+            "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-요기요-앱-안-켜도-음식-주문-ai-.md",
+            "title": "요기요 앱 안 켜도 음식 주문…AI 에이전트 '피클'과 맞손"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-네이버-버드-사장님-ai-비서로-변신.md",
+            "title": "네이버 '버드', 사장님 AI 비서로 변신…매장 관리 돕는다"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-김정남-신한은행장-취임-고객-신뢰-바.md",
+            "title": "김정남 신한은행장 취임…\"고객 신뢰 바탕 AI 은행으로 전환\""
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-signoffbench-what-do.md",
+            "title": "SignoffBench: What Do LLM Agents Say When They Ask for Approval?"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-when-agents-don-t-ta.md",
+            "title": "When Agents Don't Take \"No\": Curbing Guardrail Evasion while Keeping Utility"
           }
         ]
       },
@@ -281171,7 +281783,7 @@
       {
         "date": "2026-12-31",
         "title": "전력과 칩의 새 주도권",
-        "summary": "전력 확보와 자체 칩이 AI 인프라 경쟁의 승부처로 떠올랐다",
+        "summary": "투자와 확보 경쟁이 칩 제조와 부품까지 번졌다",
         "articles": [
           {
             "date": "2026-12-31",
@@ -281220,6 +281832,30 @@
             "date": "2026-12-31",
             "file": "20261231-테슬라-이어-샤오펑-니오도-완성차-자.md",
             "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-미-빅테크-5개사-2027년-투자-1.md",
+            "title": "미 빅테크 5개사, 2027년 투자 1600조원 전망...나머지 S&P500 기업 합계 추월"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-오픈ai-반도체-공장-건설-가능성도-.md",
+            "title": "오픈AI, 반도체 공장 건설 가능성도 열어둬...AI 인프라 수직계열화"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-단독-엔비디아-삼성전기-기판-설비에-.md",
+            "title": "[단독] 엔비디아, 삼성전기 기판 설비에 9조 투자"
+          },
+          {
+            "url": "https://www.aitimes.com/news/articleView.html?idxno=219061",
+            "title": "화웨이, 연매출 사상 첫 1조위안 돌파 전망...내년 AI 인프라 투자 집중"
+          },
+          {
+            "date": "2026-12-31",
+            "file": "20261231-중국-엔비디아-ai-칩-밀수-사실상-.md",
+            "title": "\"중국, 엔비디아 AI 칩 밀수 사실상 묵인\"...미국 수출 통제 실효성 도마"
           }
         ]
       },
