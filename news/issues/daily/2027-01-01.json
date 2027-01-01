@@ -1,16 +1,17 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T12:15:38.029224+09:00",
-  "run_id": "run_20270101_121538",
-  "summary_ko": "새해 국가 AI 전략과 규제가 함께 움직이며 해킹 방어와 데이터 통제가 급해졌다",
+  "updated_at": "2027-01-01T16:15:30.271019+09:00",
+  "run_id": "run_20270101_161530",
+  "summary_ko": "방어 비용을 낮춘 보안 모델이 나오고 동의 없는 수집은 집단소송으로 번졌다",
   "issues": [
     {
       "title": "AI 해킹에 맞선 방어",
-      "summary_ko": "방어 모델을 앞당겨 쓰고 지킬 정보 자체를 줄이기 시작했다",
+      "summary_ko": "방어 비용을 낮추는 동시에 지킬 정보 자체도 줄이기 시작했다",
       "topics": [
         "금융회사 AI",
         "ai_policy",
-        "ai_agents"
+        "ai_agents",
+        "llm_models"
       ],
       "articles": [
         {
@@ -46,12 +47,27 @@
           "date": "2027-01-01",
           "file": "20270101-ai방어-오작동-국내외-11개-기업이.md",
           "title": "\"AI방어 오작동\"...국내외 11개 기업이 내다본 2027년 보안"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-ms-gpt-6-사이버에-육박하는-보.md",
+          "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-제미나이-코드-유출에-흔들린-ai판-.md",
+          "title": "제미나이 코드 유출에 흔들린 AI판…해킹·방어전 '격화'"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-reflections-on-trust.md",
+          "title": "Reflections on Trusting Trust, Revisited: Evolution Poisoning Attacks against Self-Modifying Coding Agents with Poisoned Benchmarks"
         }
       ]
     },
     {
       "title": "국가 AI 전략과 연산 경쟁",
-      "summary_ko": "AI 주권을 내건 각국의 경쟁이 칩과 전력, 우주로 넓어졌다",
+      "summary_ko": "AI 주권 경쟁이 칩과 전력, 우주로 넓어지고 기업 투자도 뒤따른다",
       "topics": [
         "ai_policy",
         "ai_compute_energy",
@@ -87,7 +103,7 @@
         {
           "date": "2027-01-01",
           "file": "20270101-대통령-모두의-ai-국민과-키워가며-.md",
-          "title": "李대통령 \"모두의 AI 국민과 키워가며 인공지능 주권 확립\""
+          "title": "李대통령 \"모두의 AI 국민과 키워가며 인공지능 주권 확립\""
         },
         {
           "date": "2027-01-01",
@@ -121,12 +137,27 @@
         {
           "url": "https://www.etnews.com/20270101000044",
           "title": "최태원 SK그룹 회장, “상득익창의 지혜로 AI 플라이휠 성장 이어가자”"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-박정원-ai-시대-두산에-기회-반도체.md",
+          "title": "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-단독-ai-회의론에도-k전력기기-수주.md",
+          "title": "[단독] AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-정재헌-sk텔레콤-대표-통신-ax-혁.md",
+          "title": "정재헌 SK텔레콤 대표 “통신 AX 혁신... AI 사업화 결실 맺자”"
         }
       ]
     },
     {
       "title": "모델·로봇 경쟁과 기술 보호",
-      "summary_ko": "성능 도약이 로봇의 자율성으로 번지고 지킬 기술도 늘었다",
+      "summary_ko": "성능 도약이 로봇의 자율성으로 번지며 숨은 행동의 검증도 중요해졌다",
       "topics": [
         "llm_models",
         "physical_ai",
@@ -167,12 +198,32 @@
           "date": "2027-01-01",
           "file": "20270101-국내-연구진-기억-추론-행동-통합한-.md",
           "title": "국내 연구진, 기억·추론·행동 통합한 로봇 AI 공개...학습 GPU 시간 82분의 1"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-superhuman-ai-for-re.md",
+          "title": "Superhuman AI for real-world multiplayer poker"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-suppressed-llm-behav.md",
+          "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-openlam-a-latent-act.md",
+          "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-해수부-경남-거제-자율운항선박-운항해.md",
+          "title": "해수부, 경남 거제 '자율운항선박 운항해역' 지정"
         }
       ]
     },
     {
       "title": "맡긴 권한과 새는 데이터",
-      "summary_ko": "설정만으로는 못 믿게 되자 기록과 승인이 신뢰의 조건이 됐다",
+      "summary_ko": "동의 없는 수집이 소송으로 번지고 기록과 승인이 신뢰의 조건이 됐다",
       "topics": [
         "ai_agents",
         "ai_policy",
@@ -212,6 +263,26 @@
           "date": "2027-01-01",
           "file": "20270101-카드뉴스-ai에이전트-결제-이런-사고.md",
           "title": "[카드뉴스] AI에이전트 결제, 이런 사고 막는다"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-클로드-이용자들-비공개-기기-검사-로.md",
+          "title": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-curbing-reward-hacki.md",
+          "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-competitive-agentic-.md",
+          "title": "Competitive Agentic Shopping May Hurt Consumers"
+        },
+        {
+          "date": "2027-01-01",
+          "file": "20270101-verifying-the-verifi.md",
+          "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks"
         }
       ]
     }
