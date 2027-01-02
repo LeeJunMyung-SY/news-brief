@@ -1,15 +1,91 @@
 {
   "date": "2027-01-02",
-  "updated_at": "2027-01-02T08:15:01.025651+09:00",
-  "run_id": "run_20270102_081501",
-  "summary_ko": "AI 안전법이 시행된 날 연산 계약의 부담과 사이버 방어의 빈틈이 함께 드러났다",
+  "updated_at": "2027-01-02T12:15:27.221994+09:00",
+  "run_id": "run_20270102_121527",
+  "summary_ko": "AI 안전법이 시행된 날 개발 중단 요구와 강제 정지 권한까지 논의에 올랐다",
   "issues": [
     {
+      "title": "AI를 멈출 권한",
+      "summary_ko": "사고 신고가 의무가 되고 정부가 AI를 멈추게 할 조건까지 다투기 시작했다",
+      "topics": [
+        "ai_policy"
+      ],
+      "articles": [
+        {
+          "date": "2027-01-02",
+          "file": "20270102-openai-anthropic-goo.md",
+          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-중국-ai-기본법-초안-공개-위험-a.md",
+          "title": "중국, AI 기본법 초안 공개...위험 AI 가동 중단·파기 권한"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-미-민주당-차기-하원의장-첨단-ai-.md",
+          "title": "미 민주당 차기 하원의장 \"첨단 AI 개발 일시 중단해야\""
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-뉴욕-일리노이주-ai-안전법-시행-중.md",
+          "title": "美 뉴욕·일리노이주 AI 안전법 시행…중대 사고 72시간 내 신고 의무화"
+        }
+      ]
+    },
+    {
+      "title": "새는 정보와 늦은 방어",
+      "summary_ko": "정보 관리 부실과 공격 피해가 겹치며 감사와 빠른 복구가 과제가 됐다",
+      "topics": [
+        "ai_policy",
+        "llm_models",
+        "ai_industry"
+      ],
+      "articles": [
+        {
+          "date": "2027-01-02",
+          "file": "20270102-anthropic-discloses-.md",
+          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-plaud-says-a-hacker-.md",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-미국서-사이버-공격-비상사태-선포한-.md",
+          "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-2027-보안리더-이원태-보안-부채-.md",
+          "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해야\""
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-앤트로픽-잇단-개인정보-수집-사고-사.md",
+          "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-클로드-최신-모델일수록-사용자-추적에.md",
+          "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-ai로-취약점-발견-쉬워져-보안시장-.md",
+          "title": "“AI로 취약점 발견 쉬워져…보안시장 승부처는 '조치·복구'”"
+        }
+      ]
+    },
+    {
       "title": "AI 투자의 무게",
-      "summary_ko": "연산 계약이 상장 심사의 쟁점이 되고 빅테크 주가도 갈렸다",
+      "summary_ko": "연산 계약과 주가에 이어 전력 비용과 수출 통제도 투자의 변수가 됐다",
       "topics": [
         "ai_industry",
-        "ai_compute_energy"
+        "ai_compute_energy",
+        "ai_policy"
       ],
       "articles": [
         {
@@ -26,57 +102,35 @@
           "date": "2027-01-02",
           "file": "20270102-안성시-반도체-소부장-산단-청사진서-.md",
           "title": "안성시, '반도체 소부장 산단' 청사진서 현실로…7568억원 조성 사업"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-대중-반도체-수출통제-강화-임박-장비.md",
+          "title": "美, 대중 반도체 수출통제 강화 임박…장비 기술지원도 제한"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-데이터센터-별도-전기요금제-시행-전력.md",
+          "title": "美 데이터센터 별도 전기요금제 시행…전력망 비용 부담 강화"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-엔비디아-주가-44-빠졌는데-그래도-.md",
+          "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-곽노정-sk하이닉스-사장-ai-속도보.md",
+          "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\""
         }
       ]
     },
     {
-      "title": "법 시행과 데이터 책임",
-      "summary_ko": "사고 보고가 의무가 된 가운데 대화와 녹음의 관리 부실이 드러났다",
-      "topics": [
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "date": "2027-01-02",
-          "file": "20270102-openai-anthropic-goo.md",
-          "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1"
-        },
-        {
-          "date": "2027-01-02",
-          "file": "20270102-anthropic-discloses-.md",
-          "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift"
-        },
-        {
-          "date": "2027-01-02",
-          "file": "20270102-plaud-says-a-hacker-.md",
-          "title": "Plaud says a hacker may have accessed your private recordings and conversations"
-        }
-      ]
-    },
-    {
-      "title": "재난이 된 사이버 공격",
-      "summary_ko": "공공 서비스까지 멈추자 미뤄 둔 보안 개선이 급한 과제가 됐다",
-      "topics": [
-        "ai_policy"
-      ],
-      "articles": [
-        {
-          "date": "2027-01-02",
-          "file": "20270102-미국서-사이버-공격-비상사태-선포한-.md",
-          "title": "미국서 사이버 공격 비상사태 선포한 주 5곳으로 늘어"
-        },
-        {
-          "date": "2027-01-02",
-          "file": "20270102-2027-보안리더-이원태-보안-부채-.md",
-          "title": "[2027 보안리더] 이원태 \"보안 부채 민낯...대한민국 사이버보안 리셋해야\""
-        }
-      ]
-    },
-    {
-      "title": "작은 팀과 개인의 AI 활용",
-      "summary_ko": "적은 인원으로 초대형 모델을 만들고 개인도 협상과 기기 개조를 맡긴다",
+      "title": "난제부터 일상까지 넓어진 AI",
+      "summary_ko": "수학 난제에 도전하는 한편 매장과 차량, 개인의 협상까지 맡기 시작했다",
       "topics": [
         "llm_models",
+        "physical_ai",
         "ai_agents",
         "ai_industry"
       ],
@@ -95,6 +149,26 @@
           "date": "2027-01-02",
           "file": "20270102-ai로-모니터-펌웨어-개조-제조사가-.md",
           "title": "AI로 모니터 펌웨어 개조...제조사가 제공하지 않은 기능까지 구현"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-오픈ai-리만-가설-확장판-증명-주장.md",
+          "title": "오픈AI, '리만 가설 확장판' 증명 주장...MIT 교수 기계 검증 통과"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-샤오펑-휴머노이드-로봇-양산-기업-고.md",
+          "title": "샤오펑, 휴머노이드 로봇 양산…기업 고객부터 공략"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-lg전자-ces서-자동차-ai-온스파.md",
+          "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력"
+        },
+        {
+          "date": "2027-01-02",
+          "file": "20270102-ai가-바꾸는-소비와-노동-기업-생존.md",
+          "title": "AI가 바꾸는 소비와 노동…기업 생존공식 달라진다"
         }
       ]
     }
